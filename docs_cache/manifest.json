@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:27:46.222415+00:00",
+  "generated_at": "2026-11-30T18:25:58.564870+00:00",
   "base_url": "https://docs.byteplus.com/en/docs",
   "pages": {
     "ArkClaw/Feature_release_notes_for_administrators": {
@@ -430,6 +430,11 @@
     "ArkClaw/Setting_Webhook": {
       "url": "https://docs.byteplus.com/en/docs/ArkClaw/Setting_Webhook",
       "title": "Setting Webhook",
+      "index_only": true
+    },
+    "ArkClaw/delete-arkclaw": {
+      "url": "https://docs.byteplus.com/en/docs/ArkClaw/delete-arkclaw",
+      "title": "Deleting ArkClaw",
       "index_only": true
     },
     "ArkClaw/Shared_Claw_overview": {
@@ -1632,6 +1637,16 @@
       "title": "Service-Specific Terms for BytePlus Data Platform Products",
       "index_only": true
     },
+    "Byteplus_LAS/video-prompt-generation": {
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/video-prompt-generation",
+      "title": "Video Prompt Generation",
+      "index_only": true
+    },
+    "Byteplus_LAS/Storyboard_Script_Generation": {
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/Storyboard_Script_Generation",
+      "title": "Storyboard Script Generation",
+      "index_only": true
+    },
     "Byteplus_LAS/sensitive-content-masking": {
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/sensitive-content-masking",
       "title": "Sensitive Content Masking",
@@ -1700,11 +1715,6 @@
     "Byteplus_LAS/video-to-prompt-generation": {
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/video-to-prompt-generation",
       "title": "Video-to-Prompt Generation",
-      "index_only": true
-    },
-    "Byteplus_LAS/video-prompt-generation": {
-      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/video-prompt-generation",
-      "title": "Video Prompt Generation",
       "index_only": true
     },
     "Byteplus_LAS/embodied-semantic-annotation": {
@@ -1780,11 +1790,6 @@
     "Byteplus_LAS/Video_Subtitle_Translation": {
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/Video_Subtitle_Translation",
       "title": "Video Subtitle Translation",
-      "index_only": true
-    },
-    "Byteplus_LAS/Storyboard_Script_Generation": {
-      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/Storyboard_Script_Generation",
-      "title": "Storyboard Script Generation",
       "index_only": true
     },
     "Byteplus_LAS/Short_drama_script_parsing": {
@@ -1869,7 +1874,7 @@
     },
     "Cloud_Data_Transfer/Billing_overview": {
       "url": "https://docs.byteplus.com/en/docs/Cloud_Data_Transfer/Billing_overview",
-      "title": "Billing",
+      "title": "Billing overview",
       "index_only": true
     },
     "Cloud_Data_Transfer/Public_Network_Traffic_billing": {
@@ -1895,6 +1900,11 @@
     "Cloud_Data_Transfer/Viewing_CDT_traffic_details": {
       "url": "https://docs.byteplus.com/en/docs/Cloud_Data_Transfer/Viewing_CDT_traffic_details",
       "title": "Viewing CDT traffic details",
+      "index_only": true
+    },
+    "Cloud_Data_Transfer/Billing": {
+      "url": "https://docs.byteplus.com/en/docs/Cloud_Data_Transfer/Billing",
+      "title": "Billing overview",
       "index_only": true
     },
     "DBW/new-function-release-records": {
@@ -2507,14 +2517,14 @@
       "title": "Managing an SQL review ticket",
       "index_only": true
     },
-    "DBW/Managing_data_cleaning_and_archiving_tickets": {
-      "url": "https://docs.byteplus.com/en/docs/DBW/Managing_data_cleaning_and_archiving_tickets",
-      "title": "Managing a data cleanup and archiving ticket",
-      "index_only": true
-    },
     "DBW/Creating_a_data_cleanup_and_archiving_ticket": {
       "url": "https://docs.byteplus.com/en/docs/DBW/Creating_a_data_cleanup_and_archiving_ticket",
       "title": "Creating a data cleanup and archiving ticket",
+      "index_only": true
+    },
+    "DBW/Managing_data_cleaning_and_archiving_tickets": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/Managing_data_cleaning_and_archiving_tickets",
+      "title": "Managing a data cleanup and archiving ticket",
       "index_only": true
     },
     "DBW/Creating_a_data_import_ticket": {
@@ -2722,6 +2732,26 @@
       "title": "Managing permission application tickets",
       "index_only": true
     },
+    "DBW/creating-a-data-import-ticket-for-pg": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-data-import-ticket-for-pg",
+      "title": "Creating a data import ticket",
+      "index_only": true
+    },
+    "DBW/creating-a-full-database-export-ticket-for-pg": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-full-database-export-ticket-for-pg",
+      "title": "Creating a full database export ticket",
+      "index_only": true
+    },
+    "DBW/creating-an-sql-result-set-export-ticket-for-pg": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-an-sql-result-set-export-ticket-for-pg",
+      "title": "Creating an SQL result set export ticket",
+      "index_only": true
+    },
+    "DBW/managing-data-import-and-export-tickets-for-pg": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/managing-data-import-and-export-tickets-for-pg",
+      "title": "Managing data import and export tickets",
+      "index_only": true
+    },
     "DBW/session-management": {
       "url": "https://docs.byteplus.com/en/docs/DBW/session-management",
       "title": "Session management",
@@ -2760,6 +2790,11 @@
     "DBW/Storage_expansion_management_pg": {
       "url": "https://docs.byteplus.com/en/docs/DBW/Storage_expansion_management_pg",
       "title": "Storage space expansion management",
+      "index_only": true
+    },
+    "DBW/specification-scaling-management-for-pg": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/specification-scaling-management-for-pg",
+      "title": "Specification scaling management",
       "index_only": true
     },
     "DBW/SQL_insights_and_auditing": {
@@ -3077,6 +3112,11 @@
       "title": "DataConnectInstance",
       "index_only": true
     },
+    "DBW/describeinstances": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/describeinstances",
+      "title": "DescribeInstances",
+      "index_only": true
+    },
     "DBW/dataexeccommands": {
       "url": "https://docs.byteplus.com/en/docs/DBW/dataexeccommands",
       "title": "DataExecCommands",
@@ -3160,6 +3200,11 @@
     "DBW/describeauditlogdetail": {
       "url": "https://docs.byteplus.com/en/docs/DBW/describeauditlogdetail",
       "title": "DescribeAuditLogDetail",
+      "index_only": true
+    },
+    "DBW/describesqlauditstatus": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/describesqlauditstatus",
+      "title": "DescribeSqlAuditStatus",
       "index_only": true
     },
     "DBW/describeslowlogs": {
@@ -3510,6 +3555,11 @@
     "DBW/whether_DBW_support_cross-account": {
       "url": "https://docs.byteplus.com/en/docs/DBW/whether_DBW_support_cross-account",
       "title": "Does Database Workshop (DBW) support cross-account?",
+      "index_only": true
+    },
+    "DBW/how-can-the-volume-of-audit-logs-be-estimated": {
+      "url": "https://docs.byteplus.com/en/docs/DBW/how-can-the-volume-of-audit-logs-be-estimated",
+      "title": "How can I estimate the usage of audit logs?",
       "index_only": true
     },
     "DBW/session_creation_failure": {
@@ -4242,6 +4292,21 @@
       "title": "Creating a subscription task for PostgreSQL connected over express network",
       "index_only": true
     },
+    "DTS/creating-a-data-subscription-task-for-byteplus-database-for-mongodb": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-byteplus-database-for-mongodb",
+      "title": "Creating a data subscription task for Volcengine Database for MongoDB",
+      "index_only": true
+    },
+    "DTS/creating-a-data-subscription-task-for-mongodb-connected-over-express-network": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb-connected-over-express-network",
+      "title": "Creating a data subscription task for MongoDB connected over express network",
+      "index_only": true
+    },
+    "DTS/creating-a-data-subscription-task-for-mongodb-connected-over-public-network": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb-connected-over-public-network",
+      "title": "Creating a data subscription task for MongoDB connected over public network",
+      "index_only": true
+    },
     "DTS/adding_a_consumer_group": {
       "url": "https://docs.byteplus.com/en/docs/DTS/adding_a_consumer_group",
       "title": "Creating a consumer group",
@@ -4479,7 +4544,7 @@
     },
     "DTS/Synchronizing_to_the_Volcano_Engine_Document_Database_for_MongoDB": {
       "url": "https://docs.byteplus.com/en/docs/DTS/Synchronizing_to_the_Volcano_Engine_Document_Database_for_MongoDB",
-      "title": "Synchronizing to Volcano Engine Document Database for MongoDB",
+      "title": "Synchronizing to Volcengine Database for MongoDB",
       "index_only": true
     },
     "DTS/Synchronizing_to_MongoDB_connected_over_public_network": {
@@ -5204,7 +5269,7 @@
     },
     "DTS/why_does_the_incremental_data_migration_task_keep_running_and_never_end": {
       "url": "https://docs.byteplus.com/en/docs/DTS/why_does_the_incremental_data_migration_task_keep_running_and_never_end",
-      "title": "When does the incremental phase start after the full data phase is complete? Do incremental tasks stop automatically?",
+      "title": "When does the migration or synchronization task start reading data? How do the full migration and incremental stages connect?",
       "index_only": true
     },
     "DTS/How_can_I_migrate_data_from_a_Redis_database": {
@@ -5244,7 +5309,7 @@
     },
     "DTS/what_are_the_possible_reasons_for_task_delays_during_data_migration_or_synchronization_tasks": {
       "url": "https://docs.byteplus.com/en/docs/DTS/what_are_the_possible_reasons_for_task_delays_during_data_migration_or_synchronization_tasks",
-      "title": "What are the possible causes of the task delay in data migration or synchronization task?",
+      "title": "What are the possible causes of the task delay in data migration, synchronization, or subscription tasks?",
       "index_only": true
     },
     "DTS/how_can_I_retrieve_the_GTID_EXECUTED_of_an_instance": {
@@ -5342,6 +5407,11 @@
       "title": "How to clean orphaned documents in MongoDB (sharding cluster architecture)",
       "index_only": true
     },
+    "DTS/how-to-change-the-target-kafka-cluster-for-a-data-subscription-task": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/how-to-change-the-target-kafka-cluster-for-a-data-subscription-task",
+      "title": "How to change the target Kafka cluster of a data subscription task?",
+      "index_only": true
+    },
     "DTS/What_if_the_network_environment_is_unstable_during_data_transmission_over_express_": {
       "url": "https://docs.byteplus.com/en/docs/DTS/What_if_the_network_environment_is_unstable_during_data_transmission_over_express_",
       "title": "What if the network environment is unstable during data transmission over express networks?",
@@ -5412,24 +5482,34 @@
       "title": "Database Transmission Service_Service Level Agreement",
       "index_only": true
     },
-    "DTS/Overview_of_synchronization_solutions": {
-      "url": "https://docs.byteplus.com/en/docs/DTS/Overview_of_synchronization_solutions",
-      "title": "Synchronization solution overview",
+    "DTS/creating-a-data-migration-task-for-supabase": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-migration-task-for-supabase",
+      "title": "Create Supabase data migration task",
       "index_only": true
     },
-    "DTS/Introduction_to_data_validation": {
-      "url": "https://docs.byteplus.com/en/docs/DTS/Introduction_to_data_validation",
-      "title": "Data verification overview",
+    "DTS/creating-a-data-subscription-task-for-mongodb": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb",
+      "title": "Creating a data subscription task for MongoDB",
+      "index_only": true
+    },
+    "DTS/Creating_a_data_synchronization_task_for_Milvus": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/Creating_a_data_synchronization_task_for_Milvus",
+      "title": "Creating a data synchronization task for Milvus",
+      "index_only": true
+    },
+    "DTS/creating_mongodb_data_migration_tasks": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating_mongodb_data_migration_tasks",
+      "title": "MongoDB data migration task",
+      "index_only": true
+    },
+    "DTS/Creating_a_data_synchronization_task_for_MongoDB_": {
+      "url": "https://docs.byteplus.com/en/docs/DTS/Creating_a_data_synchronization_task_for_MongoDB_",
+      "title": "MongoDB data synchronization task",
       "index_only": true
     },
     "DTS/creating_redis_data_migration_tasks": {
       "url": "https://docs.byteplus.com/en/docs/DTS/creating_redis_data_migration_tasks",
       "title": "Creating a data synchronization task for Redis",
-      "index_only": true
-    },
-    "DTS/Creating_a_data_synchronization_task_for_MongoDB_": {
-      "url": "https://docs.byteplus.com/en/docs/DTS/Creating_a_data_synchronization_task_for_MongoDB_",
-      "title": "Creating a data synchronization task for MongoDB",
       "index_only": true
     },
     "DTS/creating_mysql_data_synchronization_tasks": {
@@ -5442,11 +5522,6 @@
       "title": "Pre-check item",
       "index_only": true
     },
-    "DTS/Creating_a_data_synchronization_task_for_Milvus": {
-      "url": "https://docs.byteplus.com/en/docs/DTS/Creating_a_data_synchronization_task_for_Milvus",
-      "title": "Creating a data synchronization task for Milvus",
-      "index_only": true
-    },
     "DTS/java_sdk": {
       "url": "https://docs.byteplus.com/en/docs/DTS/java_sdk",
       "title": "Java SDK",
@@ -5455,11 +5530,6 @@
     "DTS/creating_mysql_data_migration_tasks": {
       "url": "https://docs.byteplus.com/en/docs/DTS/creating_mysql_data_migration_tasks",
       "title": "Creating a data migration task for MySQL",
-      "index_only": true
-    },
-    "DTS/creating_mongodb_data_migration_tasks": {
-      "url": "https://docs.byteplus.com/en/docs/DTS/creating_mongodb_data_migration_tasks",
-      "title": "Creating a data migration task for MongDB",
       "index_only": true
     },
     "DTS/creating_mysql_data_subscription_tasks": {
@@ -7952,6 +8022,21 @@
       "title": "FAQs",
       "index_only": true
     },
+    "DataWind/v2-109-0": {
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-109-0",
+      "title": "V2.109.0",
+      "index_only": true
+    },
+    "DataWind/v2-107-0": {
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-107-0",
+      "title": "V2.107.0",
+      "index_only": true
+    },
+    "DataWind/v2-103-0": {
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-103-0",
+      "title": "V2.103.0",
+      "index_only": true
+    },
     "DataWind/V2_97_0": {
       "url": "https://docs.byteplus.com/en/docs/DataWind/V2_97_0",
       "title": "V2.97.0",
@@ -9577,6 +9662,11 @@
       "title": "Script to video",
       "index_only": true
     },
+    "Dramagic/canvas": {
+      "url": "https://docs.byteplus.com/en/docs/Dramagic/canvas",
+      "title": "Canvas",
+      "index_only": true
+    },
     "Dramagic/3Ddirectordesk": {
       "url": "https://docs.byteplus.com/en/docs/Dramagic/3Ddirectordesk",
       "title": "3D director desk",
@@ -9589,7 +9679,7 @@
     },
     "Dramagic/Project": {
       "url": "https://docs.byteplus.com/en/docs/Dramagic/Project",
-      "title": "Project",
+      "title": "Projects",
       "index_only": true
     },
     "Dramagic/Asset": {
@@ -9610,6 +9700,11 @@
     "Dramagic/Watermark": {
       "url": "https://docs.byteplus.com/en/docs/Dramagic/Watermark",
       "title": "Watermark",
+      "index_only": true
+    },
+    "Dramagic/kyc": {
+      "url": "https://docs.byteplus.com/en/docs/Dramagic/kyc",
+      "title": "KYC",
       "index_only": true
     },
     "Dramagic/ScriptFormatReference": {
@@ -11666,457 +11761,463 @@
       "url": "https://docs.byteplus.com/en/docs/ModelArk/agent-model-invocation-practice",
       "title": "Best practices of model calling for agents--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:02.067071+00:00"
+      "fetched_at": "2026-11-30T18:27:25.709870+00:00"
     },
     "ModelArk/audio-understanding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/audio-understanding",
       "title": "Audio understanding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:07.503897+00:00"
+      "fetched_at": "2026-11-30T18:27:30.608245+00:00"
     },
     "ModelArk/background-tool-tasks": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/background-tool-tasks",
       "title": "Run and manage background tool tasks--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:12.411017+00:00"
+      "fetched_at": "2026-11-30T18:27:35.383493+00:00"
     },
     "ModelArk/batch-inference": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/batch-inference",
       "title": "Batch inference--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:17.252862+00:00"
+      "fetched_at": "2026-11-30T18:27:39.952729+00:00"
     },
     "ModelArk/cloud-sandbox-reference": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/cloud-sandbox-reference",
       "title": "Cloud sandbox reference--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:22.064104+00:00"
+      "fetched_at": "2026-11-30T18:27:44.838085+00:00"
     },
     "ModelArk/configure-cloud-environment": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/configure-cloud-environment",
       "title": "Configure cloud environments--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:27.147868+00:00"
+      "fetched_at": "2026-11-30T18:27:49.443295+00:00"
     },
     "ModelArk/configure-self-hosted-environment": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/configure-self-hosted-environment",
       "title": "Configure and run a self-hosted environment--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:31.770663+00:00"
+      "fetched_at": "2026-11-30T18:27:54.540235+00:00"
     },
     "ModelArk/context-cache": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/context-cache",
       "title": "Context cache--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:39.078368+00:00"
+      "fetched_at": "2026-11-30T18:27:59.750325+00:00"
     },
     "ModelArk/context-compaction": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/context-compaction",
       "title": "Configure context compaction--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:43.766443+00:00"
+      "fetched_at": "2026-11-30T18:28:04.571152+00:00"
     },
     "ModelArk/context-management": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/context-management",
       "title": "Context management--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:49.120281+00:00"
+      "fetched_at": "2026-11-30T18:28:09.524116+00:00"
     },
     "ModelArk/continuation-mode": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/continuation-mode",
       "title": "Prefill-based response--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:53.785839+00:00"
+      "fetched_at": "2026-11-30T18:28:14.342771+00:00"
     },
     "ModelArk/deep-thinking": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/deep-thinking",
       "title": "Deep reasoning--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:29:59.427123+00:00"
+      "fetched_at": "2026-11-30T18:28:19.605635+00:00"
     },
     "ModelArk/deepseek-v4-1-flash": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/deepseek-v4-1-flash",
       "title": "DeepSeek V4.1 Flash--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:04.687498+00:00"
+      "fetched_at": "2026-11-30T18:28:24.456194+00:00"
     },
     "ModelArk/define-agent": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/define-agent",
       "title": "Agent--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:09.403796+00:00"
+      "fetched_at": "2026-11-30T18:28:28.953683+00:00"
     },
     "ModelArk/deployment-overview": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/deployment-overview",
       "title": "Inference methods overview--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:13.880270+00:00"
+      "fetched_at": "2026-11-30T18:28:33.331938+00:00"
     },
     "ModelArk/document-understanding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/document-understanding",
       "title": "Document understanding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:18.779964+00:00"
+      "fetched_at": "2026-11-30T18:28:37.987431+00:00"
+    },
+    "ModelArk/dream-overview": {
+      "url": "https://docs.byteplus.com/en/docs/ModelArk/dream-overview",
+      "title": "Use Dream to organize long-term memory--ModelArk-Byteplus",
+      "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
+      "fetched_at": "2026-11-30T18:28:44.184674+00:00"
     },
     "ModelArk/file-api": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/file-api",
       "title": "Files API tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:24.190745+00:00"
+      "fetched_at": "2026-11-30T18:28:49.249778+00:00"
     },
     "ModelArk/fine-tuning-dataset-format": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/fine-tuning-dataset-format",
       "title": "Model fine-tuning dataset format description--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:29.418578+00:00"
+      "fetched_at": "2026-11-30T18:28:54.180078+00:00"
     },
     "ModelArk/function-calling": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/function-calling",
       "title": "Function call--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:34.694933+00:00"
+      "fetched_at": "2026-11-30T18:28:59.514173+00:00"
     },
     "ModelArk/grounding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/grounding",
       "title": "Visual grounding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:40.748084+00:00"
+      "fetched_at": "2026-11-30T18:29:04.421011+00:00"
     },
     "ModelArk/image-generation-tutorial": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/image-generation-tutorial",
       "title": "Image generation tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:51.274302+00:00"
+      "fetched_at": "2026-11-30T18:29:11.712716+00:00"
     },
     "ModelArk/image-understanding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/image-understanding",
       "title": "Image understanding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:30:57.013986+00:00"
+      "fetched_at": "2026-11-30T18:29:17.266243+00:00"
     },
     "ModelArk/integrate-third-party-tools": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/integrate-third-party-tools",
       "title": "Integrate with third-party tools--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:03.289139+00:00"
+      "fetched_at": "2026-11-30T18:29:22.467057+00:00"
     },
     "ModelArk/manage-session": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/manage-session",
       "title": "Manage session--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:08.199160+00:00"
+      "fetched_at": "2026-11-30T18:29:27.368216+00:00"
     },
     "ModelArk/mcp": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/mcp",
       "title": "MCP--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:12.576235+00:00"
+      "fetched_at": "2026-11-30T18:29:32.985241+00:00"
     },
     "ModelArk/mcp-remote-mcp": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/mcp-remote-mcp",
       "title": "Cloud-deployed MCP / remote MCP--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:17.361239+00:00"
+      "fetched_at": "2026-11-30T18:29:38.014960+00:00"
     },
     "ModelArk/migrate-ark-runtime-sdk": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/migrate-ark-runtime-sdk",
       "title": "Migrate to the official Ark SDK--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:21.367438+00:00"
+      "fetched_at": "2026-11-30T18:29:42.753429+00:00"
     },
     "ModelArk/model-list": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/model-list",
       "title": "Model list--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:27.265776+00:00"
+      "fetched_at": "2026-11-30T18:29:48.949976+00:00"
     },
     "ModelArk/model-parameter-support": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/model-parameter-support",
       "title": "List of parameters supported by models--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:31.765560+00:00"
+      "fetched_at": "2026-11-30T18:29:53.689413+00:00"
     },
     "ModelArk/model-pricing": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing",
       "title": "Pricing--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:39.533290+00:00"
+      "fetched_at": "2026-11-30T18:30:00.710031+00:00"
     },
     "ModelArk/model-unit-overview": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/model-unit-overview",
       "title": "Model Unit--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:43.999694+00:00"
+      "fetched_at": "2026-11-30T18:30:05.739746+00:00"
     },
     "ModelArk/multi-agent": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/multi-agent",
       "title": "Multi Agent--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:49.374650+00:00"
+      "fetched_at": "2026-11-30T18:30:11.167496+00:00"
     },
     "ModelArk/multimodal-understanding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/multimodal-understanding",
       "title": "Multimodal understanding (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:54.459337+00:00"
+      "fetched_at": "2026-11-30T18:30:18.193233+00:00"
     },
     "ModelArk/ocr-supported-fonts": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/ocr-supported-fonts",
       "title": "Seedream 5.5 OCR supported fonts--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:31:59.542653+00:00"
+      "fetched_at": "2026-11-30T18:30:22.829301+00:00"
     },
     "ModelArk/online-inference-flex": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/online-inference-flex",
       "title": "Online inference (Flex)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:04.118245+00:00"
+      "fetched_at": "2026-11-30T18:30:27.496883+00:00"
     },
     "ModelArk/online-inference-low-latency": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/online-inference-low-latency",
       "title": "Online inference (low latency)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:09.723357+00:00"
+      "fetched_at": "2026-11-30T18:30:31.803847+00:00"
     },
     "ModelArk/online-inference-standard": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/online-inference-standard",
       "title": "Online inference (standard)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:14.172532+00:00"
+      "fetched_at": "2026-11-30T18:30:36.281493+00:00"
     },
     "ModelArk/overview": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/overview",
       "title": "Overview--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:18.723876+00:00"
+      "fetched_at": "2026-11-30T18:30:40.748764+00:00"
     },
     "ModelArk/persistent-memory": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/persistent-memory",
       "title": "Persistent memory--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:23.512587+00:00"
+      "fetched_at": "2026-11-30T18:30:45.316431+00:00"
     },
     "ModelArk/product-overview": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/product-overview",
       "title": "Overview--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:28.825532+00:00"
+      "fetched_at": "2026-11-30T18:30:49.913287+00:00"
     },
     "ModelArk/prompt-engineering": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/prompt-engineering",
       "title": "Prompt engineering--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:33.592098+00:00"
+      "fetched_at": "2026-11-30T18:30:54.530151+00:00"
     },
     "ModelArk/quick-start": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/quick-start",
       "title": "Quick start--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:38.522582+00:00"
+      "fetched_at": "2026-11-30T18:30:59.664545+00:00"
     },
     "ModelArk/quick-start-code": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/quick-start-code",
       "title": "Quick start (code)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:42.884159+00:00"
+      "fetched_at": "2026-11-30T18:31:04.940362+00:00"
     },
     "ModelArk/quick-start-console": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/quick-start-console",
       "title": "Quick start (console)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:47.184250+00:00"
+      "fetched_at": "2026-11-30T18:31:09.427446+00:00"
     },
     "ModelArk/receive-webhook-events": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/receive-webhook-events",
       "title": "Receive webhook events--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:51.677037+00:00"
+      "fetched_at": "2026-11-30T18:31:14.921482+00:00"
     },
     "ModelArk/region-availability": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/region-availability",
       "title": "Region availability--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:32:56.416091+00:00"
+      "fetched_at": "2026-11-30T18:31:19.548825+00:00"
     },
     "ModelArk/responses-api-context-editing": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-context-editing",
       "title": "Context editing (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:01.242040+00:00"
+      "fetched_at": "2026-11-30T18:31:24.113074+00:00"
     },
     "ModelArk/responses-api-deep-thinking": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-deep-thinking",
       "title": "Deep reasoning (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:06.541499+00:00"
+      "fetched_at": "2026-11-30T18:31:30.176166+00:00"
     },
     "ModelArk/responses-api-migration": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-migration",
       "title": "Migrate to Responses API--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:11.883776+00:00"
+      "fetched_at": "2026-11-30T18:31:35.899945+00:00"
     },
     "ModelArk/responses-api-structured-output": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-structured-output",
       "title": "Structured output (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:16.737156+00:00"
+      "fetched_at": "2026-11-30T18:31:41.563198+00:00"
     },
     "ModelArk/responses-api-text-generation": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-text-generation",
       "title": "Text generation (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:23.730773+00:00"
+      "fetched_at": "2026-11-30T18:31:46.596232+00:00"
     },
     "ModelArk/responses-api-tool-calling": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/responses-api-tool-calling",
       "title": "Tool use (Responses API)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:28.425849+00:00"
+      "fetched_at": "2026-11-30T18:31:51.293254+00:00"
     },
     "ModelArk/schedule-agent-runs": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/schedule-agent-runs",
       "title": "Schedule agent runs--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:32.993580+00:00"
+      "fetched_at": "2026-11-30T18:31:56.195056+00:00"
     },
     "ModelArk/seedance-2-0": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-0",
       "title": "Dreamina Seedance 2.0 series tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:41.589519+00:00"
+      "fetched_at": "2026-11-30T18:32:05.082905+00:00"
     },
     "ModelArk/seedance-2-0-prompt-guide": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-0-prompt-guide",
       "title": "Dreamina Seedance 2.0 series prompt guide--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:33:50.222917+00:00"
+      "fetched_at": "2026-11-30T18:32:14.295407+00:00"
     },
     "ModelArk/seedance-2-5": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5",
       "title": "Dreamina Seedance 2.5 series tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:34:08.160754+00:00"
+      "fetched_at": "2026-11-30T18:32:31.710620+00:00"
     },
     "ModelArk/seedance-2-5-prompt-guide": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5-prompt-guide",
       "title": "Dreamina Seedance 2.5 series prompt guide--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:34:26.872451+00:00"
+      "fetched_at": "2026-11-30T18:32:49.876425+00:00"
     },
     "ModelArk/seedance-portrait-asset-guide": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-portrait-asset-guide",
       "title": "Create portrait videos with Dreamina Seedance models--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:34:31.687373+00:00"
+      "fetched_at": "2026-11-30T18:32:55.318805+00:00"
     },
     "ModelArk/seedream-5-0-pro": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedream-5-0-pro",
       "title": "Seedream 5.0 pro / flash tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:34:47.911716+00:00"
+      "fetched_at": "2026-11-30T18:33:06.745911+00:00"
     },
     "ModelArk/seedream-5-0-pro-editing-guide": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedream-5-0-pro-editing-guide",
       "title": "Seedream 5.0 pro / flash interactive editing guide--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:34:53.039692+00:00"
+      "fetched_at": "2026-11-30T18:33:12.508976+00:00"
     },
     "ModelArk/seedream-5-5": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5",
       "title": "Dola Seedream 5.5 tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:09.343927+00:00"
+      "fetched_at": "2026-11-30T18:33:21.510972+00:00"
     },
     "ModelArk/self-hosted-environment-overview": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/self-hosted-environment-overview",
       "title": "Self-hosted environment overview--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:13.901392+00:00"
+      "fetched_at": "2026-11-30T18:33:26.641643+00:00"
     },
     "ModelArk/self-hosted-environment-security": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/self-hosted-environment-security",
       "title": "Self-hosted environment security--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:18.846583+00:00"
+      "fetched_at": "2026-11-30T18:33:32.165064+00:00"
     },
     "ModelArk/session-event-stream": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/session-event-stream",
       "title": "Session event stream--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:23.832525+00:00"
+      "fetched_at": "2026-11-30T18:33:37.765272+00:00"
     },
     "ModelArk/skills": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/skills",
       "title": "Skills--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:28.549693+00:00"
+      "fetched_at": "2026-11-30T18:33:42.624400+00:00"
     },
     "ModelArk/start-session": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/start-session",
       "title": "Start session--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:33.400001+00:00"
+      "fetched_at": "2026-11-30T18:33:47.625333+00:00"
     },
     "ModelArk/streaming-output": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/streaming-output",
       "title": "Streaming output--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:39.689248+00:00"
+      "fetched_at": "2026-11-30T18:33:52.990235+00:00"
     },
     "ModelArk/structured-output-beta": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/structured-output-beta",
       "title": "Structured output (beta)--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:44.326174+00:00"
+      "fetched_at": "2026-11-30T18:33:57.844173+00:00"
     },
     "ModelArk/text-generation": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/text-generation",
       "title": "Text generation--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:49.548873+00:00"
+      "fetched_at": "2026-11-30T18:34:02.952120+00:00"
     },
     "ModelArk/tool-permission-policy": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/tool-permission-policy",
       "title": "Tool permission policy--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:53.772184+00:00"
+      "fetched_at": "2026-11-30T18:34:07.748340+00:00"
     },
     "ModelArk/tools": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/tools",
       "title": "Tools--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:35:59.085238+00:00"
+      "fetched_at": "2026-11-30T18:34:12.839937+00:00"
     },
     "ModelArk/upload-and-mount-files": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/upload-and-mount-files",
       "title": "Upload and mount files--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:36:04.976096+00:00"
+      "fetched_at": "2026-11-30T18:34:17.587177+00:00"
     },
     "ModelArk/use-vaults-authentication": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/use-vaults-authentication",
       "title": "Use Vaults authentication--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:36:09.759804+00:00"
+      "fetched_at": "2026-11-30T18:34:23.122019+00:00"
     },
     "ModelArk/vectorization": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/vectorization",
       "title": "Multimodal embedding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:36:15.076745+00:00"
+      "fetched_at": "2026-11-30T18:34:28.517786+00:00"
     },
     "ModelArk/video-generation-tutorial": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/video-generation-tutorial",
       "title": "Video generation tutorial--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:36:21.725997+00:00"
+      "fetched_at": "2026-11-30T18:34:35.516896+00:00"
     },
     "ModelArk/video-understanding": {
       "url": "https://docs.byteplus.com/en/docs/ModelArk/video-understanding",
       "title": "Video understanding--ModelArk-Byteplus",
       "sha256": "7c40e02750a783f66286b042c8ec955d82cf6f33b03d79a55f1938be7ae3b8aa",
-      "fetched_at": "2026-11-23T17:36:27.255462+00:00"
+      "fetched_at": "2026-11-30T18:34:41.257689+00:00"
     },
     "NDB_for_MySQL/New_feature_release_notes": {
       "url": "https://docs.byteplus.com/en/docs/NDB_for_MySQL/New_feature_release_notes",
@@ -21298,16 +21399,6 @@
       "title": "Viewing skill workspace",
       "index_only": true
     },
-    "agentkit/Preset_Skills": {
-      "url": "https://docs.byteplus.com/en/docs/agentkit/Preset_Skills",
-      "title": "Viewing and using preset skills",
-      "index_only": true
-    },
-    "agentkit/Viewing_Skill_change_details": {
-      "url": "https://docs.byteplus.com/en/docs/agentkit/Viewing_Skill_change_details",
-      "title": "Viewing skill change details",
-      "index_only": true
-    },
     "agentkit/create_skills": {
       "url": "https://docs.byteplus.com/en/docs/agentkit/create_skills",
       "title": "Manually creating skills",
@@ -21673,9 +21764,19 @@
       "title": "MCP protocol version compatibility",
       "index_only": true
     },
+    "agentkit/create-pre-action": {
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-pre-action",
+      "title": "Prerequisites for creating MCP services",
+      "index_only": true
+    },
     "agentkit/MCP_services": {
       "url": "https://docs.byteplus.com/en/docs/agentkit/MCP_services",
-      "title": "Creating MCP services",
+      "title": "Method 1: Create MCP services via the deployment method",
+      "index_only": true
+    },
+    "agentkit/create-mcp-service-other-ways": {
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-service-other-ways",
+      "title": "Method 2: Create MCP services via the \"Import MCP service\"/\"HTTP to MCP\" method",
       "index_only": true
     },
     "agentkit/Testing_MCP_service": {
@@ -41205,7 +41306,7 @@
     },
     "byteplus-livesaas/account-data-isolation-for-ai-live": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/account-data-isolation-for-ai-live",
-      "title": "Account data isolation for AI Live",
+      "title": "AI Live permission management",
       "index_only": true
     },
     "byteplus-livesaas/preparing-audio-and-video-for-digital-human-livestreaming": {
@@ -41218,11 +41319,6 @@
       "title": "Training avatar and voice",
       "index_only": true
     },
-    "byteplus-livesaas/configuring-product-kb": {
-      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/configuring-product-kb",
-      "title": "Configuring knowledge bases",
-      "index_only": true
-    },
     "byteplus-livesaas/generating-ai-live-scripts": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/generating-ai-live-scripts",
       "title": "Generating livestream scripts",
@@ -41233,11 +41329,6 @@
       "title": "Managing live room visual materials",
       "index_only": true
     },
-    "byteplus-livesaas/decorating-a-live-room": {
-      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/decorating-a-live-room",
-      "title": "Decorating a live room",
-      "index_only": true
-    },
     "byteplus-livesaas/configuring-ai-live-interactions": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/configuring-ai-live-interactions",
       "title": "Configuring AI Live interactions",
@@ -41246,6 +41337,11 @@
     "byteplus-livesaas/digital-human-livestream": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/digital-human-livestream",
       "title": "Starting an AI Live",
+      "index_only": true
+    },
+    "byteplus-livesaas/going-live-on-xiaohongshu-via-rtmp": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/going-live-on-xiaohongshu-via-rtmp",
+      "title": "Going live on Xiaohongshu via RTMP",
       "index_only": true
     },
     "byteplus-livesaas/Synchronizing_a_live_stream_from_AI_Live_to_third-party_platforms": {
@@ -41281,6 +41377,21 @@
     "byteplus-livesaas/managing-products-for-digital-human-livestreams": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/managing-products-for-digital-human-livestreams",
       "title": "Managing product library",
+      "index_only": true
+    },
+    "byteplus-livesaas/configuring-product-kb": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/configuring-product-kb",
+      "title": "Configuring knowledge bases",
+      "index_only": true
+    },
+    "byteplus-livesaas/decorating-a-live-room": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/decorating-a-live-room",
+      "title": "Decorating a live room",
+      "index_only": true
+    },
+    "byteplus-livesaas/ai-live-multi-product-best-practices": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-live-multi-product-best-practices",
+      "title": "Running multi-product AI livestreams on TikTok",
       "index_only": true
     },
     "byteplus-livesaas/ai-analysis-overview": {
@@ -45613,6 +45724,11 @@
       "title": "Improve Speech Recognition Accuracy",
       "index_only": true
     },
+    "byteplus-rtc/conversation-ai-api-call": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-rtc/conversation-ai-api-call",
+      "title": "API Call",
+      "index_only": true
+    },
     "byteplus-rtc/docs-1558163": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-rtc/docs-1558163",
       "title": "StartVoiceChat",
@@ -47411,6 +47527,11 @@
     "byteplus-vod/docs-creating-custom-policy": {
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-creating-custom-policy",
       "title": "Creating custom policies",
+      "index_only": true
+    },
+    "byteplus-vod/docs-tiktok-minis-short-drama-integration": {
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-tiktok-minis-short-drama-integration",
+      "title": "TikTok Minis: Integration and best practices",
       "index_only": true
     },
     "byteplus-vod/docs-console-overview": {
@@ -49406,6 +49527,11 @@
     "byteplusvoice/live-interpretation-2-0-integration-guide": {
       "url": "https://docs.byteplus.com/en/docs/byteplusvoice/live-interpretation-2-0-integration-guide",
       "title": "Live Interpretation 2.0 - Integration Guide",
+      "index_only": true
+    },
+    "byteplusvoice/audiotags": {
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/audiotags",
+      "title": "Using Audio Tags Effectively",
       "index_only": true
     },
     "byteplusvoice/commitment-statement": {
@@ -58835,7 +58961,7 @@
     },
     "dataagent/Overview_of_Enterprise_Knowledge_Engine": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Overview_of_Enterprise_Knowledge_Engine",
-      "title": "Overview of Enterprise Knowledge Engine",
+      "title": "Knowledge Engine VeKnow Overview",
       "index_only": true
     },
     "dataagent/Q_A": {
@@ -58845,7 +58971,7 @@
     },
     "dataagent/Data_Access_Overview": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Data_Access_Overview",
-      "title": "Data Access Overview",
+      "title": "Knowledge Engineering Overview",
       "index_only": true
     },
     "dataagent/Knowledge_Access_Overview": {
@@ -58925,12 +59051,22 @@
     },
     "dataagent/Internet_Public_Chain": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Internet_Public_Chain",
-      "title": "Internet Public Chain",
+      "title": "Internet Public URL",
       "index_only": true
     },
     "dataagent/Lark_Cloud_Documentation": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Lark_Cloud_Documentation",
       "title": "Lark Cloud Documentation",
+      "index_only": true
+    },
+    "dataagent/dingtalk-cloud-documentation": {
+      "url": "https://docs.byteplus.com/en/docs/dataagent/dingtalk-cloud-documentation",
+      "title": "DingTalk Cloud Documentation",
+      "index_only": true
+    },
+    "dataagent/kingsoft-cloud-documentation-privatized": {
+      "url": "https://docs.byteplus.com/en/docs/dataagent/kingsoft-cloud-documentation-privatized",
+      "title": "Kingsoft Cloud Documentation _ Privatized",
       "index_only": true
     },
     "dataagent/Rest_API_2_0": {
@@ -59215,7 +59351,7 @@
     },
     "dataagent/Miracle_Data": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Miracle_Data",
-      "title": "Miracle Data",
+      "title": "Sensors Data",
       "index_only": true
     },
     "dataagent/Huawei_Data_Lake_Insight_DLI": {
@@ -59390,7 +59526,7 @@
     },
     "dataagent/Intelligent_Marking_Overview": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Intelligent_Marking_Overview",
-      "title": "Intelligent Marking Overview",
+      "title": "Overview of Multimodal Data Processing",
       "index_only": true
     },
     "dataagent/Task_Management_": {
@@ -59410,7 +59546,7 @@
     },
     "dataagent/Create_a_New_Knowledge_Base": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Create_a_New_Knowledge_Base",
-      "title": "Create a New Knowledge Base",
+      "title": "New an Enterprise Knowledge Base",
       "index_only": true
     },
     "dataagent/manage-enterprise-knowledge-base-permissions": {
@@ -59430,7 +59566,7 @@
     },
     "dataagent/Manage_Personal_Knowledge_Base": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Manage_Personal_Knowledge_Base",
-      "title": "Manage Personal Knowledge Base",
+      "title": "Manage a Personal Knowledge Base",
       "index_only": true
     },
     "dataagent/Knowledge_Graph": {
@@ -59660,7 +59796,7 @@
     },
     "dataagent/Enterprise_Knowledge_Engine_OpenAPI": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/Enterprise_Knowledge_Engine_OpenAPI",
-      "title": "Introduction to Enterprise Knowledge Engine OpenAPI",
+      "title": "Introduction to VeKnow OpenAPI",
       "index_only": true
     },
     "dataagent/create-temporary-token": {
@@ -59700,7 +59836,12 @@
     },
     "dataagent/query-document": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/query-document",
-      "title": "Query Document",
+      "title": "Query Document (GET)",
+      "index_only": true
+    },
+    "dataagent/query-document-post": {
+      "url": "https://docs.byteplus.com/en/docs/dataagent/query-document-post",
+      "title": "Query Document (POST)",
       "index_only": true
     },
     "dataagent/document-recall": {
@@ -59908,6 +60049,11 @@
       "title": "V4 Session Message List",
       "index_only": true
     },
+    "dataagent/query-label-filter-candidates": {
+      "url": "https://docs.byteplus.com/en/docs/dataagent/query-label-filter-candidates",
+      "title": "Query Label Filter Candidates",
+      "index_only": true
+    },
     "dataagent/query-label-list": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/query-label-list",
       "title": "Query Label List",
@@ -60106,6 +60252,11 @@
     "dataagent/get-the-sublist-of-personal-knowledge-base-resources": {
       "url": "https://docs.byteplus.com/en/docs/dataagent/get-the-sublist-of-personal-knowledge-base-resources",
       "title": "Get the Sublist of Personal Knowledge Base Resources",
+      "index_only": true
+    },
+    "dataagent/search-personal-wiki-workspace-resources": {
+      "url": "https://docs.byteplus.com/en/docs/dataagent/search-personal-wiki-workspace-resources",
+      "title": "Search Personal Wiki Workspace Resources",
       "index_only": true
     },
     "dataagent/upload-structured-file": {
@@ -61073,6 +61224,11 @@
       "title": "Attaching a network instance",
       "index_only": true
     },
+    "directconnect/creating-a-network-instance-attachment": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/creating-a-network-instance-attachment",
+      "title": "Creating a network instance attachment",
+      "index_only": true
+    },
     "directconnect/Configuring-a-local-route-and-testing-connectivity": {
       "url": "https://docs.byteplus.com/en/docs/directconnect/Configuring-a-local-route-and-testing-connectivity",
       "title": "Configuring on-premises routing and testing connectivity",
@@ -61096,6 +61252,11 @@
     "directconnect/Modify-dedicated-line-bandwidth": {
       "url": "https://docs.byteplus.com/en/docs/directconnect/Modify-dedicated-line-bandwidth",
       "title": "Modifying bandwidth for a Direct Connect Connection",
+      "index_only": true
+    },
+    "directconnect/Managing_encryption_mode": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Managing_encryption_mode",
+      "title": "Managing encryption mode",
       "index_only": true
     },
     "directconnect/Managing-Direct-Connect-connections": {
@@ -61171,6 +61332,11 @@
     "directconnect/Modifying-the-virtual-interface-bandwidth-limit": {
       "url": "https://docs.byteplus.com/en/docs/directconnect/Modifying-the-virtual-interface-bandwidth-limit",
       "title": "Modifying bandwidth cap for a Virtual Interface",
+      "index_only": true
+    },
+    "directconnect/Enabling_IPv6_for_Virtual_Interface": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Enabling_IPv6_for_Virtual_Interface",
+      "title": "Enabling IPv6 for Virtual Interface",
       "index_only": true
     },
     "directconnect/Delete-shared-Direct-Connect-Virtual-Interface": {
@@ -61363,6 +61529,16 @@
       "title": "Interconnecting multiple data centers via Direct Connect with static routing",
       "index_only": true
     },
+    "directconnect/Configuration_examples_for_on-premises_data_centers_in_static_routing": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Configuration_examples_for_on-premises_data_centers_in_static_routing",
+      "title": "Configuration examples for on-premises data centers with static routes",
+      "index_only": true
+    },
+    "directconnect/Configuration_examples_for_on-premises_data_centers_with_BGP": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Configuration_examples_for_on-premises_data_centers_with_BGP",
+      "title": "Configuration examples for on-premises data centers with BGP",
+      "index_only": true
+    },
     "directconnect/Overview-2": {
       "url": "https://docs.byteplus.com/en/docs/directconnect/Overview-2",
       "title": "Overview",
@@ -61461,6 +61637,16 @@
     "directconnect/DescribeDirectConnectConnectionLoaAttributes": {
       "url": "https://docs.byteplus.com/en/docs/directconnect/DescribeDirectConnectConnectionLoaAttributes",
       "title": "DescribeDirectConnectConnectionLoaAttributes - Querying a LOA application for a DC Connection",
+      "index_only": true
+    },
+    "directconnect/AssociateDirectConnectConnectionMacSecKey_-_Associating_a_MACsec_key": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/AssociateDirectConnectConnectionMacSecKey_-_Associating_a_MACsec_key",
+      "title": "AssociateDirectConnectConnectionMacSecKey - Associating a MACsec key",
+      "index_only": true
+    },
+    "directconnect/DisassociateDirectConnectConnectionMacSecKey_-_Disassociating_a_MACsec_key": {
+      "url": "https://docs.byteplus.com/en/docs/directconnect/DisassociateDirectConnectConnectionMacSecKey_-_Disassociating_a_MACsec_key",
+      "title": "DisassociateDirectConnectConnectionMacSecKey - Disassociating a MACsec key",
       "index_only": true
     },
     "directconnect/CreateDirectConnectGateway": {
@@ -61833,16 +62019,6 @@
       "title": "Global Direct Exchange Gateway overview",
       "index_only": true
     },
-    "directconnect/Configuration_examples_for_on-premises_data_centers_in_static_routing": {
-      "url": "https://docs.byteplus.com/en/docs/directconnect/Configuration_examples_for_on-premises_data_centers_in_static_routing",
-      "title": "Configuration examples for on-premises data centers in static routing",
-      "index_only": true
-    },
-    "directconnect/Configuration_examples_for_on-premises_data_centers_with_BGP": {
-      "url": "https://docs.byteplus.com/en/docs/directconnect/Configuration_examples_for_on-premises_data_centers_with_BGP",
-      "title": "Configuration examples for on-premises data centers with BGP",
-      "index_only": true
-    },
     "dms/New-feature-release-notes": {
       "url": "https://docs.byteplus.com/en/docs/dms/New-feature-release-notes",
       "title": "New feature release notes",
@@ -62136,6 +62312,31 @@
     "dms/Service-Specific-Terms-for-BytePlus-Storage-Products-and-Services": {
       "url": "https://docs.byteplus.com/en/docs/dms/Service-Specific-Terms-for-BytePlus-Storage-Products-and-Services",
       "title": "Service-Specific Terms for BytePlus Storage Products and Services",
+      "index_only": true
+    },
+    "dola-work/get-to-know-dola-work": {
+      "url": "https://docs.byteplus.com/en/docs/dola-work/get-to-know-dola-work",
+      "title": "Get to know Dola Work",
+      "index_only": true
+    },
+    "dola-work/account": {
+      "url": "https://docs.byteplus.com/en/docs/dola-work/account",
+      "title": "Log in and manage accounts",
+      "index_only": true
+    },
+    "dola-work/promotional-credits": {
+      "url": "https://docs.byteplus.com/en/docs/dola-work/promotional-credits",
+      "title": "Overview of limited-time promotional credits",
+      "index_only": true
+    },
+    "dola-work/plan-benefits": {
+      "url": "https://docs.byteplus.com/en/docs/dola-work/plan-benefits",
+      "title": "Overview of Dola Team plan benefits",
+      "index_only": true
+    },
+    "dola-work/credits-and-usage": {
+      "url": "https://docs.byteplus.com/en/docs/dola-work/credits-and-usage",
+      "title": "Dola Team credits and usage",
       "index_only": true
     },
     "domain-names/introduction_en": {
@@ -73863,11 +74064,6 @@
       "title": "Deleting an endpoint",
       "index_only": true
     },
-    "privatelink/Creating_a_GWLB_endpoint": {
-      "url": "https://docs.byteplus.com/en/docs/privatelink/Creating_a_GWLB_endpoint",
-      "title": "Creating a GWLB endpoint",
-      "index_only": true
-    },
     "privatelink/Monitor-01": {
       "url": "https://docs.byteplus.com/en/docs/privatelink/Monitor-01",
       "title": "Viewing monitoring data",
@@ -77128,6 +77324,11 @@
       "title": "Configure OIDC login for JumpServer",
       "index_only": true
     },
+    "sealsuite/oidc-single-sign-on-troubleshooting-guide": {
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/oidc-single-sign-on-troubleshooting-guide",
+      "title": "Troubleshooting OIDC single sign-on",
+      "index_only": true
+    },
     "sealsuite/docs-device-management-overview": {
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-device-management-overview",
       "title": "Assets overview",
@@ -78035,7 +78236,7 @@
     },
     "sealsuite/docs-6zjnstxl2m": {
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-6zjnstxl2m",
-      "title": "Adding a Lark robot",
+      "title": "Adding a Feishu robot",
       "index_only": true
     },
     "sealsuite/docs-zya0oh878g": {
@@ -78193,8 +78394,8 @@
       "title": "SealSuite SD-WAN domain scheduling principles and rules",
       "index_only": true
     },
-    "sealsuite/downloding-the-sealsuite-client": {
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/downloding-the-sealsuite-client",
+    "sealsuite/downloading-the-sealsuite-client": {
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/downloading-the-sealsuite-client",
       "title": "Downloading the SealSuite client",
       "index_only": true
     },
@@ -78461,6 +78662,16 @@
     "seedream/canvas-pro-user-guide": {
       "url": "https://docs.byteplus.com/en/docs/seedream/canvas-pro-user-guide",
       "title": "Canvas Pro User Guide",
+      "index_only": true
+    },
+    "seedream/individual-guide": {
+      "url": "https://docs.byteplus.com/en/docs/seedream/individual-guide",
+      "title": "Lumina Asset Library User Guide (Individual plan)",
+      "index_only": true
+    },
+    "seedream/team-guide": {
+      "url": "https://docs.byteplus.com/en/docs/seedream/team-guide",
+      "title": "Lumina Asset Library and Team Collaboration User Guide (Team plan)",
       "index_only": true
     },
     "seedream/one-click-deployment": {
@@ -79430,7 +79641,7 @@
     },
     "tls/Configure-indexes-2": {
       "url": "https://docs.byteplus.com/en/docs/tls/Configure-indexes-2",
-      "title": "Configure index",
+      "title": "Configure indexes",
       "index_only": true
     },
     "tls/Rebuild-indexes-2": {
@@ -80021,6 +80232,11 @@
     "tls/CloudLens_for_CLB": {
       "url": "https://docs.byteplus.com/en/docs/tls/CloudLens_for_CLB",
       "title": "CloudLens for CLB",
+      "index_only": true
+    },
+    "tls/cloud-lens-for-cdn": {
+      "url": "https://docs.byteplus.com/en/docs/tls/cloud-lens-for-cdn",
+      "title": "CloudLens for CDN",
       "index_only": true
     },
     "tls/OpenClaw_Observability": {
@@ -81420,7 +81636,7 @@
     },
     "tls/Monitore-LogCollector": {
       "url": "https://docs.byteplus.com/en/docs/tls/Monitore-LogCollector",
-      "title": "Monitore LogCollector",
+      "title": "Monitor LogCollector",
       "index_only": true
     },
     "tls/Transfer-data-through-flink": {
@@ -81815,7 +82031,7 @@
     },
     "tos/Lifecycle-rules-overview": {
       "url": "https://docs.byteplus.com/en/docs/tos/Lifecycle-rules-overview",
-      "title": "Lifecycle Rules Overview",
+      "title": "Lifecycle overview",
       "index_only": true
     },
     "tos/Lifecycle-rules-cost-description": {
@@ -81880,7 +82096,7 @@
     },
     "tos/Set-bucket-tag": {
       "url": "https://docs.byteplus.com/en/docs/tos/Set-bucket-tag",
-      "title": "Seting Bucket Tag",
+      "title": "Tagging buckets",
       "index_only": true
     },
     "tos/docs-overview_1": {
@@ -81988,14 +82204,14 @@
       "title": "Overview",
       "index_only": true
     },
-    "tos/docs-versioning-related-operations": {
-      "url": "https://docs.byteplus.com/en/docs/tos/docs-versioning-related-operations",
-      "title": "Using versioning",
-      "index_only": true
-    },
     "tos/docs-enabling-and-suspending-versioning": {
       "url": "https://docs.byteplus.com/en/docs/tos/docs-enabling-and-suspending-versioning",
       "title": "Enabling and Suspending Versioning",
+      "index_only": true
+    },
+    "tos/docs-versioning-related-operations": {
+      "url": "https://docs.byteplus.com/en/docs/tos/docs-versioning-related-operations",
+      "title": "Using versioning",
       "index_only": true
     },
     "tos/Multi-az-redundancy": {
@@ -82135,7 +82351,7 @@
     },
     "tos/docs-changing-the-file-storage-type": {
       "url": "https://docs.byteplus.com/en/docs/tos/docs-changing-the-file-storage-type",
-      "title": "Changing the File Storage Type",
+      "title": "Changing object storage type",
       "index_only": true
     },
     "tos/docs-deleting-a-file": {
@@ -82400,7 +82616,7 @@
     },
     "tos/Create-single-region-access-point": {
       "url": "https://docs.byteplus.com/en/docs/tos/Create-single-region-access-point",
-      "title": "Create Single-Region Access Point",
+      "title": "Creating single-region access points",
       "index_only": true
     },
     "tos/Use-a-single-region-access-point": {
@@ -82635,7 +82851,7 @@
     },
     "tos/docs-overview_7": {
       "url": "https://docs.byteplus.com/en/docs/tos/docs-overview_7",
-      "title": "Media Processing Overview",
+      "title": "Overview",
       "index_only": true
     },
     "tos/docs-video-frame-capture": {
@@ -82650,7 +82866,7 @@
     },
     "tos/Accessing-private-m3u8-files": {
       "url": "https://docs.byteplus.com/en/docs/tos/Accessing-private-m3u8-files",
-      "title": "Accessing Private m3u8 Files",
+      "title": "Accessing private m3u8 files",
       "index_only": true
     },
     "tos/Video-transcoding": {
@@ -83080,7 +83296,7 @@
     },
     "tos/Install-tos-browser": {
       "url": "https://docs.byteplus.com/en/docs/tos/Install-tos-browser",
-      "title": "Install TOS Browser",
+      "title": "Installing TOS Browser",
       "index_only": true
     },
     "tos/Log-in-to-tos-browser": {
@@ -90931,6 +91147,11 @@
     "transitrouter/Best-practice-overview": {
       "url": "https://docs.byteplus.com/en/docs/transitrouter/Best-practice-overview",
       "title": "Best practice overview",
+      "index_only": true
+    },
+    "transitrouter/enabling-cloud-connectivity-between-different-vpcs": {
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/enabling-cloud-connectivity-between-different-vpcs",
+      "title": "Enabling cloud connectivity between different VPCs",
       "index_only": true
     },
     "transitrouter/Best-Practices-01": {
@@ -100225,7 +100446,7 @@
     },
     "vpc/Limits": {
       "url": "https://docs.byteplus.com/en/docs/vpc/Limits",
-      "title": "Limits",
+      "title": "Limitations",
       "index_only": true
     },
     "vpc/Regions-and-Availability-Zones": {
@@ -100355,7 +100576,12 @@
     },
     "vpc/Publishing-or-canceling-a-route-for-a-CEN": {
       "url": "https://docs.byteplus.com/en/docs/vpc/Publishing-or-canceling-a-route-for-a-CEN",
-      "title": "Publishing/withdrawing routes in CEN",
+      "title": "Publishing/Withdrawing a route",
+      "index_only": true
+    },
+    "vpc/accepting-rejecting-dxgw-propagated-routes": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/accepting-rejecting-dxgw-propagated-routes",
+      "title": "Accepting/Rejecting DXGW propagated routes",
       "index_only": true
     },
     "vpc/Server-Group-Overview": {
@@ -100528,6 +100754,11 @@
       "title": "Security group use cases",
       "index_only": true
     },
+    "vpc/path-analysis": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/path-analysis",
+      "title": "Path reachability analysis",
+      "index_only": true
+    },
     "vpc/Network-ACL-overview": {
       "url": "https://docs.byteplus.com/en/docs/vpc/Network-ACL-overview",
       "title": "Network ACL overview",
@@ -100586,6 +100817,36 @@
     "vpc/Deleting-the-prefix-list": {
       "url": "https://docs.byteplus.com/en/docs/vpc/Deleting-the-prefix-list",
       "title": "Deleting a prefix list",
+      "index_only": true
+    },
+    "vpc/port-list-overview": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/port-list-overview",
+      "title": "Port list overview",
+      "index_only": true
+    },
+    "vpc/creating-a-port-list": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/creating-a-port-list",
+      "title": "Creating a port list",
+      "index_only": true
+    },
+    "vpc/editing-a-port-list": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/editing-a-port-list",
+      "title": "Editing a port list",
+      "index_only": true
+    },
+    "vpc/adding-deleting-the-port-list-entries": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/adding-deleting-the-port-list-entries",
+      "title": "Adding/Deleting the port list entries",
+      "index_only": true
+    },
+    "vpc/querying-port-list-associated-resources": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/querying-port-list-associated-resources",
+      "title": "Querying port list associated resources",
+      "index_only": true
+    },
+    "vpc/deleting-a-port-list": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/deleting-a-port-list",
+      "title": "Deleting a port list",
       "index_only": true
     },
     "vpc/HAVIP-overview": {
@@ -101293,11 +101554,6 @@
       "title": "ModifySecurityGroupIngressRules - Modifying an inbound rule",
       "index_only": true
     },
-    "vpc/authorize-security-group-egress-batch-api": {
-      "url": "https://docs.byteplus.com/en/docs/vpc/authorize-security-group-egress-batch-api",
-      "title": "AuthorizeSecurityGroupEgressBatch-Adding outbound rules for security groups",
-      "index_only": true
-    },
     "vpc/delete-security-group-batch-api": {
       "url": "https://docs.byteplus.com/en/docs/vpc/delete-security-group-batch-api",
       "title": "DeleteSecurityGroupBatch-Deleting the security groups",
@@ -101328,6 +101584,11 @@
       "title": "AuthorizeSecurityGroupIngressBatch-Adding inbound rules for security groups",
       "index_only": true
     },
+    "vpc/authorize-security-group-egress-batch-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/authorize-security-group-egress-batch-api",
+      "title": "AuthorizeSecurityGroupEgressBatch-Adding outbound rules for security groups",
+      "index_only": true
+    },
     "vpc/CreatePrefixList": {
       "url": "https://docs.byteplus.com/en/docs/vpc/CreatePrefixList",
       "title": "CreatePrefixList - Creating a prefix list instance",
@@ -101356,6 +101617,31 @@
     "vpc/ModifyPrefixList": {
       "url": "https://docs.byteplus.com/en/docs/vpc/ModifyPrefixList",
       "title": "ModifyPrefixList - Updating a prefix list instance",
+      "index_only": true
+    },
+    "vpc/delete-port-range-list-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/delete-port-range-list-api",
+      "title": "DeletePortRangeList - Deleting a port list",
+      "index_only": true
+    },
+    "vpc/modify-port-range-list-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/modify-port-range-list-api",
+      "title": "ModifyPortRangeList - Modifying a port list",
+      "index_only": true
+    },
+    "vpc/describe-port-range-lists-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/describe-port-range-lists-api",
+      "title": "DescribePortRangeLists - Querying a port list",
+      "index_only": true
+    },
+    "vpc/describe-port-range-list-associations-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/describe-port-range-list-associations-api",
+      "title": "DescribePortRangeListAssociations - Querying the port list associations",
+      "index_only": true
+    },
+    "vpc/create-port-range-list-api": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/create-port-range-list-api",
+      "title": "CreatePortRangeList - Creating a port list",
       "index_only": true
     },
     "vpc/CreateHaVip": {
@@ -101593,6 +101879,186 @@
       "title": "API release notes",
       "index_only": true
     },
+    "vpc/CreateIpam": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpam",
+      "title": "CreateIpam - Creating an IPAM instance",
+      "index_only": true
+    },
+    "vpc/DeleteIpam": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpam",
+      "title": "DeleteIpam - Deleting an IPAM instance",
+      "index_only": true
+    },
+    "vpc/DescribeIpams": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpams",
+      "title": "DescribeIpams - Querying the qualified IPAM instances",
+      "index_only": true
+    },
+    "vpc/ModifyIpam": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpam",
+      "title": "ModifyIpam - Modifying the IPAM instance information",
+      "index_only": true
+    },
+    "vpc/ListTagsForIpamResources": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ListTagsForIpamResources",
+      "title": "ListTagsForIpamResources - Querying the tag list",
+      "index_only": true
+    },
+    "vpc/UntagIpamResources": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/UntagIpamResources",
+      "title": "UntagIpamResources - Disassociating a user tag",
+      "index_only": true
+    },
+    "vpc/TagIpamResources": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/TagIpamResources",
+      "title": "TagIpamResources - Adding a custom tag",
+      "index_only": true
+    },
+    "vpc/EnableIpamOrganizationTrustedService": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/EnableIpamOrganizationTrustedService",
+      "title": "EnableIpamOrganizationTrustedService - Registering an IPAM as a trusted service for organization",
+      "index_only": true
+    },
+    "vpc/DisableIpamOrganizationTrustedService": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DisableIpamOrganizationTrustedService",
+      "title": "DisableIpamOrganizationTrustedService - Unregistering an IPAM from organization trusted service",
+      "index_only": true
+    },
+    "vpc/DescribeIpamOrganizationAccount": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamOrganizationAccount",
+      "title": "DescribeIpamOrganizationAccount - Querying the IPAM organization integration status of the current account",
+      "index_only": true
+    },
+    "vpc/CreateIpamScope": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamScope",
+      "title": "Create Ipam Scope - Creating an IPAM scope",
+      "index_only": true
+    },
+    "vpc/ModifyIpamScope": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamScope",
+      "title": "ModifyIpamScope - Modifying an IPAM scope",
+      "index_only": true
+    },
+    "vpc/DescribeIpamScopes": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamScopes",
+      "title": "DescribeIpamScopes - Querying the IPAM scope list",
+      "index_only": true
+    },
+    "vpc/DeleteIpamScope": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamScope",
+      "title": "DeleteIpamScope - Deleting an IPAM scope",
+      "index_only": true
+    },
+    "vpc/DescribeIpamScopeStats": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamScopeStats",
+      "title": "DescribeIpamScopeStats - Viewing the IPAM scope statistics",
+      "index_only": true
+    },
+    "vpc/CreateIpamPool": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamPool",
+      "title": "CreateIpamPool - Creating an IPAM pool",
+      "index_only": true
+    },
+    "vpc/DeleteIpamPool": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamPool",
+      "title": "DeleteIpamPool - Deleting an IPAM pool",
+      "index_only": true
+    },
+    "vpc/DescribeIpamPools": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPools",
+      "title": "DescribeIpamPools - Querying the qualified IPAM pools",
+      "index_only": true
+    },
+    "vpc/ModifyIpamPool": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamPool",
+      "title": "ModifyIpamPool - Modifying the IPAM pool information",
+      "index_only": true
+    },
+    "vpc/GetIpamPoolAvailableCidr": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/GetIpamPoolAvailableCidr",
+      "title": "GetIpamPoolAvailableCidr - Getting the available CIDR from pool",
+      "index_only": true
+    },
+    "vpc/ReleaseIpamPoolAllocation": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ReleaseIpamPoolAllocation",
+      "title": "ReleaseIpamPoolAllocation - Releasing the custom allocation",
+      "index_only": true
+    },
+    "vpc/DescribeIpamPoolAllocations": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPoolAllocations",
+      "title": "DescribeIpamPoolAllocations - Querying allocation information of an IPAM pool",
+      "index_only": true
+    },
+    "vpc/DescribeIpamPoolCidrs": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPoolCidrs",
+      "title": "DescribeIpamPoolCidrs - Querying the IPAM pool CIDRs",
+      "index_only": true
+    },
+    "vpc/ProvisionIpamPoolCidr": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ProvisionIpamPoolCidr",
+      "title": "ProvisionIpamPoolCidr - Adding the pre-populated CIDR to the pool",
+      "index_only": true
+    },
+    "vpc/DeprovisionIpamPoolCidr": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeprovisionIpamPoolCidr",
+      "title": "DeprovisionIpamPoolCidr - Canceling the pre-populated CIDR",
+      "index_only": true
+    },
+    "vpc/CreateIpamPoolAllocation": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamPoolAllocation",
+      "title": "CreateIpamPoolAllocation - Custom allocating the CIDR",
+      "index_only": true
+    },
+    "vpc/CreateIpamResourceDiscovery": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamResourceDiscovery",
+      "title": "CreateIpamResourceDiscovery - Creating a custom IPAM resource discovery",
+      "index_only": true
+    },
+    "vpc/ModifyIpamResourceDiscovery": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamResourceDiscovery",
+      "title": "ModifyIpamResourceDiscovery - Modifying the IPAM resource discovery information",
+      "index_only": true
+    },
+    "vpc/ModifyIpamResourceCidr": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamResourceCidr",
+      "title": "ModifyIpamResourceCidr - Modifying the IPAM scope or monitoring status of a resource CIDR",
+      "index_only": true
+    },
+    "vpc/DescribeIpamResourceDiscoveries": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceDiscoveries",
+      "title": "DescribeIpamResourceDiscoveries - Viewing the resource discovery details",
+      "index_only": true
+    },
+    "vpc/DescribeIpamResourceCidrs": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceCidrs",
+      "title": "DescribeIpamResourceCidrs - Viewing the information of IPAM resource discovery CIDRs",
+      "index_only": true
+    },
+    "vpc/DescribeIpamResourceDiscoveryAssociations": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceDiscoveryAssociations",
+      "title": "DescribeIpamResourceDiscoveryAssociations - Viewing the association information of IPAM resource discovery",
+      "index_only": true
+    },
+    "vpc/DescribeIpamDiscoveredResourceCidrs": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamDiscoveredResourceCidrs",
+      "title": "DescribeIpamDiscoveredResourceCidrs - Viewing the information of resource discovery resource CIDR",
+      "index_only": true
+    },
+    "vpc/AssociateIpamResourceDiscovery": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/AssociateIpamResourceDiscovery",
+      "title": "AssociateIpamResourceDiscovery - Associating an IPAM resource discovery with IPAM instance",
+      "index_only": true
+    },
+    "vpc/DisassociateIpamResourceDiscovery": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DisassociateIpamResourceDiscovery",
+      "title": "DisassociateIpamResourceDiscovery - Disassociating the custom IPAM resource discovery from IPAM instance",
+      "index_only": true
+    },
+    "vpc/DeleteIpamResourceDiscovery": {
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamResourceDiscovery",
+      "title": "DeleteIpamResourceDiscovery - Deleting a custom IPAM resource discovery",
+      "index_only": true
+    },
     "vpc/VPC-FAQ": {
       "url": "https://docs.byteplus.com/en/docs/vpc/VPC-FAQ",
       "title": "Virtual Private Cloud FAQ",
@@ -101700,12 +102166,12 @@
     },
     "vpn/VPN-gateway-billing": {
       "url": "https://docs.byteplus.com/en/docs/vpn/VPN-gateway-billing",
-      "title": "Billing for VPN gateway",
+      "title": "VPN gateway billing",
       "index_only": true
     },
     "vpn/IPsec-VPN-connection-billing": {
       "url": "https://docs.byteplus.com/en/docs/vpn/IPsec-VPN-connection-billing",
-      "title": "Billing for IPsec-VPN connection",
+      "title": "IPsec-VPN connection billing",
       "index_only": true
     },
     "vpn/Upgrade-and-downgrade": {
@@ -102025,7 +102491,7 @@
     },
     "vpn/Troubleshooting-and-solutions-for-IPsec-VPN-connection-issues": {
       "url": "https://docs.byteplus.com/en/docs/vpn/Troubleshooting-and-solutions-for-IPsec-VPN-connection-issues",
-      "title": "Troubleshooting and solutions for IPsec-VPN connection issues",
+      "title": "IPsec-VPN connection troubleshooting and solutions",
       "index_only": true
     },
     "vpn/Best-practice-overview": {

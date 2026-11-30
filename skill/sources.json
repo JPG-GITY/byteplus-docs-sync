@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:43:05.449792+00:00",
+  "generated_at": "2026-11-30T18:42:30.805186+00:00",
   "note": "Canonical BytePlus doc URLs. If a detail is missing from the reference files, fetch the matching url live before answering.",
   "entries": [
     {
@@ -1882,6 +1882,12 @@
     },
     {
       "product": "ArkClaw",
+      "id": "delete-arkclaw",
+      "title": "Deleting ArkClaw",
+      "url": "https://docs.byteplus.com/en/docs/ArkClaw/delete-arkclaw"
+    },
+    {
+      "product": "ArkClaw",
       "id": "managing-network-permissions",
       "title": "Managing network permissions",
       "url": "https://docs.byteplus.com/en/docs/ArkClaw/managing-network-permissions"
@@ -2224,8 +2230,14 @@
     },
     {
       "product": "Cloud_Data_Transfer",
+      "id": "Billing",
+      "title": "Billing overview",
+      "url": "https://docs.byteplus.com/en/docs/Cloud_Data_Transfer/Billing"
+    },
+    {
+      "product": "Cloud_Data_Transfer",
       "id": "Billing_overview",
-      "title": "Billing",
+      "title": "Billing overview",
       "url": "https://docs.byteplus.com/en/docs/Cloud_Data_Transfer/Billing_overview"
     },
     {
@@ -3292,6 +3304,12 @@
     },
     {
       "product": "DBW",
+      "id": "creating-a-data-import-ticket-for-pg",
+      "title": "Creating a data import ticket",
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-data-import-ticket-for-pg"
+    },
+    {
+      "product": "DBW",
       "id": "creating-a-data-import-ticket_for_mongodb",
       "title": "Creating a data import ticket",
       "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-data-import-ticket_for_mongodb"
@@ -3313,6 +3331,12 @@
       "id": "creating-a-full-database-export-ticket-for-mongodb",
       "title": "Creating a full database export ticket",
       "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-full-database-export-ticket-for-mongodb"
+    },
+    {
+      "product": "DBW",
+      "id": "creating-a-full-database-export-ticket-for-pg",
+      "title": "Creating a full database export ticket",
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-a-full-database-export-ticket-for-pg"
     },
     {
       "product": "DBW",
@@ -3373,6 +3397,12 @@
       "id": "creating-an-sql-result-set-export-ticket",
       "title": "Creating an SQL result set export ticket",
       "url": "https://docs.byteplus.com/en/docs/DBW/creating-an-sql-result-set-export-ticket"
+    },
+    {
+      "product": "DBW",
+      "id": "creating-an-sql-result-set-export-ticket-for-pg",
+      "title": "Creating an SQL result set export ticket",
+      "url": "https://docs.byteplus.com/en/docs/DBW/creating-an-sql-result-set-export-ticket-for-pg"
     },
     {
       "product": "DBW",
@@ -3544,9 +3574,21 @@
     },
     {
       "product": "DBW",
+      "id": "describeinstances",
+      "title": "DescribeInstances",
+      "url": "https://docs.byteplus.com/en/docs/DBW/describeinstances"
+    },
+    {
+      "product": "DBW",
       "id": "describeslowlogs",
       "title": "DescribeSlowLogs",
       "url": "https://docs.byteplus.com/en/docs/DBW/describeslowlogs"
+    },
+    {
+      "product": "DBW",
+      "id": "describesqlauditstatus",
+      "title": "DescribeSqlAuditStatus",
+      "url": "https://docs.byteplus.com/en/docs/DBW/describesqlauditstatus"
     },
     {
       "product": "DBW",
@@ -3685,6 +3727,12 @@
       "id": "historical_commit_records",
       "title": "How to view the historical commit records of a MySQL instance in the cloud database?",
       "url": "https://docs.byteplus.com/en/docs/DBW/historical_commit_records"
+    },
+    {
+      "product": "DBW",
+      "id": "how-can-the-volume-of-audit-logs-be-estimated",
+      "title": "How can I estimate the usage of audit logs?",
+      "url": "https://docs.byteplus.com/en/docs/DBW/how-can-the-volume-of-audit-logs-be-estimated"
     },
     {
       "product": "DBW",
@@ -3835,6 +3883,12 @@
       "id": "manage_clear_table_tickets_NDB",
       "title": "Manage clear table tickets",
       "url": "https://docs.byteplus.com/en/docs/DBW/manage_clear_table_tickets_NDB"
+    },
+    {
+      "product": "DBW",
+      "id": "managing-data-import-and-export-tickets-for-pg",
+      "title": "Managing data import and export tickets",
+      "url": "https://docs.byteplus.com/en/docs/DBW/managing-data-import-and-export-tickets-for-pg"
     },
     {
       "product": "DBW",
@@ -4168,6 +4222,12 @@
     },
     {
       "product": "DBW",
+      "id": "specification-scaling-management-for-pg",
+      "title": "Specification scaling management",
+      "url": "https://docs.byteplus.com/en/docs/DBW/specification-scaling-management-for-pg"
+    },
+    {
+      "product": "DBW",
       "id": "stopsqlkillrule",
       "title": "StopSqlKillRule",
       "url": "https://docs.byteplus.com/en/docs/DBW/stopsqlkillrule"
@@ -4463,7 +4523,7 @@
     {
       "product": "DTS",
       "id": "Creating_a_data_synchronization_task_for_MongoDB_",
-      "title": "Creating a data synchronization task for MongoDB",
+      "title": "MongoDB data synchronization task",
       "url": "https://docs.byteplus.com/en/docs/DTS/Creating_a_data_synchronization_task_for_MongoDB_"
     },
     {
@@ -4654,12 +4714,6 @@
     },
     {
       "product": "DTS",
-      "id": "Introduction_to_data_validation",
-      "title": "Data verification overview",
-      "url": "https://docs.byteplus.com/en/docs/DTS/Introduction_to_data_validation"
-    },
-    {
-      "product": "DTS",
       "id": "Managing_migration_evaluation_tasks",
       "title": "Managing migration evaluation tasks",
       "url": "https://docs.byteplus.com/en/docs/DTS/Managing_migration_evaluation_tasks"
@@ -4825,12 +4879,6 @@
       "id": "Overview",
       "title": "FAQs overview",
       "url": "https://docs.byteplus.com/en/docs/DTS/Overview"
-    },
-    {
-      "product": "DTS",
-      "id": "Overview_of_synchronization_solutions",
-      "title": "Synchronization solution overview",
-      "url": "https://docs.byteplus.com/en/docs/DTS/Overview_of_synchronization_solutions"
     },
     {
       "product": "DTS",
@@ -5105,7 +5153,7 @@
     {
       "product": "DTS",
       "id": "Synchronizing_to_the_Volcano_Engine_Document_Database_for_MongoDB",
-      "title": "Synchronizing to Volcano Engine Document Database for MongoDB",
+      "title": "Synchronizing to Volcengine Database for MongoDB",
       "url": "https://docs.byteplus.com/en/docs/DTS/Synchronizing_to_the_Volcano_Engine_Document_Database_for_MongoDB"
     },
     {
@@ -5488,6 +5536,36 @@
     },
     {
       "product": "DTS",
+      "id": "creating-a-data-migration-task-for-supabase",
+      "title": "Create Supabase data migration task",
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-migration-task-for-supabase"
+    },
+    {
+      "product": "DTS",
+      "id": "creating-a-data-subscription-task-for-byteplus-database-for-mongodb",
+      "title": "Creating a data subscription task for Volcengine Database for MongoDB",
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-byteplus-database-for-mongodb"
+    },
+    {
+      "product": "DTS",
+      "id": "creating-a-data-subscription-task-for-mongodb",
+      "title": "Creating a data subscription task for MongoDB",
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb"
+    },
+    {
+      "product": "DTS",
+      "id": "creating-a-data-subscription-task-for-mongodb-connected-over-express-network",
+      "title": "Creating a data subscription task for MongoDB connected over express network",
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb-connected-over-express-network"
+    },
+    {
+      "product": "DTS",
+      "id": "creating-a-data-subscription-task-for-mongodb-connected-over-public-network",
+      "title": "Creating a data subscription task for MongoDB connected over public network",
+      "url": "https://docs.byteplus.com/en/docs/DTS/creating-a-data-subscription-task-for-mongodb-connected-over-public-network"
+    },
+    {
+      "product": "DTS",
       "id": "creating_and_initiating_a_data_subscription_task",
       "title": "Creating and starting a data subscription task",
       "url": "https://docs.byteplus.com/en/docs/DTS/creating_and_initiating_a_data_subscription_task"
@@ -5519,7 +5597,7 @@
     {
       "product": "DTS",
       "id": "creating_mongodb_data_migration_tasks",
-      "title": "Creating a data migration task for MongDB",
+      "title": "MongoDB data migration task",
       "url": "https://docs.byteplus.com/en/docs/DTS/creating_mongodb_data_migration_tasks"
     },
     {
@@ -5821,6 +5899,12 @@
       "id": "glossary",
       "title": "Glossary",
       "url": "https://docs.byteplus.com/en/docs/DTS/glossary"
+    },
+    {
+      "product": "DTS",
+      "id": "how-to-change-the-target-kafka-cluster-for-a-data-subscription-task",
+      "title": "How to change the target Kafka cluster of a data subscription task?",
+      "url": "https://docs.byteplus.com/en/docs/DTS/how-to-change-the-target-kafka-cluster-for-a-data-subscription-task"
     },
     {
       "product": "DTS",
@@ -6671,7 +6755,7 @@
     {
       "product": "DTS",
       "id": "what_are_the_possible_reasons_for_task_delays_during_data_migration_or_synchronization_tasks",
-      "title": "What are the possible causes of the task delay in data migration or synchronization task?",
+      "title": "What are the possible causes of the task delay in data migration, synchronization, or subscription tasks?",
       "url": "https://docs.byteplus.com/en/docs/DTS/what_are_the_possible_reasons_for_task_delays_during_data_migration_or_synchronization_tasks"
     },
     {
@@ -6725,7 +6809,7 @@
     {
       "product": "DTS",
       "id": "why_does_the_incremental_data_migration_task_keep_running_and_never_end",
-      "title": "When does the incremental phase start after the full data phase is complete? Do incremental tasks stop automatically?",
+      "title": "When does the migration or synchronization task start reading data? How do the full migration and incremental stages connect?",
       "url": "https://docs.byteplus.com/en/docs/DTS/why_does_the_incremental_data_migration_task_keep_running_and_never_end"
     },
     {
@@ -11451,6 +11535,24 @@
       "url": "https://docs.byteplus.com/en/docs/DataWind/Year-on-Year_and_Period-on-Period"
     },
     {
+      "product": "DataWind",
+      "id": "v2-103-0",
+      "title": "V2.103.0",
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-103-0"
+    },
+    {
+      "product": "DataWind",
+      "id": "v2-107-0",
+      "title": "V2.107.0",
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-107-0"
+    },
+    {
+      "product": "DataWind",
+      "id": "v2-109-0",
+      "title": "V2.109.0",
+      "url": "https://docs.byteplus.com/en/docs/DataWind/v2-109-0"
+    },
+    {
       "product": "Dramagic",
       "id": "3Ddirectordesk",
       "title": "3D director desk",
@@ -11501,7 +11603,7 @@
     {
       "product": "Dramagic",
       "id": "Project",
-      "title": "Project",
+      "title": "Projects",
       "url": "https://docs.byteplus.com/en/docs/Dramagic/Project"
     },
     {
@@ -11551,6 +11653,18 @@
       "id": "Watermark",
       "title": "Watermark",
       "url": "https://docs.byteplus.com/en/docs/Dramagic/Watermark"
+    },
+    {
+      "product": "Dramagic",
+      "id": "canvas",
+      "title": "Canvas",
+      "url": "https://docs.byteplus.com/en/docs/Dramagic/canvas"
+    },
+    {
+      "product": "Dramagic",
+      "id": "kyc",
+      "title": "KYC",
+      "url": "https://docs.byteplus.com/en/docs/Dramagic/kyc"
     },
     {
       "product": "E-MapReduce",
@@ -14089,6 +14203,12 @@
       "id": "document-understanding",
       "title": "Document understanding--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/document-understanding"
+    },
+    {
+      "product": "ModelArk",
+      "id": "dream-overview",
+      "title": "Use Dream to organize long-term memory--ModelArk-Byteplus",
+      "url": "https://docs.byteplus.com/en/docs/ModelArk/dream-overview"
     },
     {
       "product": "ModelArk",
@@ -26093,7 +26213,7 @@
     {
       "product": "agentkit",
       "id": "MCP_services",
-      "title": "Creating MCP services",
+      "title": "Method 1: Create MCP services via the deployment method",
       "url": "https://docs.byteplus.com/en/docs/agentkit/MCP_services"
     },
     {
@@ -26233,12 +26353,6 @@
       "id": "PauseSession_-_Pauses_a_sandbox_session_instance",
       "title": "PauseSession - Pauses a sandbox session instance",
       "url": "https://docs.byteplus.com/en/docs/agentkit/PauseSession_-_Pauses_a_sandbox_session_instance"
-    },
-    {
-      "product": "agentkit",
-      "id": "Preset_Skills",
-      "title": "Viewing and using preset skills",
-      "url": "https://docs.byteplus.com/en/docs/agentkit/Preset_Skills"
     },
     {
       "product": "agentkit",
@@ -26788,12 +26902,6 @@
     },
     {
       "product": "agentkit",
-      "id": "Viewing_Skill_change_details",
-      "title": "Viewing skill change details",
-      "url": "https://docs.byteplus.com/en/docs/agentkit/Viewing_Skill_change_details"
-    },
-    {
-      "product": "agentkit",
       "id": "Viewing_agent_runtime_monitoring_data",
       "title": "Viewing agent runtime monitoring data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/Viewing_agent_runtime_monitoring_data"
@@ -27004,9 +27112,21 @@
     },
     {
       "product": "agentkit",
+      "id": "create-mcp-service-other-ways",
+      "title": "Method 2: Create MCP services via the \"Import MCP service\"/\"HTTP to MCP\" method",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-service-other-ways"
+    },
+    {
+      "product": "agentkit",
       "id": "create-permission-policy-space",
       "title": "Creating permission policy spaces",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-permission-policy-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-pre-action",
+      "title": "Prerequisites for creating MCP services",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-pre-action"
     },
     {
       "product": "agentkit",
@@ -47915,7 +48035,7 @@
     {
       "product": "byteplus-livesaas",
       "id": "account-data-isolation-for-ai-live",
-      "title": "Account data isolation for AI Live",
+      "title": "AI Live permission management",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/account-data-isolation-for-ai-live"
     },
     {
@@ -47971,6 +48091,12 @@
       "id": "ai-analysis-overview",
       "title": "AI Analysis Overview",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-analysis-overview"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "ai-live-multi-product-best-practices",
+      "title": "Running multi-product AI livestreams on TikTok",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-live-multi-product-best-practices"
     },
     {
       "product": "byteplus-livesaas",
@@ -49255,6 +49381,12 @@
       "id": "going-live-on-shopee-via-rtmp",
       "title": "Going live on Shopee via RTMP",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/going-live-on-shopee-via-rtmp"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "going-live-on-xiaohongshu-via-rtmp",
+      "title": "Going live on Xiaohongshu via RTMP",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/going-live-on-xiaohongshu-via-rtmp"
     },
     {
       "product": "byteplus-livesaas",
@@ -52849,6 +52981,12 @@
       "id": "configure-tts",
       "title": "Configure TTS",
       "url": "https://docs.byteplus.com/en/docs/byteplus-rtc/configure-tts"
+    },
+    {
+      "product": "byteplus-rtc",
+      "id": "conversation-ai-api-call",
+      "title": "API Call",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-rtc/conversation-ai-api-call"
     },
     {
       "product": "byteplus-rtc",
@@ -57646,6 +57784,12 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "docs-tiktok-minis-short-drama-integration",
+      "title": "TikTok Minis: Integration and best practices",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-tiktok-minis-short-drama-integration"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "docs-timestamp-",
       "title": "Anti-hotlinking with timestamp",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-timestamp-"
@@ -59155,6 +59299,12 @@
       "id": "Speech_Console_Guide",
       "title": "Speech Console Guide",
       "url": "https://docs.byteplus.com/en/docs/byteplusvoice/Speech_Console_Guide"
+    },
+    {
+      "product": "byteplusvoice",
+      "id": "audiotags",
+      "title": "Using Audio Tags Effectively",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/audiotags"
     },
     {
       "product": "byteplusvoice",
@@ -68963,7 +69113,7 @@
     {
       "product": "dataagent",
       "id": "Create_a_New_Knowledge_Base",
-      "title": "Create a New Knowledge Base",
+      "title": "New an Enterprise Knowledge Base",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Create_a_New_Knowledge_Base"
     },
     {
@@ -69041,7 +69191,7 @@
     {
       "product": "dataagent",
       "id": "Data_Access_Overview",
-      "title": "Data Access Overview",
+      "title": "Knowledge Engineering Overview",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Data_Access_Overview"
     },
     {
@@ -69377,7 +69527,7 @@
     {
       "product": "dataagent",
       "id": "Enterprise_Knowledge_Engine_OpenAPI",
-      "title": "Introduction to Enterprise Knowledge Engine OpenAPI",
+      "title": "Introduction to VeKnow OpenAPI",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Enterprise_Knowledge_Engine_OpenAPI"
     },
     {
@@ -69845,7 +69995,7 @@
     {
       "product": "dataagent",
       "id": "Intelligent_Marking_Overview",
-      "title": "Intelligent Marking Overview",
+      "title": "Overview of Multimodal Data Processing",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Intelligent_Marking_Overview"
     },
     {
@@ -69875,7 +70025,7 @@
     {
       "product": "dataagent",
       "id": "Internet_Public_Chain",
-      "title": "Internet Public Chain",
+      "title": "Internet Public URL",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Internet_Public_Chain"
     },
     {
@@ -70109,7 +70259,7 @@
     {
       "product": "dataagent",
       "id": "Manage_Personal_Knowledge_Base",
-      "title": "Manage Personal Knowledge Base",
+      "title": "Manage a Personal Knowledge Base",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Manage_Personal_Knowledge_Base"
     },
     {
@@ -70169,7 +70319,7 @@
     {
       "product": "dataagent",
       "id": "Miracle_Data",
-      "title": "Miracle Data",
+      "title": "Sensors Data",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Miracle_Data"
     },
     {
@@ -70433,7 +70583,7 @@
     {
       "product": "dataagent",
       "id": "Overview_of_Enterprise_Knowledge_Engine",
-      "title": "Overview of Enterprise Knowledge Engine",
+      "title": "Knowledge Engine VeKnow Overview",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Overview_of_Enterprise_Knowledge_Engine"
     },
     {
@@ -71572,6 +71722,12 @@
     },
     {
       "product": "dataagent",
+      "id": "dingtalk-cloud-documentation",
+      "title": "DingTalk Cloud Documentation",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/dingtalk-cloud-documentation"
+    },
+    {
+      "product": "dataagent",
       "id": "document-recall",
       "title": "Document Recall",
       "url": "https://docs.byteplus.com/en/docs/dataagent/document-recall"
@@ -71812,6 +71968,12 @@
     },
     {
       "product": "dataagent",
+      "id": "kingsoft-cloud-documentation-privatized",
+      "title": "Kingsoft Cloud Documentation _ Privatized",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/kingsoft-cloud-documentation-privatized"
+    },
+    {
+      "product": "dataagent",
       "id": "knowledge-base-details",
       "title": "Knowledge Base Details",
       "url": "https://docs.byteplus.com/en/docs/dataagent/knowledge-base-details"
@@ -71927,8 +72089,14 @@
     {
       "product": "dataagent",
       "id": "query-document",
-      "title": "Query Document",
+      "title": "Query Document (GET)",
       "url": "https://docs.byteplus.com/en/docs/dataagent/query-document"
+    },
+    {
+      "product": "dataagent",
+      "id": "query-document-post",
+      "title": "Query Document (POST)",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/query-document-post"
     },
     {
       "product": "dataagent",
@@ -71959,6 +72127,12 @@
       "id": "query-knowledge-import-task-of-qa-type",
       "title": "Query Knowledge Import Task of QA Type",
       "url": "https://docs.byteplus.com/en/docs/dataagent/query-knowledge-import-task-of-qa-type"
+    },
+    {
+      "product": "dataagent",
+      "id": "query-label-filter-candidates",
+      "title": "Query Label Filter Candidates",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/query-label-filter-candidates"
     },
     {
       "product": "dataagent",
@@ -72073,6 +72247,12 @@
       "id": "search-application",
       "title": "Search Application",
       "url": "https://docs.byteplus.com/en/docs/dataagent/search-application"
+    },
+    {
+      "product": "dataagent",
+      "id": "search-personal-wiki-workspace-resources",
+      "title": "Search Personal Wiki Workspace Resources",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/search-personal-wiki-workspace-resources"
     },
     {
       "product": "dataagent",
@@ -73162,6 +73342,12 @@
     },
     {
       "product": "directconnect",
+      "id": "AssociateDirectConnectConnectionMacSecKey_-_Associating_a_MACsec_key",
+      "title": "AssociateDirectConnectConnectionMacSecKey - Associating a MACsec key",
+      "url": "https://docs.byteplus.com/en/docs/directconnect/AssociateDirectConnectConnectionMacSecKey_-_Associating_a_MACsec_key"
+    },
+    {
+      "product": "directconnect",
       "id": "Attaching_and_detaching_DC_Connection",
       "title": "Attaching and detaching a Direct Connect Connection",
       "url": "https://docs.byteplus.com/en/docs/directconnect/Attaching_and_detaching_DC_Connection"
@@ -73247,7 +73433,7 @@
     {
       "product": "directconnect",
       "id": "Configuration_examples_for_on-premises_data_centers_in_static_routing",
-      "title": "Configuration examples for on-premises data centers in static routing",
+      "title": "Configuration examples for on-premises data centers with static routes",
       "url": "https://docs.byteplus.com/en/docs/directconnect/Configuration_examples_for_on-premises_data_centers_in_static_routing"
     },
     {
@@ -73744,6 +73930,18 @@
     },
     {
       "product": "directconnect",
+      "id": "DisassociateDirectConnectConnectionMacSecKey_-_Disassociating_a_MACsec_key",
+      "title": "DisassociateDirectConnectConnectionMacSecKey - Disassociating a MACsec key",
+      "url": "https://docs.byteplus.com/en/docs/directconnect/DisassociateDirectConnectConnectionMacSecKey_-_Disassociating_a_MACsec_key"
+    },
+    {
+      "product": "directconnect",
+      "id": "Enabling_IPv6_for_Virtual_Interface",
+      "title": "Enabling IPv6 for Virtual Interface",
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Enabling_IPv6_for_Virtual_Interface"
+    },
+    {
+      "product": "directconnect",
       "id": "Expiration",
       "title": "Expiration",
       "url": "https://docs.byteplus.com/en/docs/directconnect/Expiration"
@@ -73831,6 +74029,12 @@
       "id": "Managing_an_outbound_traffic_package",
       "title": "Managing an outbound traffic package",
       "url": "https://docs.byteplus.com/en/docs/directconnect/Managing_an_outbound_traffic_package"
+    },
+    {
+      "product": "directconnect",
+      "id": "Managing_encryption_mode",
+      "title": "Managing encryption mode",
+      "url": "https://docs.byteplus.com/en/docs/directconnect/Managing_encryption_mode"
     },
     {
       "product": "directconnect",
@@ -74113,6 +74317,12 @@
       "id": "best-practices-overview",
       "title": "Best practice overview",
       "url": "https://docs.byteplus.com/en/docs/directconnect/best-practices-overview"
+    },
+    {
+      "product": "directconnect",
+      "id": "creating-a-network-instance-attachment",
+      "title": "Creating a network instance attachment",
+      "url": "https://docs.byteplus.com/en/docs/directconnect/creating-a-network-instance-attachment"
     },
     {
       "product": "directconnect",
@@ -74473,6 +74683,36 @@
       "id": "What-is-data-migration-service",
       "title": "What is Data Migration Service",
       "url": "https://docs.byteplus.com/en/docs/dms/What-is-data-migration-service"
+    },
+    {
+      "product": "dola-work",
+      "id": "account",
+      "title": "Log in and manage accounts",
+      "url": "https://docs.byteplus.com/en/docs/dola-work/account"
+    },
+    {
+      "product": "dola-work",
+      "id": "credits-and-usage",
+      "title": "Dola Team credits and usage",
+      "url": "https://docs.byteplus.com/en/docs/dola-work/credits-and-usage"
+    },
+    {
+      "product": "dola-work",
+      "id": "get-to-know-dola-work",
+      "title": "Get to know Dola Work",
+      "url": "https://docs.byteplus.com/en/docs/dola-work/get-to-know-dola-work"
+    },
+    {
+      "product": "dola-work",
+      "id": "plan-benefits",
+      "title": "Overview of Dola Team plan benefits",
+      "url": "https://docs.byteplus.com/en/docs/dola-work/plan-benefits"
+    },
+    {
+      "product": "dola-work",
+      "id": "promotional-credits",
+      "title": "Overview of limited-time promotional credits",
+      "url": "https://docs.byteplus.com/en/docs/dola-work/promotional-credits"
     },
     {
       "product": "domain-names",
@@ -88498,12 +88738,6 @@
     },
     {
       "product": "privatelink",
-      "id": "Creating_a_GWLB_endpoint",
-      "title": "Creating a GWLB endpoint",
-      "url": "https://docs.byteplus.com/en/docs/privatelink/Creating_a_GWLB_endpoint"
-    },
-    {
-      "product": "privatelink",
       "id": "DeleteVpcEndpoint",
       "title": "DeleteVpcEndpoint - Deleting an endpoint",
       "url": "https://docs.byteplus.com/en/docs/privatelink/DeleteVpcEndpoint"
@@ -92591,7 +92825,7 @@
     {
       "product": "sealsuite",
       "id": "docs-6zjnstxl2m",
-      "title": "Adding a Lark robot",
+      "title": "Adding a Feishu robot",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-6zjnstxl2m"
     },
     {
@@ -93502,9 +93736,9 @@
     },
     {
       "product": "sealsuite",
-      "id": "downloding-the-sealsuite-client",
+      "id": "downloading-the-sealsuite-client",
       "title": "Downloading the SealSuite client",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/downloding-the-sealsuite-client"
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/downloading-the-sealsuite-client"
     },
     {
       "product": "sealsuite",
@@ -93814,6 +94048,12 @@
     },
     {
       "product": "sealsuite",
+      "id": "oidc-single-sign-on-troubleshooting-guide",
+      "title": "Troubleshooting OIDC single sign-on",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/oidc-single-sign-on-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
       "id": "operation-guide",
       "title": "Operation Guide",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/operation-guide"
@@ -94060,6 +94300,12 @@
     },
     {
       "product": "seedream",
+      "id": "individual-guide",
+      "title": "Lumina Asset Library User Guide (Individual plan)",
+      "url": "https://docs.byteplus.com/en/docs/seedream/individual-guide"
+    },
+    {
+      "product": "seedream",
       "id": "lumina-canvas-user-guide",
       "title": "Canvas User Guide",
       "url": "https://docs.byteplus.com/en/docs/seedream/lumina-canvas-user-guide"
@@ -94087,6 +94333,12 @@
       "id": "seedance-2-5-campaign",
       "title": "Seedance 2.5 Exclusive Credit Campaign Terms & Conditions",
       "url": "https://docs.byteplus.com/en/docs/seedream/seedance-2-5-campaign"
+    },
+    {
+      "product": "seedream",
+      "id": "team-guide",
+      "title": "Lumina Asset Library and Team Collaboration User Guide (Team plan)",
+      "url": "https://docs.byteplus.com/en/docs/seedream/team-guide"
     },
     {
       "product": "seedream",
@@ -94931,7 +95183,7 @@
     {
       "product": "tls",
       "id": "Configure-indexes-2",
-      "title": "Configure index",
+      "title": "Configure indexes",
       "url": "https://docs.byteplus.com/en/docs/tls/Configure-indexes-2"
     },
     {
@@ -95735,7 +95987,7 @@
     {
       "product": "tls",
       "id": "Monitore-LogCollector",
-      "title": "Monitore LogCollector",
+      "title": "Monitor LogCollector",
       "url": "https://docs.byteplus.com/en/docs/tls/Monitore-LogCollector"
     },
     {
@@ -96763,6 +97015,12 @@
       "id": "chart_overview",
       "title": "Overview of query and analysis charts",
       "url": "https://docs.byteplus.com/en/docs/tls/chart_overview"
+    },
+    {
+      "product": "tls",
+      "id": "cloud-lens-for-cdn",
+      "title": "CloudLens for CDN",
+      "url": "https://docs.byteplus.com/en/docs/tls/cloud-lens-for-cdn"
     },
     {
       "product": "tls",
@@ -101789,7 +102047,7 @@
     {
       "product": "tos",
       "id": "Accessing-private-m3u8-files",
-      "title": "Accessing Private m3u8 Files",
+      "title": "Accessing private m3u8 files",
       "url": "https://docs.byteplus.com/en/docs/tos/Accessing-private-m3u8-files"
     },
     {
@@ -102425,7 +102683,7 @@
     {
       "product": "tos",
       "id": "Create-single-region-access-point",
-      "title": "Create Single-Region Access Point",
+      "title": "Creating single-region access points",
       "url": "https://docs.byteplus.com/en/docs/tos/Create-single-region-access-point"
     },
     {
@@ -104003,7 +104261,7 @@
     {
       "product": "tos",
       "id": "Install-tos-browser",
-      "title": "Install TOS Browser",
+      "title": "Installing TOS Browser",
       "url": "https://docs.byteplus.com/en/docs/tos/Install-tos-browser"
     },
     {
@@ -104105,7 +104363,7 @@
     {
       "product": "tos",
       "id": "Lifecycle-rules-overview",
-      "title": "Lifecycle Rules Overview",
+      "title": "Lifecycle overview",
       "url": "https://docs.byteplus.com/en/docs/tos/Lifecycle-rules-overview"
     },
     {
@@ -106493,7 +106751,7 @@
     {
       "product": "tos",
       "id": "Set-bucket-tag",
-      "title": "Seting Bucket Tag",
+      "title": "Tagging buckets",
       "url": "https://docs.byteplus.com/en/docs/tos/Set-bucket-tag"
     },
     {
@@ -107417,7 +107675,7 @@
     {
       "product": "tos",
       "id": "docs-changing-the-file-storage-type",
-      "title": "Changing the File Storage Type",
+      "title": "Changing object storage type",
       "url": "https://docs.byteplus.com/en/docs/tos/docs-changing-the-file-storage-type"
     },
     {
@@ -107717,7 +107975,7 @@
     {
       "product": "tos",
       "id": "docs-overview_7",
-      "title": "Media Processing Overview",
+      "title": "Overview",
       "url": "https://docs.byteplus.com/en/docs/tos/docs-overview_7"
     },
     {
@@ -109837,6 +110095,12 @@
       "id": "Whats-New-01",
       "title": "New feature release notes",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/Whats-New-01"
+    },
+    {
+      "product": "transitrouter",
+      "id": "enabling-cloud-connectivity-between-different-vpcs",
+      "title": "Enabling cloud connectivity between different VPCs",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/enabling-cloud-connectivity-between-different-vpcs"
     },
     {
       "product": "video-editor-sdk",
@@ -120226,6 +120490,12 @@
     },
     {
       "product": "vpc",
+      "id": "AssociateIpamResourceDiscovery",
+      "title": "AssociateIpamResourceDiscovery - Associating an IPAM resource discovery with IPAM instance",
+      "url": "https://docs.byteplus.com/en/docs/vpc/AssociateIpamResourceDiscovery"
+    },
+    {
+      "product": "vpc",
       "id": "AssociateNetworkAcl",
       "title": "AssociateNetworkAcl - Network ACL associated resources",
       "url": "https://docs.byteplus.com/en/docs/vpc/AssociateNetworkAcl"
@@ -120466,6 +120736,36 @@
     },
     {
       "product": "vpc",
+      "id": "CreateIpam",
+      "title": "CreateIpam - Creating an IPAM instance",
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpam"
+    },
+    {
+      "product": "vpc",
+      "id": "CreateIpamPool",
+      "title": "CreateIpamPool - Creating an IPAM pool",
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamPool"
+    },
+    {
+      "product": "vpc",
+      "id": "CreateIpamPoolAllocation",
+      "title": "CreateIpamPoolAllocation - Custom allocating the CIDR",
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamPoolAllocation"
+    },
+    {
+      "product": "vpc",
+      "id": "CreateIpamResourceDiscovery",
+      "title": "CreateIpamResourceDiscovery - Creating a custom IPAM resource discovery",
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamResourceDiscovery"
+    },
+    {
+      "product": "vpc",
+      "id": "CreateIpamScope",
+      "title": "Create Ipam Scope - Creating an IPAM scope",
+      "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpamScope"
+    },
+    {
+      "product": "vpc",
       "id": "CreateIpv4Gateway",
       "title": "CreateIpv4Gateway - Creating an IPv4 gateway instance",
       "url": "https://docs.byteplus.com/en/docs/vpc/CreateIpv4Gateway"
@@ -120664,6 +120964,30 @@
     },
     {
       "product": "vpc",
+      "id": "DeleteIpam",
+      "title": "DeleteIpam - Deleting an IPAM instance",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpam"
+    },
+    {
+      "product": "vpc",
+      "id": "DeleteIpamPool",
+      "title": "DeleteIpamPool - Deleting an IPAM pool",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamPool"
+    },
+    {
+      "product": "vpc",
+      "id": "DeleteIpamResourceDiscovery",
+      "title": "DeleteIpamResourceDiscovery - Deleting a custom IPAM resource discovery",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamResourceDiscovery"
+    },
+    {
+      "product": "vpc",
+      "id": "DeleteIpamScope",
+      "title": "DeleteIpamScope - Deleting an IPAM scope",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpamScope"
+    },
+    {
+      "product": "vpc",
       "id": "DeleteIpv4Gateway",
       "title": "DeleteIpv4Gateway - Deleting an IPv4 gateway instance",
       "url": "https://docs.byteplus.com/en/docs/vpc/DeleteIpv4Gateway"
@@ -120808,6 +121132,12 @@
     },
     {
       "product": "vpc",
+      "id": "DeprovisionIpamPoolCidr",
+      "title": "DeprovisionIpamPoolCidr - Canceling the pre-populated CIDR",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DeprovisionIpamPoolCidr"
+    },
+    {
+      "product": "vpc",
       "id": "DescribeFlowLogs",
       "title": "DescribeFlowLogs - Querying a flow log instance",
       "url": "https://docs.byteplus.com/en/docs/vpc/DescribeFlowLogs"
@@ -120823,6 +121153,72 @@
       "id": "DescribeInstanceGroups",
       "title": "DescribeInstanceGroups - Querying a server group list",
       "url": "https://docs.byteplus.com/en/docs/vpc/DescribeInstanceGroups"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamDiscoveredResourceCidrs",
+      "title": "DescribeIpamDiscoveredResourceCidrs - Viewing the information of resource discovery resource CIDR",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamDiscoveredResourceCidrs"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamOrganizationAccount",
+      "title": "DescribeIpamOrganizationAccount - Querying the IPAM organization integration status of the current account",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamOrganizationAccount"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamPoolAllocations",
+      "title": "DescribeIpamPoolAllocations - Querying allocation information of an IPAM pool",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPoolAllocations"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamPoolCidrs",
+      "title": "DescribeIpamPoolCidrs - Querying the IPAM pool CIDRs",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPoolCidrs"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamPools",
+      "title": "DescribeIpamPools - Querying the qualified IPAM pools",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamPools"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamResourceCidrs",
+      "title": "DescribeIpamResourceCidrs - Viewing the information of IPAM resource discovery CIDRs",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceCidrs"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamResourceDiscoveries",
+      "title": "DescribeIpamResourceDiscoveries - Viewing the resource discovery details",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceDiscoveries"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamResourceDiscoveryAssociations",
+      "title": "DescribeIpamResourceDiscoveryAssociations - Viewing the association information of IPAM resource discovery",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamResourceDiscoveryAssociations"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamScopeStats",
+      "title": "DescribeIpamScopeStats - Viewing the IPAM scope statistics",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamScopeStats"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpamScopes",
+      "title": "DescribeIpamScopes - Querying the IPAM scope list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpamScopes"
+    },
+    {
+      "product": "vpc",
+      "id": "DescribeIpams",
+      "title": "DescribeIpams - Querying the qualified IPAM instances",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DescribeIpams"
     },
     {
       "product": "vpc",
@@ -120952,6 +121348,12 @@
     },
     {
       "product": "vpc",
+      "id": "DisableIpamOrganizationTrustedService",
+      "title": "DisableIpamOrganizationTrustedService - Unregistering an IPAM from organization trusted service",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DisableIpamOrganizationTrustedService"
+    },
+    {
+      "product": "vpc",
       "id": "DisableIpv4Gateway",
       "title": "DisableIpv4Gateway - Disabling an IPv4 gateway instance",
       "url": "https://docs.byteplus.com/en/docs/vpc/DisableIpv4Gateway"
@@ -120967,6 +121369,12 @@
       "id": "DisassociateHaVip",
       "title": "DisassociateHaVip - Disassociating the HaVip",
       "url": "https://docs.byteplus.com/en/docs/vpc/DisassociateHaVip"
+    },
+    {
+      "product": "vpc",
+      "id": "DisassociateIpamResourceDiscovery",
+      "title": "DisassociateIpamResourceDiscovery - Disassociating the custom IPAM resource discovery from IPAM instance",
+      "url": "https://docs.byteplus.com/en/docs/vpc/DisassociateIpamResourceDiscovery"
     },
     {
       "product": "vpc",
@@ -121003,6 +121411,12 @@
       "id": "Editing-the-allocation-rules",
       "title": "Editing the allocation rules",
       "url": "https://docs.byteplus.com/en/docs/vpc/Editing-the-allocation-rules"
+    },
+    {
+      "product": "vpc",
+      "id": "EnableIpamOrganizationTrustedService",
+      "title": "EnableIpamOrganizationTrustedService - Registering an IPAM as a trusted service for organization",
+      "url": "https://docs.byteplus.com/en/docs/vpc/EnableIpamOrganizationTrustedService"
     },
     {
       "product": "vpc",
@@ -121087,6 +121501,12 @@
       "id": "Flow-log-overview",
       "title": "Flow log overview",
       "url": "https://docs.byteplus.com/en/docs/vpc/Flow-log-overview"
+    },
+    {
+      "product": "vpc",
+      "id": "GetIpamPoolAvailableCidr",
+      "title": "GetIpamPoolAvailableCidr - Getting the available CIDR from pool",
+      "url": "https://docs.byteplus.com/en/docs/vpc/GetIpamPoolAvailableCidr"
     },
     {
       "product": "vpc",
@@ -121199,8 +121619,14 @@
     {
       "product": "vpc",
       "id": "Limits",
-      "title": "Limits",
+      "title": "Limitations",
       "url": "https://docs.byteplus.com/en/docs/vpc/Limits"
+    },
+    {
+      "product": "vpc",
+      "id": "ListTagsForIpamResources",
+      "title": "ListTagsForIpamResources - Querying the tag list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ListTagsForIpamResources"
     },
     {
       "product": "vpc",
@@ -121351,6 +121777,36 @@
       "id": "ModifyInstanceGroupMembers",
       "title": "ModifyInstanceGroupMembers - Modifying the server group member",
       "url": "https://docs.byteplus.com/en/docs/vpc/ModifyInstanceGroupMembers"
+    },
+    {
+      "product": "vpc",
+      "id": "ModifyIpam",
+      "title": "ModifyIpam - Modifying the IPAM instance information",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpam"
+    },
+    {
+      "product": "vpc",
+      "id": "ModifyIpamPool",
+      "title": "ModifyIpamPool - Modifying the IPAM pool information",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamPool"
+    },
+    {
+      "product": "vpc",
+      "id": "ModifyIpamResourceCidr",
+      "title": "ModifyIpamResourceCidr - Modifying the IPAM scope or monitoring status of a resource CIDR",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamResourceCidr"
+    },
+    {
+      "product": "vpc",
+      "id": "ModifyIpamResourceDiscovery",
+      "title": "ModifyIpamResourceDiscovery - Modifying the IPAM resource discovery information",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamResourceDiscovery"
+    },
+    {
+      "product": "vpc",
+      "id": "ModifyIpamScope",
+      "title": "ModifyIpamScope - Modifying an IPAM scope",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ModifyIpamScope"
     },
     {
       "product": "vpc",
@@ -121510,6 +121966,12 @@
     },
     {
       "product": "vpc",
+      "id": "ProvisionIpamPoolCidr",
+      "title": "ProvisionIpamPoolCidr - Adding the pre-populated CIDR to the pool",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ProvisionIpamPoolCidr"
+    },
+    {
+      "product": "vpc",
       "id": "Public-error-codes",
       "title": "Common error codes",
       "url": "https://docs.byteplus.com/en/docs/vpc/Public-error-codes"
@@ -121523,7 +121985,7 @@
     {
       "product": "vpc",
       "id": "Publishing-or-canceling-a-route-for-a-CEN",
-      "title": "Publishing/withdrawing routes in CEN",
+      "title": "Publishing/Withdrawing a route",
       "url": "https://docs.byteplus.com/en/docs/vpc/Publishing-or-canceling-a-route-for-a-CEN"
     },
     {
@@ -121543,6 +122005,12 @@
       "id": "Regions-and-Availability-Zones",
       "title": "Regions and Availability Zones",
       "url": "https://docs.byteplus.com/en/docs/vpc/Regions-and-Availability-Zones"
+    },
+    {
+      "product": "vpc",
+      "id": "ReleaseIpamPoolAllocation",
+      "title": "ReleaseIpamPoolAllocation - Releasing the custom allocation",
+      "url": "https://docs.byteplus.com/en/docs/vpc/ReleaseIpamPoolAllocation"
     },
     {
       "product": "vpc",
@@ -121696,6 +122164,12 @@
     },
     {
       "product": "vpc",
+      "id": "TagIpamResources",
+      "title": "TagIpamResources - Adding a custom tag",
+      "url": "https://docs.byteplus.com/en/docs/vpc/TagIpamResources"
+    },
+    {
+      "product": "vpc",
       "id": "TagResources",
       "title": "TagResources - Adding a custom tag",
       "url": "https://docs.byteplus.com/en/docs/vpc/TagResources"
@@ -121735,6 +122209,12 @@
       "id": "UnassignPrivateIpAddresses",
       "title": "UnassignPrivateIpAddresses - Deleting a secondary private IP address",
       "url": "https://docs.byteplus.com/en/docs/vpc/UnassignPrivateIpAddresses"
+    },
+    {
+      "product": "vpc",
+      "id": "UntagIpamResources",
+      "title": "UntagIpamResources - Disassociating a user tag",
+      "url": "https://docs.byteplus.com/en/docs/vpc/UntagIpamResources"
     },
     {
       "product": "vpc",
@@ -121846,6 +122326,18 @@
     },
     {
       "product": "vpc",
+      "id": "accepting-rejecting-dxgw-propagated-routes",
+      "title": "Accepting/Rejecting DXGW propagated routes",
+      "url": "https://docs.byteplus.com/en/docs/vpc/accepting-rejecting-dxgw-propagated-routes"
+    },
+    {
+      "product": "vpc",
+      "id": "adding-deleting-the-port-list-entries",
+      "title": "Adding/Deleting the port list entries",
+      "url": "https://docs.byteplus.com/en/docs/vpc/adding-deleting-the-port-list-entries"
+    },
+    {
+      "product": "vpc",
       "id": "authorize-security-group-egress-batch-api",
       "title": "AuthorizeSecurityGroupEgressBatch-Adding outbound rules for security groups",
       "url": "https://docs.byteplus.com/en/docs/vpc/authorize-security-group-egress-batch-api"
@@ -121858,9 +122350,51 @@
     },
     {
       "product": "vpc",
+      "id": "create-port-range-list-api",
+      "title": "CreatePortRangeList - Creating a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/create-port-range-list-api"
+    },
+    {
+      "product": "vpc",
+      "id": "creating-a-port-list",
+      "title": "Creating a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/creating-a-port-list"
+    },
+    {
+      "product": "vpc",
+      "id": "delete-port-range-list-api",
+      "title": "DeletePortRangeList - Deleting a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/delete-port-range-list-api"
+    },
+    {
+      "product": "vpc",
       "id": "delete-security-group-batch-api",
       "title": "DeleteSecurityGroupBatch-Deleting the security groups",
       "url": "https://docs.byteplus.com/en/docs/vpc/delete-security-group-batch-api"
+    },
+    {
+      "product": "vpc",
+      "id": "deleting-a-port-list",
+      "title": "Deleting a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/deleting-a-port-list"
+    },
+    {
+      "product": "vpc",
+      "id": "describe-port-range-list-associations-api",
+      "title": "DescribePortRangeListAssociations - Querying the port list associations",
+      "url": "https://docs.byteplus.com/en/docs/vpc/describe-port-range-list-associations-api"
+    },
+    {
+      "product": "vpc",
+      "id": "describe-port-range-lists-api",
+      "title": "DescribePortRangeLists - Querying a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/describe-port-range-lists-api"
+    },
+    {
+      "product": "vpc",
+      "id": "editing-a-port-list",
+      "title": "Editing a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/editing-a-port-list"
     },
     {
       "product": "vpc",
@@ -121876,6 +122410,12 @@
     },
     {
       "product": "vpc",
+      "id": "modify-port-range-list-api",
+      "title": "ModifyPortRangeList - Modifying a port list",
+      "url": "https://docs.byteplus.com/en/docs/vpc/modify-port-range-list-api"
+    },
+    {
+      "product": "vpc",
       "id": "modify-security-group-egress-batch-api",
       "title": "ModifySecurityGroupEgressBatch-Modifying the outbound security group rules",
       "url": "https://docs.byteplus.com/en/docs/vpc/modify-security-group-egress-batch-api"
@@ -121885,6 +122425,24 @@
       "id": "modify-security-group-ingress-batch-api",
       "title": "ModifySecurityGroupIngressBatch–Modifying the inbound security group rules",
       "url": "https://docs.byteplus.com/en/docs/vpc/modify-security-group-ingress-batch-api"
+    },
+    {
+      "product": "vpc",
+      "id": "path-analysis",
+      "title": "Path reachability analysis",
+      "url": "https://docs.byteplus.com/en/docs/vpc/path-analysis"
+    },
+    {
+      "product": "vpc",
+      "id": "port-list-overview",
+      "title": "Port list overview",
+      "url": "https://docs.byteplus.com/en/docs/vpc/port-list-overview"
+    },
+    {
+      "product": "vpc",
+      "id": "querying-port-list-associated-resources",
+      "title": "Querying port list associated resources",
+      "url": "https://docs.byteplus.com/en/docs/vpc/querying-port-list-associated-resources"
     },
     {
       "product": "vpc",
@@ -122387,7 +122945,7 @@
     {
       "product": "vpn",
       "id": "IPsec-VPN-connection-billing",
-      "title": "Billing for IPsec-VPN connection",
+      "title": "IPsec-VPN connection billing",
       "url": "https://docs.byteplus.com/en/docs/vpn/IPsec-VPN-connection-billing"
     },
     {
@@ -122645,7 +123203,7 @@
     {
       "product": "vpn",
       "id": "Troubleshooting-and-solutions-for-IPsec-VPN-connection-issues",
-      "title": "Troubleshooting and solutions for IPsec-VPN connection issues",
+      "title": "IPsec-VPN connection troubleshooting and solutions",
       "url": "https://docs.byteplus.com/en/docs/vpn/Troubleshooting-and-solutions-for-IPsec-VPN-connection-issues"
     },
     {
@@ -122687,7 +123245,7 @@
     {
       "product": "vpn",
       "id": "VPN-gateway-billing",
-      "title": "Billing for VPN gateway",
+      "title": "VPN gateway billing",
       "url": "https://docs.byteplus.com/en/docs/vpn/VPN-gateway-billing"
     },
     {
