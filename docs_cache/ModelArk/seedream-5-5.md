@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5
-title: 'Dola Seedream 5.5 tutorial--ModelArk-Byteplus'
+title: 'Dola-Seedream-5.5 tutorial--ModelArk-Byteplus'
 key: ModelArk/seedream-5-5
 ---
 

@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/model-list
-title: 'Model list--ModelArk-Byteplus'
+title: 'Model catalog--ModelArk-Byteplus'
 key: ModelArk/model-list
 ---
 

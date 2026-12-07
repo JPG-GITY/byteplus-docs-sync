@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/ocr-supported-fonts
-title: 'Seedream 5.5 OCR supported fonts--ModelArk-Byteplus'
+title: 'Dola-Seedream-5.5 OCR supported fonts--ModelArk-Byteplus'
 key: ModelArk/ocr-supported-fonts
 ---
 

@@ -54,7 +54,7 @@ Seed 2.0 default output is 4K tokens; Max Output incl. CoT is **128K**, Max CoT 
 
 **Regions:** every listed model runs in `ap-southeast-1`; **only `seed-2-0` models and `seedream-5-0-lite` are also in `eu-west-1`.** Match the base URL to the region (see enterprise-ops.md).
 
-<!-- TODO: verify — a changed-source pass surfaced a `deepseek-v4-1-flash` doc slug (https://docs.byteplus.com/en/docs/ModelArk/deepseek-v4-1-flash), which is not currently in this catalog (existing entries are `deepseek-v4-pro-260425` / `deepseek-v4-flash-260425`). The page itself resolved only to the unrelated promo banner described below, so no spec details (context/limits/capabilities) could be confirmed. Do not add this model until a retrieval surfaces actual content. -->
+<!-- TODO: verify — a changed-source pass surfaced a `deepseek-v4-1-flash` doc slug (https://docs.byteplus.com/en/docs/ModelArk/deepseek-v4-1-flash), which is not currently in this catalog (existing entries are `deepseek-v4-pro-260425` / `deepseek-v4-flash-260425`). The page itself resolved only to the unrelated promo banner described below, so no spec details (context/limits/capabilities) could be confirmed. Do not add this model until a retrieval surfaces actual content. A repeat retrieval of this same slug again returned only the "Official Dreamina Seedance 2.5 API is now live" promo banner with a purchase link — still no model spec content. Leaving catalog unchanged pending a retrieval that actually surfaces the underlying documentation text. -->
 
 ## 2. Deep reasoning control parameters
 

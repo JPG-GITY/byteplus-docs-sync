@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/seedance-portrait-asset-guide
-title: 'Create portrait videos with Dreamina Seedance models--ModelArk-Byteplus'
+title: 'Create portrait videos with Dreamina-Seedance models--ModelArk-Byteplus'
 key: ModelArk/seedance-portrait-asset-guide
 ---
 

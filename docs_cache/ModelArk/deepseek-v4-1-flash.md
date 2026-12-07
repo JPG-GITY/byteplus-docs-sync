@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/deepseek-v4-1-flash
-title: 'DeepSeek V4.1 Flash--ModelArk-Byteplus'
+title: 'DeepSeek-V4.1-Flash--ModelArk-Byteplus'
 key: ModelArk/deepseek-v4-1-flash
 ---
 
