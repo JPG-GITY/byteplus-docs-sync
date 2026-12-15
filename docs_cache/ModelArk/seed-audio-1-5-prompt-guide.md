@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/seed-audio-1-5-prompt-guide
-title: 'Dola-Seed-Audio-1.5 prompt guide--ModelArk-Byteplus'
+title: 'Seed-Audio-1.5 prompt guide--ModelArk-Byteplus'
 key: ModelArk/seed-audio-1-5-prompt-guide
 ---
 

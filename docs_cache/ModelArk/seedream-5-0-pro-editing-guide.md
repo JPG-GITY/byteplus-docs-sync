@@ -1,6 +1,6 @@
 ---
 url: https://docs.byteplus.com/en/docs/ModelArk/seedream-5-0-pro-editing-guide
-title: 'Dola-Seedream-5.0-pro / Dola-Seedream-5.0-flash interactive editing guide--ModelArk-Byteplus'
+title: 'Dola-Seedream-5.0-pro / flash interactive editing guide--ModelArk-Byteplus'
 key: ModelArk/seedream-5-0-pro-editing-guide
 ---
 
