@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:56:08.082028+00:00",
+  "generated_at": "2026-12-21T14:41:28.135452+00:00",
   "note": "Canonical BytePlus doc URLs. If a detail is missing from the reference files, fetch the matching url live before answering.",
   "entries": [
     {
@@ -317,7 +317,7 @@
     {
       "product": "ArkClaw",
       "id": "Bulk_switching_models_for_Claw_instances",
-      "title": "Switching Claw instance in batches",
+      "title": "Bulk switching models for Claw instances",
       "url": "https://docs.byteplus.com/en/docs/ArkClaw/Bulk_switching_models_for_Claw_instances"
     },
     {
@@ -1888,6 +1888,12 @@
     },
     {
       "product": "ArkClaw",
+      "id": "enable-confidential-model-inference",
+      "title": "Enabling confidential model inference",
+      "url": "https://docs.byteplus.com/en/docs/ArkClaw/enable-confidential-model-inference"
+    },
+    {
+      "product": "ArkClaw",
       "id": "managing-network-permissions",
       "title": "Managing network permissions",
       "url": "https://docs.byteplus.com/en/docs/ArkClaw/managing-network-permissions"
@@ -2104,6 +2110,18 @@
     },
     {
       "product": "Byteplus_LAS",
+      "id": "embodied-annotation-quality-check",
+      "title": "Embodied annotation quality check",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/embodied-annotation-quality-check"
+    },
+    {
+      "product": "Byteplus_LAS",
+      "id": "embodied-data-precheck",
+      "title": "Embodied data precheck",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/embodied-data-precheck"
+    },
+    {
+      "product": "Byteplus_LAS",
       "id": "embodied-semantic-annotation",
       "title": "Embodied Semantic Annotation",
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/embodied-semantic-annotation"
@@ -2113,6 +2131,12 @@
       "id": "fast-video-remix",
       "title": "Fast Video Remix",
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/fast-video-remix"
+    },
+    {
+      "product": "Byteplus_LAS",
+      "id": "hand-pose-estimation",
+      "title": "Hand pose estimation",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/hand-pose-estimation"
     },
     {
       "product": "Byteplus_LAS",
@@ -2158,6 +2182,12 @@
     },
     {
       "product": "Byteplus_LAS",
+      "id": "privacy-information-blurring",
+      "title": "Privacy Information Blurring",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/privacy-information-blurring"
+    },
+    {
+      "product": "Byteplus_LAS",
       "id": "seedream-image-generation",
       "title": "Seedream Image Generation",
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/seedream-image-generation"
@@ -2173,6 +2203,12 @@
       "id": "service-specific-terms-for-byteplus-data-platform-products",
       "title": "Service-Specific Terms for BytePlus Data Platform Products",
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/service-specific-terms-for-byteplus-data-platform-products"
+    },
+    {
+      "product": "Byteplus_LAS",
+      "id": "spatial-perception",
+      "title": "Embodied Spatial Labeling",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/spatial-perception"
     },
     {
       "product": "Byteplus_LAS",
@@ -2215,6 +2251,12 @@
       "id": "video_gen_enhanced",
       "title": "Enhanced-basic video generation",
       "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/video_gen_enhanced"
+    },
+    {
+      "product": "Byteplus_LAS",
+      "id": "visual-depth-estimation-1796956024422",
+      "title": "Visual Depth Estimation",
+      "url": "https://docs.byteplus.com/en/docs/Byteplus_LAS/visual-depth-estimation-1796956024422"
     },
     {
       "product": "Byteplus_LAS",
@@ -13762,12 +13804,6 @@
     },
     {
       "product": "Milvus_for_VectorDB",
-      "id": "Milvus_for_VectorDB_official_sales_announcement",
-      "title": "Milvus for VectorDB official sales announcement",
-      "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/Milvus_for_VectorDB_official_sales_announcement"
-    },
-    {
-      "product": "Milvus_for_VectorDB",
       "id": "Milvus_for_VectorDB_skill_user_guide",
       "title": "Milvus for VectorDB skill user guide",
       "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/Milvus_for_VectorDB_skill_user_guide"
@@ -13907,7 +13943,7 @@
     {
       "product": "Milvus_for_VectorDB",
       "id": "Regions_and_availability_zones",
-      "title": "Regions and availability zones",
+      "title": "Region and availability zone",
       "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/Regions_and_availability_zones"
     },
     {
@@ -14033,7 +14069,7 @@
     {
       "product": "Milvus_for_VectorDB",
       "id": "View_instance_information",
-      "title": "View instance information",
+      "title": "Viewing instance information",
       "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/View_instance_information"
     },
     {
@@ -14127,6 +14163,12 @@
       "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/service-specific-terms"
     },
     {
+      "product": "Milvus_for_VectorDB",
+      "id": "set-maintenance-window",
+      "title": "Set the maintenance window",
+      "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/set-maintenance-window"
+    },
+    {
       "product": "ModelArk",
       "id": "agent-model-invocation-practice",
       "title": "Best practices of model calling for agents--ModelArk-Byteplus",
@@ -14161,12 +14203,6 @@
       "id": "configure-cloud-environment",
       "title": "Configure cloud environments--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/configure-cloud-environment"
-    },
-    {
-      "product": "ModelArk",
-      "id": "configure-cua-environment",
-      "title": "Configure the CUA desktop environment--ModelArk-Byteplus",
-      "url": "https://docs.byteplus.com/en/docs/ModelArk/configure-cua-environment"
     },
     {
       "product": "ModelArk",
@@ -14323,12 +14359,6 @@
       "id": "mcp-remote-mcp",
       "title": "Cloud-deployed MCP / remote MCP--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/mcp-remote-mcp"
-    },
-    {
-      "product": "ModelArk",
-      "id": "migrate-ark-runtime-sdk",
-      "title": "Migrate to the official Ark SDK--ModelArk-Byteplus",
-      "url": "https://docs.byteplus.com/en/docs/ModelArk/migrate-ark-runtime-sdk"
     },
     {
       "product": "ModelArk",
@@ -14524,15 +14554,15 @@
     },
     {
       "product": "ModelArk",
-      "id": "seedance-2-5",
-      "title": "Dreamina-Seedance-2.5 series tutorial--ModelArk-Byteplus",
-      "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5"
-    },
-    {
-      "product": "ModelArk",
       "id": "seedance-2-5-prompt-guide",
       "title": "Dreamina-Seedance-2.5 series prompt guide--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5-prompt-guide"
+    },
+    {
+      "product": "ModelArk",
+      "id": "seedance-2-6",
+      "title": "Dreamina-Seedance-2.6 and 2.5 series tutorial--ModelArk-Byteplus",
+      "url": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-6"
     },
     {
       "product": "ModelArk",
@@ -17335,6 +17365,12 @@
       "id": "sglang-integration",
       "title": "SGLang integration",
       "url": "https://docs.byteplus.com/en/docs/Observability_Platform/sglang-integration"
+    },
+    {
+      "product": "Observability_Platform",
+      "id": "skill-analysis",
+      "title": "Skill analysis",
+      "url": "https://docs.byteplus.com/en/docs/Observability_Platform/skill-analysis"
     },
     {
       "product": "Observability_Platform",
@@ -25655,7 +25691,7 @@
     {
       "product": "agentkit",
       "id": "CreateMCPToolset_-_Creates_MCP_toolset",
-      "title": "CreateMCPToolset - Creates an MCP toolset",
+      "title": "CreateMCPToolset - Creates MCP toolset",
       "url": "https://docs.byteplus.com/en/docs/agentkit/CreateMCPToolset_-_Creates_MCP_toolset"
     },
     {
@@ -26279,7 +26315,7 @@
     {
       "product": "agentkit",
       "id": "ListMCPToolsetTools_-_Queries_tools_in_an_MCP_toolset",
-      "title": "ListMCPToolsetTools - Queries tools in an MCP toolset",
+      "title": "ListMCPToolsetTools - query the list of tools in an MCP Toolset",
       "url": "https://docs.byteplus.com/en/docs/agentkit/ListMCPToolsetTools_-_Queries_tools_in_an_MCP_toolset"
     },
     {
@@ -26867,7 +26903,7 @@
     {
       "product": "agentkit",
       "id": "UpdateMCPTools_-_Modifies_API_information_associated_with_an_MCP_service",
-      "title": "UpdateMCPTools - Modifies API information associated with an MCP service",
+      "title": "UpdateMCPTools - Update MCP Service tool configuration",
       "url": "https://docs.byteplus.com/en/docs/agentkit/UpdateMCPTools_-_Modifies_API_information_associated_with_an_MCP_service"
     },
     {
@@ -27244,9 +27280,57 @@
     },
     {
       "product": "agentkit",
+      "id": "activate-evaluation",
+      "title": "Open evaluation",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/activate-evaluation"
+    },
+    {
+      "product": "agentkit",
       "id": "add-an-external-identity-provider",
       "title": "Creating login sources",
       "url": "https://docs.byteplus.com/en/docs/agentkit/add-an-external-identity-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-data-to-dataset",
+      "title": "Add data to the dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-data-to-dataset"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-employee",
+      "title": "Adding employees",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-employee"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-mcp-tool",
+      "title": "Add an MCP tool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-mcp-tool"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-remove-skill",
+      "title": "Add or remove skills",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-remove-skill"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-remove-skill-space",
+      "title": "Add/remove Skills spaces",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-remove-skill-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-remove-tools-in-mcp-toolset",
+      "title": "Add or remove tools in the MCP Toolset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-remove-tools-in-mcp-toolset"
+    },
+    {
+      "product": "agentkit",
+      "id": "add-review-results-to-dataset",
+      "title": "Add review results to a dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/add-review-results-to-dataset"
     },
     {
       "product": "agentkit",
@@ -27256,9 +27340,21 @@
     },
     {
       "product": "agentkit",
+      "id": "agent-asset-overview",
+      "title": "Agent asset overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/agent-asset-overview"
+    },
+    {
+      "product": "agentkit",
       "id": "agent-identity-management-workload-pool",
       "title": "Agent identity management overview",
       "url": "https://docs.byteplus.com/en/docs/agentkit/agent-identity-management-workload-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "agent-overview",
+      "title": "Agent overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/agent-overview"
     },
     {
       "product": "agentkit",
@@ -27280,9 +27376,99 @@
     },
     {
       "product": "agentkit",
+      "id": "alert-management",
+      "title": "Alert management",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/alert-management"
+    },
+    {
+      "product": "agentkit",
+      "id": "alert-management-1",
+      "title": "Alert management",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/alert-management-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "api-key-authenticate-viking-knowledge-base",
+      "title": "Use API Key authentication to access the Viking knowledge base",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/api-key-authenticate-viking-knowledge-base"
+    },
+    {
+      "product": "agentkit",
+      "id": "append-review-data",
+      "title": "Add review data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/append-review-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "archive-agent",
+      "title": "Archiving agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/archive-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "archive-deployment",
+      "title": "ArchiveDeployment - Archive Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/archive-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "archive-memory-store",
+      "title": "ArchiveMemoryStore - Archive memory storage",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/archive-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "archiveagent",
+      "title": "ArchiveAgent - Archive Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/archiveagent"
+    },
+    {
+      "product": "agentkit",
+      "id": "asset-center-overview",
+      "title": "Registry overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/asset-center-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "assign-reviewer",
+      "title": "Configure reviewers",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/assign-reviewer"
+    },
+    {
+      "product": "agentkit",
       "id": "associating-and-disassociating-agents",
       "title": "Associating and disassociating agents",
       "url": "https://docs.byteplus.com/en/docs/agentkit/associating-and-disassociating-agents"
+    },
+    {
+      "product": "agentkit",
+      "id": "backup-and-restore-instance-with-snapshot",
+      "title": "Using snapshots to back up and restore instances",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/backup-and-restore-instance-with-snapshot"
+    },
+    {
+      "product": "agentkit",
+      "id": "batch-import-employee",
+      "title": "Batch importing employees",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/batch-import-employee"
+    },
+    {
+      "product": "agentkit",
+      "id": "bind-credential-provider",
+      "title": "BindCredentialProvider - Associate credential principal",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/bind-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "bind-credential-resource",
+      "title": "BindCredentialResource - Associate credential and resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/bind-credential-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "bind-gateway-target-credentials",
+      "title": "BindGatewayTargetCredentials - Batch associate gateway target credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/bind-gateway-target-credentials"
     },
     {
       "product": "agentkit",
@@ -27298,9 +27484,39 @@
     },
     {
       "product": "agentkit",
+      "id": "call-model-service-1",
+      "title": "Calling model services",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/call-model-service-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "change-dedicated-gateway-instance-specification",
+      "title": "Changing dedicated gateway instance specifications",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/change-dedicated-gateway-instance-specification"
+    },
+    {
+      "product": "agentkit",
+      "id": "checkauthzaccess",
+      "title": "CheckAuthzAccess - Validate access permissions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/checkauthzaccess"
+    },
+    {
+      "product": "agentkit",
       "id": "configure-authentication-information",
       "title": "Configuring authentication information",
       "url": "https://docs.byteplus.com/en/docs/agentkit/configure-authentication-information"
+    },
+    {
+      "product": "agentkit",
+      "id": "configure-custom-domain",
+      "title": "Configuring custom domain names",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/configure-custom-domain"
+    },
+    {
+      "product": "agentkit",
+      "id": "configure-dedicated-gateway-plugin",
+      "title": "Configuring dedicated gateway plugins",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/configure-dedicated-gateway-plugin"
     },
     {
       "product": "agentkit",
@@ -27310,15 +27526,69 @@
     },
     {
       "product": "agentkit",
+      "id": "configure-gateway-private-network-egress-1",
+      "title": "Configuring gateway private network egress",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/configure-gateway-private-network-egress-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "configure-model-intelligent-routing",
+      "title": "Configuring intelligent model routing",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/configure-model-intelligent-routing"
+    },
+    {
+      "product": "agentkit",
       "id": "configure-model-routing",
       "title": "Configuring intelligent model routing",
       "url": "https://docs.byteplus.com/en/docs/agentkit/configure-model-routing"
     },
     {
       "product": "agentkit",
+      "id": "configure-private-network-domain-access",
+      "title": "Configure Private domain name access",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/configure-private-network-domain-access"
+    },
+    {
+      "product": "agentkit",
       "id": "configure-volcengine-private-network-outlet",
       "title": "Configuring Volcano Engine private network egress",
       "url": "https://docs.byteplus.com/en/docs/agentkit/configure-volcengine-private-network-outlet"
+    },
+    {
+      "product": "agentkit",
+      "id": "connect-self-hosted-environment",
+      "title": "Connecting to self-hosted environments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/connect-self-hosted-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "copy-agent",
+      "title": "Editing or copying agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/copy-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "copy-evaluator-1",
+      "title": "Copy an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/copy-evaluator-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "copy-to-new-review-queue",
+      "title": "Copy as a new review queue",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/copy-to-new-review-queue"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-agent-1",
+      "title": "Creating agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-agent-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-agent-2",
+      "title": "CreateAgent - Create an agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-agent-2"
     },
     {
       "product": "agentkit",
@@ -27334,9 +27604,51 @@
     },
     {
       "product": "agentkit",
+      "id": "create-agent-workload-identity",
+      "title": "CreateAgentWorkloadIdentity - Create agent workload identity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-agent-workload-identity"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-an-evaluation-experiment",
+      "title": "Create an evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-an-evaluation-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-and-authorize-model-group",
+      "title": "Creating and granting permissions on model groups",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-and-authorize-model-group"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-and-manage-e2b-api-key",
+      "title": "Creating and managing E2B API Keys",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-and-manage-e2b-api-key"
+    },
+    {
+      "product": "agentkit",
       "id": "create-and-manage-model-group",
       "title": "Creating and granting permissions on model groups",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-and-manage-model-group"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-api-key",
+      "title": "CreateAPIKey - create an API Key",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-audit-queue",
+      "title": "Create a review queue",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-audit-queue"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-client",
+      "title": "Create a client",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-client"
     },
     {
       "product": "agentkit",
@@ -27346,15 +27658,171 @@
     },
     {
       "product": "agentkit",
+      "id": "create-credential-provider",
+      "title": "CreateCredentialProvider - Create credential provider",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dataset-1",
+      "title": "Create a dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dataset-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dedicated-gateway-instance",
+      "title": "Create a dedicated gateway instance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dedicated-gateway-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-default-workload",
+      "title": "CreateDefaultWorkload - create default workload",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-default-workload"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-deployment",
+      "title": "Create a deployment - create Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dev-instance",
+      "title": "Creating Devbox",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dev-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-devbox-instance",
+      "title": "CreateDevboxInstance - Create DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-devbox-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dingtalk-login-method",
+      "title": "Creating DingTalk login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dingtalk-login-method"
+    },
+    {
+      "product": "agentkit",
       "id": "create-e2b-api-key",
       "title": "CreateE2BAPIKey - Creates an E2B API Key",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-e2b-api-key"
     },
     {
       "product": "agentkit",
+      "id": "create-enterprise-oidc-login",
+      "title": "Creating enterprise OIDC login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-enterprise-oidc-login"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-environment",
+      "title": "CreateEnvironment - Create environment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-environment-resource",
+      "title": "CreateEnvironmentResource - Create an environment resource group",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-environment-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-environment-with-image-build",
+      "title": "CreateEnvironmentWithImageBuild - Build image and create Environment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-environment-with-image-build"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-evaluator",
+      "title": "Create an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-evaluator"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-execution-environment",
+      "title": "Creating execution environments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-execution-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-feishu-login-method",
+      "title": "Creating Feishu login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-feishu-login-method"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway",
+      "title": "CreateGateway - Create enterprise gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway-plugin",
+      "title": "CreateGatewayPlugin - Create a gateway plugin",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway-plugin"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway-plugin-binding",
+      "title": "CreateGatewayPluginBinding - Create gateway plugin association",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway-plugin-binding"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway-target",
+      "title": "CreateGatewayTarget - create target",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway-target"
+    },
+    {
+      "product": "agentkit",
       "id": "create-mcp-service-other-ways",
       "title": "Method 2: Create MCP services via the \"Import MCP service\"/\"HTTP to MCP\" method",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-service-other-ways"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-mcp-service-other-ways-new",
+      "title": "Method 2: Create using the import/HTTP to MCP method",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-service-other-ways-new"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-mcp-service-preoperation",
+      "title": "Prerequisite actions for creating an MCP Service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-service-preoperation"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-mcp-toolset",
+      "title": "Create an MCP toolset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-mcp-toolset"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-memory-store",
+      "title": "CreateMemoryStore - Create memory storage",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-model-service",
+      "title": "Creating model service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-model-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-package-image",
+      "title": "CreatePackageImage - create a software package image",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-package-image"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-password-user-login",
+      "title": "Creating password user login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-password-user-login"
     },
     {
       "product": "agentkit",
@@ -27370,9 +27838,51 @@
     },
     {
       "product": "agentkit",
+      "id": "create-route",
+      "title": "CreateRoute - create an endpoint",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-route"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-runtime",
+      "title": "Create a Runtime",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-runtime"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-runtime-template",
+      "title": "CreateRuntimeTemplate - Create a runtime quickly",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-runtime-template"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-saml-2-login",
+      "title": "Creating SAML 2.0 login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-saml-2-login"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-session-management",
+      "title": "Create session management resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-session-management"
+    },
+    {
+      "product": "agentkit",
       "id": "create-session-snapshot",
       "title": "CreateSessionSnapshot - Manually creates a session snapshot",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-session-snapshot"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-skill-space",
+      "title": "Create a skills space",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-skill-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-skill-with-vibe",
+      "title": "Create with AI skills",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-skill-with-vibe"
     },
     {
       "product": "agentkit",
@@ -27385,6 +27895,30 @@
       "id": "create-user-pool",
       "title": "Creating user pools",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-user-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-via-deployment-method-new",
+      "title": "Method 1: Use the deployment method to create",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-via-deployment-method-new"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-wework-login-method",
+      "title": "Creating WeCom login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-wework-login-method"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-workload-pool",
+      "title": "CreateWorkloadPool - Create a workload identity pool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-workload-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-workspace",
+      "title": "Enable Workspace governance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-workspace"
     },
     {
       "product": "agentkit",
@@ -27424,9 +27958,243 @@
     },
     {
       "product": "agentkit",
+      "id": "custom-skills-usage-example",
+      "title": "Custom skill usage example",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/custom-skills-usage-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "data-observation",
+      "title": "Application observability",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/data-observation"
+    },
+    {
+      "product": "agentkit",
+      "id": "data-processing-management",
+      "title": "Manage data processing",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/data-processing-management"
+    },
+    {
+      "product": "agentkit",
+      "id": "dataset-overview-1",
+      "title": "Dataset overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/dataset-overview-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "debug-evaluator-1",
+      "title": "Debug an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/debug-evaluator-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "debug-mcp-service",
+      "title": "Debug the MCP Service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/debug-mcp-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "debug-mcp-toolkit",
+      "title": "Debug the MCP Toolset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/debug-mcp-toolkit"
+    },
+    {
+      "product": "agentkit",
+      "id": "default-workspace-administrator",
+      "title": "Default space administrator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/default-workspace-administrator"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-agent",
+      "title": "Delete the agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-agent-1",
+      "title": "DeleteAgent - delete Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-agent-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-agent-workload-identity",
+      "title": "DeleteAgentWorkloadIdentity - delete Agent workload identity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-agent-workload-identity"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-api-key",
+      "title": "DeleteAPIKey - Delete API Key",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-authz-permission",
+      "title": "DeleteAuthzPermission - delete Permission configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-authz-permission"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-credential-provider",
+      "title": "DeleteCredentialProvider - Delete credential Provider",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-dataset-and-data",
+      "title": "Delete a dataset and its data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-dataset-and-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-devbox-instance",
+      "title": "DeleteDevboxInstance - delete DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-devbox-instance"
+    },
+    {
+      "product": "agentkit",
       "id": "delete-e2b-api-key",
       "title": "DeleteE2BAPIKey - Deletes an E2B API Key",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-e2b-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-endpoint",
+      "title": "DeleteEndpoint - delete endpoint",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-endpoint"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-environment",
+      "title": "DeleteEnvironment - Delete environment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-environment-resource",
+      "title": "DeleteEnvironmentResource - delete an environment resource group",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-environment-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-evaluation-experiment",
+      "title": "Delete an evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-evaluation-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-evaluator-1",
+      "title": "Delete evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-evaluator-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway",
+      "title": "Delete an Enterprise gateway - delete an Enterprise gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway-plugin",
+      "title": "DeleteGatewayPlugin - delete gateway plugin",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway-plugin"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway-plugin-binding",
+      "title": "DeleteGatewayPluginBinding - delete gateway plugin Associate",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway-plugin-binding"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway-target",
+      "title": "DeleteGatewayTarget - delete Target",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway-target"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-knowledge-base",
+      "title": "Delete a knowledge base",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-knowledge-base"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-mcp-service",
+      "title": "Delete MCP Service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-mcp-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-mcp-toolset",
+      "title": "Delete an MCP Toolset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-mcp-toolset"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-memory-library",
+      "title": "Delete a memory",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-memory-library"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-memory-store",
+      "title": "DeleteMemoryStore - delete MemoryStore",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-runtime",
+      "title": "Delete runtime",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-runtime"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-scene-evaluation-task",
+      "title": "Delete Benchmark",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-scene-evaluation-task"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-session-management",
+      "title": "Delete session management resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-session-management"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-skill",
+      "title": "Delete a skill",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-skill"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-skill-evaluation-experiment-1",
+      "title": "Delete skill evaluation experiments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-skill-evaluation-experiment-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-skill-space",
+      "title": "Delete Skills spaces",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-skill-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-tool-instance",
+      "title": "Instance deletion",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-tool-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-workload-pool",
+      "title": "DeleteWorkloadPool - delete a workload identity pool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-workload-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-workspace",
+      "title": "Disable workspace governance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-workspace"
     },
     {
       "product": "agentkit",
@@ -27448,9 +28216,111 @@
     },
     {
       "product": "agentkit",
+      "id": "edit-agent",
+      "title": "Managing agent sessions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/edit-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "edit-dataset-and-data",
+      "title": "Edit the dataset and its data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/edit-dataset-and-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "edit-evaluator-1",
+      "title": "Edit an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/edit-evaluator-1"
+    },
+    {
+      "product": "agentkit",
       "id": "editing-credentials",
       "title": "Editing credentials",
       "url": "https://docs.byteplus.com/en/docs/agentkit/editing-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "enable-disable-observation-service",
+      "title": "Enable or disable the Observability service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/enable-disable-observation-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "enable-disable-private-domain-public-resolution",
+      "title": "Enabling or disabling public network resolution for private domains",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/enable-disable-private-domain-public-resolution"
+    },
+    {
+      "product": "agentkit",
+      "id": "enable-disable-scheduled-insights",
+      "title": "Enable or disable scheduled insight",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/enable-disable-scheduled-insights"
+    },
+    {
+      "product": "agentkit",
+      "id": "enable-logging",
+      "title": "Enable logs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/enable-logging"
+    },
+    {
+      "product": "agentkit",
+      "id": "enable-workspace-organization-initialization",
+      "title": "Enable Workspace space governance for the first time and complete initialization configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/enable-workspace-organization-initialization"
+    },
+    {
+      "product": "agentkit",
+      "id": "evaluation-experiment-overview",
+      "title": "Evaluation experiment overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/evaluation-experiment-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "evaluation-overview",
+      "title": "Evaluation overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/evaluation-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "evaluation-quality-security-overview",
+      "title": "Evaluation and quality security overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/evaluation-quality-security-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "evaluator-center-overview",
+      "title": "Evaluator Center overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/evaluator-center-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "execute-devbox-instance-command",
+      "title": "ExecuteDevboxInstanceCommand - Execution of DevboxInstanceCommand",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/execute-devbox-instance-command"
+    },
+    {
+      "product": "agentkit",
+      "id": "execution-environment-overview",
+      "title": "Execution environment overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/execution-environment-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "export-evaluation-experiment-report-1",
+      "title": "Convert an evaluation experiment report",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/export-evaluation-experiment-report-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "export-review-results",
+      "title": "Export review results",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/export-review-results"
+    },
+    {
+      "product": "agentkit",
+      "id": "export-tracks-to-evaluation-set",
+      "title": "Export traces to the evaluation set",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/export-tracks-to-evaluation-set"
     },
     {
       "product": "agentkit",
@@ -27466,9 +28336,207 @@
     },
     {
       "product": "agentkit",
+      "id": "gateway-overview",
+      "title": "Gateway overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/gateway-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "generate-agent-for-legacy-console-agent-runtime",
+      "title": "Generate a corresponding agent for the original agent runtime",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/generate-agent-for-legacy-console-agent-runtime"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-agent-workload-identity",
+      "title": "GetAgentWorkloadIdentity - Query an Agent workload identity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-agent-workload-identity"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-api-key",
+      "title": "GetAPIKey - query an API Key",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-authz-permission-query-permission-config",
+      "title": "GetAuthzPermission - Query permission configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-authz-permission-query-permission-config"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-call-example",
+      "title": "Obtain a sample call",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-call-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-credential-provider",
+      "title": "GetCredentialProvider - Query a credential provider",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-credential-provider-bindings-query-credential-bindings",
+      "title": "GetCredentialProviderBindings - query credential Associate",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-credential-provider-bindings-query-credential-bindings"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-deployment",
+      "title": "GetDeployment - query Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-deployment-run",
+      "title": "GetDeploymentRun - query Deployment Run records",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-deployment-run"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-devbox-instance",
+      "title": "GetDevboxInstance - query DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-devbox-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-environment-build-status",
+      "title": "GetEnvironmentBuildStatus - query Environment image build status",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-environment-build-status"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-environment-resource",
+      "title": "GetEnvironmentResource - Query environment resource group",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-environment-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-gateway-plugin",
+      "title": "GetGatewayPlugin - Query a gateway plugin",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-gateway-plugin"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-gateway-plugin-binding",
+      "title": "GetGatewayPluginBinding - query gateway plugin binding",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-gateway-plugin-binding"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-gateway-target",
+      "title": "GetGatewayTarget - query Target",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-gateway-target"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-mcp-service-runtime-resources",
+      "title": "GetMCPServiceRuntimeResources - Query MCP Service runtime resources configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-mcp-service-runtime-resources"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-mcp-tools-query-details",
+      "title": "GetMCPTools - Retrieve the tool configuration of the MCP service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-mcp-tools-query-details"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-mcp-toolset-call-example",
+      "title": "Obtain sample calls for the MCP Toolset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-mcp-toolset-call-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-memory-store",
+      "title": "GetMemoryStore - Query memory storage",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-package-image",
+      "title": "GetPackageImage - query a package image",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-package-image"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-resource-api-key",
+      "title": "GetResourceApiKey - Obtain a resource API Key",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-resource-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-resource-credential-name-query-resource-credential",
+      "title": "GetResourceCredentialName - Query the name of the credential recently associated with a resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-resource-credential-name-query-resource-credential"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-resource-oauth2-token",
+      "title": "GetResourceOAuth2Token - Obtain resource OAuth2 token",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-resource-oauth2-token"
+    },
+    {
+      "product": "agentkit",
       "id": "get-session-snapshot-query-session-snapshot-detail",
       "title": "GetSessionSnapshot - Queries session snapshot details",
       "url": "https://docs.byteplus.com/en/docs/agentkit/get-session-snapshot-query-session-snapshot-detail"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-workload-access-token-for-jwt",
+      "title": "GetWorkloadAccessTokenForJWT - Use user JWT to obtain a workload access token",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-workload-access-token-for-jwt"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-workload-access-token-for-user-id",
+      "title": "GetWorkloadAccessTokenForUserId - Use User ID to obtain a workload access token",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-workload-access-token-for-user-id"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-workload-pool",
+      "title": "GetWorkloadPool - query a workload identity pool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-workload-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "getagent",
+      "title": "GetAgent - query Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getagent"
+    },
+    {
+      "product": "agentkit",
+      "id": "getdevboxinstancecommandresult",
+      "title": "GetDevboxInstanceCommandResult - query GetDevboxInstanceCommandResult",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getdevboxinstancecommandresult"
+    },
+    {
+      "product": "agentkit",
+      "id": "getenvironment",
+      "title": "GetEnvironment - query Environment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getenvironment"
+    },
+    {
+      "product": "agentkit",
+      "id": "getgateway",
+      "title": "GetGateway - query Enterprise gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getgateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "getworkloadaccesstoken",
+      "title": "GetWorkloadAccessToken - Obtain a workload access token",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getworkloadaccesstoken"
+    },
+    {
+      "product": "agentkit",
+      "id": "grant-authz-permission",
+      "title": "GrantAuthzPermission - grant permission",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/grant-authz-permission"
     },
     {
       "product": "agentkit",
@@ -27478,9 +28546,225 @@
     },
     {
       "product": "agentkit",
+      "id": "how-memory-works-1",
+      "title": "Memory working principle",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/how-memory-works-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "import-knowledge-base",
+      "title": "Importing knowledge bases",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/import-knowledge-base"
+    },
+    {
+      "product": "agentkit",
+      "id": "import-memory-library",
+      "title": "Import memory",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/import-memory-library"
+    },
+    {
+      "product": "agentkit",
+      "id": "initiate-single-insight",
+      "title": "Start a single insight",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/initiate-single-insight"
+    },
+    {
+      "product": "agentkit",
+      "id": "initiate-skill-evaluation-experiment",
+      "title": "Initiate a skill evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/initiate-skill-evaluation-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "insight-tuning-overview-1",
+      "title": "Insight optimization overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/insight-tuning-overview-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-knowledge-base-in-agent-1",
+      "title": "Integrate a knowledge base into an Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-knowledge-base-in-agent-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-mcp-in-agent",
+      "title": "Integrate MCP in an agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-mcp-in-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-memory-in-agent",
+      "title": "Integrate memory into an agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-memory-in-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-model-info-in-agent",
+      "title": "Integrating model information in agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-model-info-in-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-session-management-in-agent",
+      "title": "Integrate sessions in an agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-session-management-in-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "integrate-skill-example-in-agent",
+      "title": "Example of Skill integration in an Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-skill-example-in-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "knowledge-base-overview-1",
+      "title": "Overview of the knowledge base",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/knowledge-base-overview-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "knowledge-qa",
+      "title": "Knowledge Q&A",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/knowledge-qa"
+    },
+    {
+      "product": "agentkit",
+      "id": "knowledge-retrieval-1",
+      "title": "Knowledge retrieval",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/knowledge-retrieval-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-agent-versions",
+      "title": "ListAgentVersions - List Agent version",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-agent-versions"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-agent-workload-identities",
+      "title": "ListAgentWorkloadIdentities - Query agent workload identity list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-agent-workload-identities"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-agents",
+      "title": "ListAgents - List Agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-agents"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-api-keys",
+      "title": "ListAPIKeys - List API Keys",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-api-keys"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-authz-permissions",
+      "title": "ListAuthzPermissions - Query permission configuration list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-authz-permissions"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-credential-providers",
+      "title": "ListCredentialProviders - Query credential provider list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-credential-providers"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-credential-resource-bindings",
+      "title": "ListCredentialResourceBindings - Query the Associate Relationship between credentials and resources",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-credential-resource-bindings"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-deployment-runs",
+      "title": "ListDeploymentRuns - List Deployment Run records",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-deployment-runs"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-deployments",
+      "title": "ListDeployments - List Deployments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-deployments"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-devbox-instances",
+      "title": "ListDevboxInstances - List DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-devbox-instances"
+    },
+    {
+      "product": "agentkit",
       "id": "list-e2b-api-keys-batch-query",
       "title": "ListE2BAPIKeys - Queries E2B API Key details in batches",
       "url": "https://docs.byteplus.com/en/docs/agentkit/list-e2b-api-keys-batch-query"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-endpoints",
+      "title": "ListEndpoints - List endpoints",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-endpoints"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-environment-resources",
+      "title": "ListEnvironmentResources - List environment resource groups",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-environment-resources"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-environments",
+      "title": "ListEnvironments - List environments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-environments"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-gateway-plugin-bindings",
+      "title": "ListGatewayPluginBindings - Query gateway plugin association list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-gateway-plugin-bindings"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-gateway-plugins",
+      "title": "ListGatewayPlugins - Query the gateway plugin list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-gateway-plugins"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-gateway-specs",
+      "title": "ListGatewaySpecs - Query enterprise gateway specification list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-gateway-specs"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-gateway-targets",
+      "title": "ListGatewayTargets - Query Target list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-gateway-targets"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-gateways",
+      "title": "ListGateways - Query an Enterprise gateway List",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-gateways"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-mcp-server-tools",
+      "title": "ListMCPServerTools - real-time discovery of MCP Service tools",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-mcp-server-tools"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-mcp-tools",
+      "title": "ListMCPTools - Batch retrieve MCP Service tool configurations",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-mcp-tools"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-memory-stores",
+      "title": "ListMemoryStores - List memory Storage",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-memory-stores"
     },
     {
       "product": "agentkit",
@@ -27490,9 +28774,69 @@
     },
     {
       "product": "agentkit",
+      "id": "list-workload-pools",
+      "title": "ListWorkloadPools - Query workload identity pool list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-workload-pools"
+    },
+    {
+      "product": "agentkit",
+      "id": "locate-insight-issues-tune",
+      "title": "Locate Insight issues and optimize",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/locate-insight-issues-tune"
+    },
+    {
+      "product": "agentkit",
+      "id": "log-field-description-1",
+      "title": "Log field description",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/log-field-description-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "login-source-overview",
+      "title": "Login configuration overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/login-source-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "logout-agent-asset",
+      "title": "Unregistering agent assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/logout-agent-asset"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-agent-versions",
+      "title": "Managing agent versions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-agent-versions"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-client",
+      "title": "Manage clients",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-client"
+    },
+    {
+      "product": "agentkit",
       "id": "manage-custom-domain",
       "title": "Configuring custom domain names",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-custom-domain"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-dedicated-gateway-instance",
+      "title": "Viewing, managing, or deleting dedicated gateway instances",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-dedicated-gateway-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-employee-info",
+      "title": "Managing employee information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-employee-info"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-execution-environment",
+      "title": "Creating instances manually",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-execution-environment"
     },
     {
       "product": "agentkit",
@@ -27502,9 +28846,153 @@
     },
     {
       "product": "agentkit",
+      "id": "manage-mcp-service-operation-resources",
+      "title": "Manage O&M resources of the MCP Service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-mcp-service-operation-resources"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-member-and-role",
+      "title": "Manage Space members and roles",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-member-and-role"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-model-gateway-usage",
+      "title": "Managing model gateway usage",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-model-gateway-usage"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-model-service",
+      "title": "Managing model service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-model-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-prebuilt-evaluator",
+      "title": "Manage preset evaluators",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-prebuilt-evaluator"
+    },
+    {
+      "product": "agentkit",
       "id": "manage-runtime-api-key",
       "title": "Managing runtime API Keys",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-runtime-api-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-runtime-api-key-1",
+      "title": "Manage runtime API keys",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-runtime-api-key-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-space-members-and-roles",
+      "title": "Replace or disassociate workspace default resources",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-space-members-and-roles"
+    },
+    {
+      "product": "agentkit",
+      "id": "manage-workspace-gateway-instance-config",
+      "title": "Manage space gateway instance configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manage-workspace-gateway-instance-config"
+    },
+    {
+      "product": "agentkit",
+      "id": "manual-review-overview",
+      "title": "Manual review overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manual-review-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "manually-create-skill",
+      "title": "Create a skill manually",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/manually-create-skill"
+    },
+    {
+      "product": "agentkit",
+      "id": "mcp-protocol-version-compatibility-new",
+      "title": "MCP protocol version compatibility description",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/mcp-protocol-version-compatibility-new"
+    },
+    {
+      "product": "agentkit",
+      "id": "mcp-request-counting-rules-1",
+      "title": "MCP request counting rules",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/mcp-request-counting-rules-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "mcp-service-overview",
+      "title": "MCP service overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/mcp-service-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "memory-library-overview",
+      "title": "Memory overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/memory-library-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "memory-retrieval-1",
+      "title": "Memory retrieval",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/memory-retrieval-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "model-gateway-log-field-description",
+      "title": "Description of model gateway log fields",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/model-gateway-log-field-description"
+    },
+    {
+      "product": "agentkit",
+      "id": "model-gateway-overview",
+      "title": "Model gateway overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/model-gateway-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "modify-skill-version",
+      "title": "Modify a skill version",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/modify-skill-version"
+    },
+    {
+      "product": "agentkit",
+      "id": "multimodal-call-example-prompt-files",
+      "title": "Multimodal sample call (prompt and files)",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/multimodal-call-example-prompt-files"
+    },
+    {
+      "product": "agentkit",
+      "id": "new-console-overview",
+      "title": "New console overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/new-console-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "observability-overview-1",
+      "title": "Observability overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/observability-overview-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "observation-overview",
+      "title": "Observability overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/observation-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "online-test-skills",
+      "title": "Online test skills",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/online-test-skills"
+    },
+    {
+      "product": "agentkit",
+      "id": "open-registry",
+      "title": "Activating Registry",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/open-registry"
     },
     {
       "product": "agentkit",
@@ -27514,9 +29002,147 @@
     },
     {
       "product": "agentkit",
+      "id": "orchestrate-skill-1",
+      "title": "Orchestrate skills",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/orchestrate-skill-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "organization-info",
+      "title": "Enterprise configuration information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/organization-info"
+    },
+    {
+      "product": "agentkit",
+      "id": "package-overview",
+      "title": "Package overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/package-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "pause-deployment",
+      "title": "PauseDeployment - Suspend Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/pause-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "pause-harness-asset",
+      "title": "Suspending and restoring assets built on AgentKit",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/pause-harness-asset"
+    },
+    {
+      "product": "agentkit",
+      "id": "pause-or-resume-agent-assets",
+      "title": "Suspending or restoring agent assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/pause-or-resume-agent-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "pause-or-resume-mcp-assets",
+      "title": "Suspending/Restoring MCP assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/pause-or-resume-mcp-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "pause-or-resume-skill-assets",
+      "title": "Suspending/Restoring skill assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/pause-or-resume-skill-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "prepare-mcp-zip-upload",
+      "title": "PrepareMCPZipUpload - Preparations for MCP ZIP Entrusted upload",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/prepare-mcp-zip-upload"
+    },
+    {
+      "product": "agentkit",
+      "id": "preset-skills-usage-example",
+      "title": "Preset skill usage example",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/preset-skills-usage-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "publish-new-version",
+      "title": "Publish new version",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/publish-new-version"
+    },
+    {
+      "product": "agentkit",
+      "id": "publish-runtime",
+      "title": "Publish a runtime",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/publish-runtime"
+    },
+    {
+      "product": "agentkit",
+      "id": "publish-skill",
+      "title": "Publish skill",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/publish-skill"
+    },
+    {
+      "product": "agentkit",
+      "id": "purchase-package",
+      "title": "Purchasing packages",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/purchase-package"
+    },
+    {
+      "product": "agentkit",
       "id": "query-built-in-tool-types",
       "title": "ListToolTypes - Queries built-in tool types and images",
       "url": "https://docs.byteplus.com/en/docs/agentkit/query-built-in-tool-types"
+    },
+    {
+      "product": "agentkit",
+      "id": "query-custom-memory-strategy-detail",
+      "title": "Query custom memory strategy details",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/query-custom-memory-strategy-detail"
+    },
+    {
+      "product": "agentkit",
+      "id": "quick-evaluate-experiment",
+      "title": "Quick experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/quick-evaluate-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "quick-evaluation",
+      "title": "Quick evaluation",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/quick-evaluation"
+    },
+    {
+      "product": "agentkit",
+      "id": "quick-studio-agent-deployment",
+      "title": "Quickly integrate Studio to build and deploy an agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/quick-studio-agent-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "reboot-devbox-instance",
+      "title": "RebootDevboxInstance - restart DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/reboot-devbox-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "register-agent-asset",
+      "title": "Registering agent assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/register-agent-asset"
+    },
+    {
+      "product": "agentkit",
+      "id": "renew-package",
+      "title": "Renewing packages",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/renew-package"
+    },
+    {
+      "product": "agentkit",
+      "id": "review-evaluation-fix-skill-issues",
+      "title": "View evaluation results and fix Skill questions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/review-evaluation-fix-skill-issues"
+    },
+    {
+      "product": "agentkit",
+      "id": "review-review-queue",
+      "title": "View review queue",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/review-review-queue"
     },
     {
       "product": "agentkit",
@@ -27526,9 +29152,177 @@
     },
     {
       "product": "agentkit",
+      "id": "run-deployment",
+      "title": "RunDeployment - Trigger deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/run-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "runtime-overview",
+      "title": "Runtime overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/runtime-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "sandbox-browser-tool-example",
+      "title": "Sandbox browser tool example",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/sandbox-browser-tool-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "sandbox-code-tool-example",
+      "title": "Sandbox code tool example",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/sandbox-code-tool-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "scenario-evaluation-overview",
+      "title": "Scenario evaluation overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/scenario-evaluation-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "schema-management",
+      "title": "Manage schemas",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/schema-management"
+    },
+    {
+      "product": "agentkit",
+      "id": "session-management-overview",
+      "title": "Sessions overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/session-management-overview"
+    },
+    {
+      "product": "agentkit",
       "id": "simulating-evaluation",
       "title": "Simulating evaluation",
       "url": "https://docs.byteplus.com/en/docs/agentkit/simulating-evaluation"
+    },
+    {
+      "product": "agentkit",
+      "id": "skill-overview-1",
+      "title": "Skill overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/skill-overview-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "start-devbox-instance",
+      "title": "StartDevboxInstance - start DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/start-devbox-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "start-experiment",
+      "title": "Initiate a scenario evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/start-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "start-or-stop-assessment-experiment",
+      "title": "Start/stop an evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/start-or-stop-assessment-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "start-review",
+      "title": "Start review",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/start-review"
+    },
+    {
+      "product": "agentkit",
+      "id": "stop-devbox-instance",
+      "title": "StopDevboxInstance - stop DevboxInstance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/stop-devbox-instance"
+    },
+    {
+      "product": "agentkit",
+      "id": "stop-experiment",
+      "title": "Start/stop a scenario evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/stop-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "text-prompt-call-example",
+      "title": "Sample call for text instructions (prompt)",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/text-prompt-call-example"
+    },
+    {
+      "product": "agentkit",
+      "id": "unbind-credential-provider",
+      "title": "UnbindCredentialProvider - Disassociate credential principal",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/unbind-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "unbind-credential-resource",
+      "title": "UnbindCredentialResource - Disassociate a credential from a resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/unbind-credential-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "unpause-deployment",
+      "title": "UnpauseDeployment - Restore Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/unpause-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-a2a-space",
+      "title": "Update an A2A space",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-a2a-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-agent-workload-identity",
+      "title": "Update an Agent workload identity - Update Agent workload identity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-agent-workload-identity"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-authz-permission",
+      "title": "UpdateAuthzPermission - Update permission",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-authz-permission"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-backend-service",
+      "title": "Update a backend service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-backend-service"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-credential-provider",
+      "title": "UpdateCredentialProvider - Update credential Provider",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-credential-provider"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-custom-image",
+      "title": "Update a custom image",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-custom-image"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-deployment",
+      "title": "Update a deployment - Update Deployment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-deployment"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-environment",
+      "title": "UpdateEnvironment - Update environment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-environment-resource",
+      "title": "UpdateEnvironmentResource - update environment resource group",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-environment-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-environment-variables-1",
+      "title": "Update environment variables",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-environment-variables-1"
     },
     {
       "product": "agentkit",
@@ -27538,15 +29332,297 @@
     },
     {
       "product": "agentkit",
+      "id": "update-execution-timeout-1",
+      "title": "Update the execution timeout",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-execution-timeout-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway",
+      "title": "UpdateGateway - Update enterprise gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway-log",
+      "title": "UpdateGatewayLog - Update Enterprise gateway log configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway-log"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway-plugin",
+      "title": "UpdateGatewayPlugin - Update gateway plugin",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway-plugin"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway-plugin-binding",
+      "title": "UpdateGatewayPluginBinding - update gateway plugin associate",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway-plugin-binding"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway-spec",
+      "title": "UpdateGatewaySpec - Modify Instance Spec for Enterprise gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway-spec"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-gateway-target",
+      "title": "UpdateGatewayTarget - Update Target",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-gateway-target"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-instance-specification",
+      "title": "Updating execution environment information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-instance-specification"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-lifecycle-duration",
+      "title": "Updating lifecycle duration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-lifecycle-duration"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-mcp-service-inbound-authentication",
+      "title": "Update inbound identity authentication information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-mcp-service-inbound-authentication"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-memory-extraction-strategy",
+      "title": "Update the Memory retrieval strategy",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-memory-extraction-strategy"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-memory-store",
+      "title": "UpdateMemoryStore - Update memory Reserved Storage Capacity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-model-config",
+      "title": "Update model configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-model-config"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-related-component",
+      "title": "Update associated components",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-related-component"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-single-instance-concurrent-request-count",
+      "title": "Update concurrent requests per instance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-single-instance-concurrent-request-count"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-skill",
+      "title": "Update skill",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-skill"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-the-number-of-runtime-instances",
+      "title": "Update the number of Runtime instances",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-the-number-of-runtime-instances"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-tool-call-mode",
+      "title": "Update the tool calling mode",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-tool-call-mode"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-toolset-inbound-authentication",
+      "title": "Update inbound identity authentication information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-toolset-inbound-authentication"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-workload-pool",
+      "title": "UpdateWorkloadPool - Update a workload identity pool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-workload-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "updateagent",
+      "title": "UpdateAgent - Update Agent",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/updateagent"
+    },
+    {
+      "product": "agentkit",
       "id": "updating-roles-for-volcano-engine-cloud-role-credentials",
       "title": "Updating roles for Volcano Engine cloud role credentials",
       "url": "https://docs.byteplus.com/en/docs/agentkit/updating-roles-for-volcano-engine-cloud-role-credentials"
     },
     {
       "product": "agentkit",
+      "id": "use-shell-commands-in-runtime-instance",
+      "title": "Use Shell commands in a Runtime instance",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/use-shell-commands-in-runtime-instance"
+    },
+    {
+      "product": "agentkit",
       "id": "user_quick_start",
       "title": "Quick start",
       "url": "https://docs.byteplus.com/en/docs/agentkit/user_quick_start"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-agent-identity-management-overview",
+      "title": "Agent identity management overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-agent-identity-management-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-bind-unbind-agent",
+      "title": "Associating and disassociating resources",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-bind-unbind-agent"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-create-access-rule",
+      "title": "Create access rules",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-create-access-rule"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-create-agent-identity",
+      "title": "Create agent identity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-create-agent-identity"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-create-agent-identity-pool",
+      "title": "Create agent identity pool",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-create-agent-identity-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-create-permission-policy-space",
+      "title": "Create a permission policy space",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-create-permission-policy-space"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-creating-oauth-connection-credentials",
+      "title": "Creating OAuth connection credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-creating-oauth-connection-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-creating-third-party-api-key-credentials",
+      "title": "Creating third-party API Key credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-creating-third-party-api-key-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-credential-overview",
+      "title": "Credential overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-credential-overview"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-delete-access-rule",
+      "title": "Delete access rule",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-delete-access-rule"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-delete-credential",
+      "title": "Deleting credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-delete-credential"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-edit-credentials",
+      "title": "Editing credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-edit-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-export-all-sentences",
+      "title": "Export all statements",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-export-all-sentences"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-manage-agent-identity-pool",
+      "title": "Manage agent identity pools",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-manage-agent-identity-pool"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-manage-employee-groups",
+      "title": "Managing employee groups",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-manage-employee-groups"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-manage-login-methods",
+      "title": "Managing login methods",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-manage-login-methods"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-rotate-secret-key",
+      "title": "Rotating secret",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-rotate-secret-key"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-run-simulation-judgment",
+      "title": "Simulate evaluation",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-run-simulation-judgment"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-view-access-rules",
+      "title": "View access rules",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-view-access-rules"
+    },
+    {
+      "product": "agentkit",
+      "id": "v2-view-credentials",
+      "title": "Viewing credentials",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/v2-view-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-agent-assets",
+      "title": "Viewing agent assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-agent-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-agent-configuration-info",
+      "title": "Viewing agent configuration information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-agent-configuration-info"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-agent-track",
+      "title": "View Agent trajectory",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-agent-track"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-and-fix-quality-inspection-issues",
+      "title": "View and repair quality check questions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-and-fix-quality-inspection-issues"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-and-fix-security-scan-issues",
+      "title": "View and fix security scan questions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-and-fix-security-scan-issues"
     },
     {
       "product": "agentkit",
@@ -27562,15 +29638,237 @@
     },
     {
       "product": "agentkit",
+      "id": "view-and-set-instance-capacity-1",
+      "title": "Viewing and setting instance capacity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-and-set-instance-capacity-1"
+    },
+    {
+      "product": "agentkit",
       "id": "view-cost-details",
       "title": "Viewing cost trends and details",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-cost-details"
     },
     {
       "product": "agentkit",
+      "id": "view-dataset-and-data",
+      "title": "View the dataset and its data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-dataset-and-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-evaluation-experiment",
+      "title": "View an evaluation experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-evaluation-experiment-1",
+      "title": "View evaluation experiments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-evaluation-experiment-history",
+      "title": "View evaluation historical records",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment-history"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-evaluator",
+      "title": "View an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluator"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-execution-environment-monitor-data",
+      "title": "View execution environment monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-execution-environment-monitor-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-gateway-instance-monitor-data",
+      "title": "View gateway instance monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-gateway-instance-monitor-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-harness-assets",
+      "title": "Viewing assets built on AgentKit",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-harness-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-insight-task-execution-history-1",
+      "title": "View the execution history of insight tasks",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-insight-task-execution-history-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-linked-agents",
+      "title": "View associated agents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-linked-agents"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-logs",
+      "title": "View Logs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-logs"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-mcp-assets",
+      "title": "Viewing MCP assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-mcp-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-mcp-service-monitor-data",
+      "title": "View MCP Service monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-mcp-service-monitor-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-mcp-service-network-info",
+      "title": "View MCP Service network information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-mcp-service-network-info"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-mcp-service-startup-failure-log",
+      "title": "View the log for failing to start the MCP service",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-mcp-service-startup-failure-log"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-mcp-toolset-monitor-data",
+      "title": "View MCP Toolset monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-mcp-toolset-monitor-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-memory-monitor-data",
+      "title": "View memory Monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-memory-monitor-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-model-service-monitoring-data",
+      "title": "View Model service monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-model-service-monitoring-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-original-document",
+      "title": "View original documents",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-original-document"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-package-details",
+      "title": "Viewing package details",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-package-details"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-publish-process",
+      "title": "View the publish process",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-publish-process"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-publish-records",
+      "title": "View release records",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-publish-records"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-real-time-logs",
+      "title": "Viewing real-time logs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-real-time-logs"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-resource-details",
+      "title": "View detailed fees for a single resource",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-resource-details"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-runtime-instance-logs",
+      "title": "View runtime instance logs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-instance-logs"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-runtime-monitoring-data",
+      "title": "View runtime monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-monitoring-data"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-runtime-network-info-1",
+      "title": "View runtime network information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-network-info-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-runtime-startup-failure-logs",
+      "title": "View runtime startup failure logs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-startup-failure-logs"
+    },
+    {
+      "product": "agentkit",
       "id": "view-sandbox-template-error-messages",
       "title": "Viewing sandbox template error messages",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-sandbox-template-error-messages"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-shared-gateway-info-new",
+      "title": "Viewing shared gateway information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-shared-gateway-info-new"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-skill-assets",
+      "title": "Viewing skill assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-skill-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-skill-change-details",
+      "title": "View skill details and modification details",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-skill-change-details"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-skill-space-assets",
+      "title": "Viewing skills space assets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-skill-space-assets"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-skill-workbench-1",
+      "title": "View skill workspace",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-skill-workbench-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-slice-details",
+      "title": "View chunk details",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-slice-details"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-test-questions",
+      "title": "View evaluation questions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-test-questions"
+    },
+    {
+      "product": "agentkit",
+      "id": "view-version-info",
+      "title": "View version information",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/view-version-info"
     },
     {
       "product": "agentkit",
@@ -27583,6 +29881,12 @@
       "id": "viewing-credentials",
       "title": "Viewing credentials",
       "url": "https://docs.byteplus.com/en/docs/agentkit/viewing-credentials"
+    },
+    {
+      "product": "agentkit",
+      "id": "workspace-overview",
+      "title": "Workspace overview",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/workspace-overview"
     },
     {
       "product": "aidap",
@@ -29633,7 +31937,7 @@
     {
       "product": "apig",
       "id": "Fixed_domain_name_type_Upstream",
-      "title": "Fixed domain name type: upstream",
+      "title": "Static domain name type Upstream",
       "url": "https://docs.byteplus.com/en/docs/apig/Fixed_domain_name_type_Upstream"
     },
     {
@@ -30005,7 +32309,7 @@
     {
       "product": "apmplus",
       "id": "APMPlus_Flutter_bridge_native_SDK_integration_guide",
-      "title": "APMPlus Flutter bridge native SDK integration guide",
+      "title": "Integrating APMPlus native SDKs with Flutter using the bridge",
       "url": "https://docs.byteplus.com/en/docs/apmplus/APMPlus_Flutter_bridge_native_SDK_integration_guide"
     },
     {
@@ -30053,7 +32357,7 @@
     {
       "product": "apmplus",
       "id": "Action_lists",
-      "title": "Action lists",
+      "title": "Action list",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Action_lists"
     },
     {
@@ -30077,7 +32381,7 @@
     {
       "product": "apmplus",
       "id": "After_uploading_Sourcemap_why_was_it_not_parsed_successfully",
-      "title": "After uploading Sourcemap, why was it not parsed successfully?",
+      "title": "Why is my uploaded source map not parsed successfully?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/After_uploading_Sourcemap_why_was_it_not_parsed_successfully"
     },
     {
@@ -30185,7 +32489,7 @@
     {
       "product": "apmplus",
       "id": "App_metric_description",
-      "title": "App metric description",
+      "title": "App Monitoring metric descriptions",
       "url": "https://docs.byteplus.com/en/docs/apmplus/App_metric_description"
     },
     {
@@ -30293,13 +32597,13 @@
     {
       "product": "apmplus",
       "id": "CPU_monitoring",
-      "title": "CPU monitoring",
+      "title": "CPU monitor",
       "url": "https://docs.byteplus.com/en/docs/apmplus/CPU_monitoring"
     },
     {
       "product": "apmplus",
       "id": "Call_an_API_using_the_SDK",
-      "title": "Call an API using the SDK",
+      "title": "Calling APIs via SDK",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Call_an_API_using_the_SDK"
     },
     {
@@ -30437,7 +32741,7 @@
     {
       "product": "apmplus",
       "id": "Crash_analyses",
-      "title": "Crash analyses",
+      "title": "Crash analytic",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Crash_analyses"
     },
     {
@@ -30593,7 +32897,7 @@
     {
       "product": "apmplus",
       "id": "Does_it_support_monitoring_page_switches_within_a_single_browser_window",
-      "title": "Does it support monitoring page switches within a single browser window?",
+      "title": "Does WebPro Monitoring support monitoring page transitions within a single browser window?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Does_it_support_monitoring_page_switches_within_a_single_browser_window"
     },
     {
@@ -30611,7 +32915,7 @@
     {
       "product": "apmplus",
       "id": "Error_analytic_app",
-      "title": "Error analytic",
+      "title": "Error analysis",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Error_analytic_app"
     },
     {
@@ -30635,7 +32939,7 @@
     {
       "product": "apmplus",
       "id": "Event_analytics",
-      "title": "Event analytics",
+      "title": "Event analysis",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Event_analytics"
     },
     {
@@ -30701,19 +33005,19 @@
     {
       "product": "apmplus",
       "id": "Full_trace_monitoring",
-      "title": "Full trace monitoring",
+      "title": "End-to-end monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Full_trace_monitoring"
     },
     {
       "product": "apmplus",
       "id": "Full_trace_monitoring_minipro",
-      "title": "Full trace monitoring",
+      "title": "End-to-end trace monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Full_trace_monitoring_minipro"
     },
     {
       "product": "apmplus",
       "id": "Full_trace_monitoring_webpro",
-      "title": "Full trace monitoring",
+      "title": "End-to-end monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Full_trace_monitoring_webpro"
     },
     {
@@ -31169,7 +33473,7 @@
     {
       "product": "apmplus",
       "id": "HTML5_monitoring",
-      "title": "HTML5 monitoring",
+      "title": "H5 monitor",
       "url": "https://docs.byteplus.com/en/docs/apmplus/HTML5_monitoring"
     },
     {
@@ -31204,12 +33508,6 @@
     },
     {
       "product": "apmplus",
-      "id": "How_is_the_FCP_bounce_rate_calculated_in_Flutter_Monitoring",
-      "title": "How is the FCP bounce rate calculated in Flutter Monitoring?",
-      "url": "https://docs.byteplus.com/en/docs/apmplus/How_is_the_FCP_bounce_rate_calculated_in_Flutter_Monitoring"
-    },
-    {
-      "product": "apmplus",
       "id": "How_is_the_data_for_PCT99_and_PCT90_response_time_calculated",
       "title": "How are the PCT99 and PCT90 response latency values calculated? Are they exact values or approximate values?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_is_the_data_for_PCT99_and_PCT90_response_time_calculated"
@@ -31241,43 +33539,43 @@
     {
       "product": "apmplus",
       "id": "How_to_calculate_FP_and_FCP_metrics",
-      "title": "How to calculate FP and FCP metrics",
+      "title": "Calculating the FP and FCP metrics",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_FP_and_FCP_metrics"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_CLS_metric",
-      "title": "How to calculate the CLS metric",
+      "title": "Calculating the CLS metric",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_CLS_metric"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_FMP_metric",
-      "title": "How to calculate the FMP metric",
+      "title": "Calculate the FMP metric",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_FMP_metric"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_INP_metric",
-      "title": "How to calculate the INP metric",
+      "title": "Calculating the INP metric",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_INP_metric"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_LCP_metric",
-      "title": "How to calculate the LCP metric",
+      "title": "Calculating the LCP metric",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_LCP_metric"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_TTI_metric",
-      "title": "How to calculate the TTI metric",
+      "title": "Calculating the TTI metric",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_TTI_metric"
     },
     {
       "product": "apmplus",
       "id": "How_to_calculate_the_value_of_each_stage_based_on_the_page_timing_metrics",
-      "title": "How to calculate the value of each stage based on the page timing metrics",
+      "title": "Calculating stage values from page timing metrics",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_calculate_the_value_of_each_stage_based_on_the_page_timing_metrics"
     },
     {
@@ -31301,7 +33599,7 @@
     {
       "product": "apmplus",
       "id": "How_to_delete_SourceMap",
-      "title": "How to delete SourceMap?",
+      "title": "How do I delete a source map?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/How_to_delete_SourceMap"
     },
     {
@@ -31409,7 +33707,7 @@
     {
       "product": "apmplus",
       "id": "Integrate_Mini_Program_Pro_SDK",
-      "title": "Integrate Mini Program Pro SDK",
+      "title": "Integrating Mini Pro Monitoring SDK",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integrate_Mini_Program_Pro_SDK"
     },
     {
@@ -31427,13 +33725,13 @@
     {
       "product": "apmplus",
       "id": "Integrate_SPA_scenarios",
-      "title": "Integrate SPA scenarios",
+      "title": "Integration in SPA scenarios",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integrate_SPA_scenarios"
     },
     {
       "product": "apmplus",
       "id": "Integrate_WebPro_SDK",
-      "title": "Integrate WebPro SDK",
+      "title": "Integrating the WebPro SDK",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integrate_WebPro_SDK"
     },
     {
@@ -31469,7 +33767,7 @@
     {
       "product": "apmplus",
       "id": "Integrate_plugins_as_needed",
-      "title": "Integrate plugins as needed",
+      "title": "Integrating plugins as needed",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integrate_plugins_as_needed"
     },
     {
@@ -31511,7 +33809,7 @@
     {
       "product": "apmplus",
       "id": "Integrate_the_mini_program_SDK",
-      "title": "Integrate the mini program SDK",
+      "title": "Mini program SDK integration",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integrate_the_mini_program_SDK"
     },
     {
@@ -31523,7 +33821,7 @@
     {
       "product": "apmplus",
       "id": "Integration_of_crash_logs_and_recovery_with_Torch_Log_Service",
-      "title": "Integration of crash logs and recovery with Torch Log Service",
+      "title": "Integrating crash logs and recovery logs with TLS",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Integration_of_crash_logs_and_recovery_with_Torch_Log_Service"
     },
     {
@@ -31613,13 +33911,13 @@
     {
       "product": "apmplus",
       "id": "JS_monitoring",
-      "title": "JS monitoring",
+      "title": "JavaScript monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/JS_monitoring"
     },
     {
       "product": "apmplus",
       "id": "JS_monitoring_minipro",
-      "title": "JS monitoring",
+      "title": "JavaScript monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/JS_monitoring_minipro"
     },
     {
@@ -31739,7 +34037,7 @@
     {
       "product": "apmplus",
       "id": "Migrate_from_the_old_version",
-      "title": "Migrate from the old version",
+      "title": "Migrating from earlier versions",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Migrate_from_the_old_version"
     },
     {
@@ -31913,7 +34211,7 @@
     {
       "product": "apmplus",
       "id": "Mini_Pro_indicator_instructions",
-      "title": "Mini Pro metric descriptions",
+      "title": "Mini Pro monitoring metrics description",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Mini_Pro_indicator_instructions"
     },
     {
@@ -31937,13 +34235,13 @@
     {
       "product": "apmplus",
       "id": "Multi-instance_scenarios_minipro",
-      "title": "Multi-instance scenarios",
+      "title": "Multi-instance scenario",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Multi-instance_scenarios_minipro"
     },
     {
       "product": "apmplus",
       "id": "Network_analytic",
-      "title": "Network analytic",
+      "title": "Network analysis",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Network_analytic"
     },
     {
@@ -31955,7 +34253,7 @@
     {
       "product": "apmplus",
       "id": "New_H5_monitoring",
-      "title": "New H5 monitoring",
+      "title": "New H5 monitor",
       "url": "https://docs.byteplus.com/en/docs/apmplus/New_H5_monitoring"
     },
     {
@@ -31997,7 +34295,7 @@
     {
       "product": "apmplus",
       "id": "On-demand_loading_integration",
-      "title": "On-demand loading integration",
+      "title": "On-demand integration",
       "url": "https://docs.byteplus.com/en/docs/apmplus/On-demand_loading_integration"
     },
     {
@@ -32027,7 +34325,7 @@
     {
       "product": "apmplus",
       "id": "Page_List",
-      "title": "Page List",
+      "title": "Page list",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Page_List"
     },
     {
@@ -32063,13 +34361,13 @@
     {
       "product": "apmplus",
       "id": "Plugin_configuration",
-      "title": "Plugin configuration",
+      "title": "Configuring plugins",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Plugin_configuration"
     },
     {
       "product": "apmplus",
       "id": "Power_consumption_analysis",
-      "title": "Power consumption analysis",
+      "title": "Battery analysis",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Power_consumption_analysis"
     },
     {
@@ -32105,7 +34403,7 @@
     {
       "product": "apmplus",
       "id": "Real-time_Statistic",
-      "title": "Real-time Statistic",
+      "title": "Real-time statistics",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Real-time_Statistic"
     },
     {
@@ -32309,13 +34607,13 @@
     {
       "product": "apmplus",
       "id": "SDK_changelog",
-      "title": "SDK changelog",
+      "title": "SDK release notes",
       "url": "https://docs.byteplus.com/en/docs/apmplus/SDK_changelog"
     },
     {
       "product": "apmplus",
       "id": "SDK_changelog_minipro",
-      "title": "SDK changelog",
+      "title": "SDK release notes",
       "url": "https://docs.byteplus.com/en/docs/apmplus/SDK_changelog_minipro"
     },
     {
@@ -32333,7 +34631,7 @@
     {
       "product": "apmplus",
       "id": "SDK_reporting_configuration",
-      "title": "SDK reporting configuration",
+      "title": "SDK setting",
       "url": "https://docs.byteplus.com/en/docs/apmplus/SDK_reporting_configuration"
     },
     {
@@ -32345,7 +34643,7 @@
     {
       "product": "apmplus",
       "id": "SDK_reporting_configurations_webpro",
-      "title": "SDK reporting configurations",
+      "title": "SDK reporting configuration",
       "url": "https://docs.byteplus.com/en/docs/apmplus/SDK_reporting_configurations_webpro"
     },
     {
@@ -32357,13 +34655,13 @@
     {
       "product": "apmplus",
       "id": "Sampling_configuration",
-      "title": "Sampling configuration",
+      "title": "Configuring sampling",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Sampling_configuration"
     },
     {
       "product": "apmplus",
       "id": "Sampling_configuration_minipro",
-      "title": "Sampling configuration",
+      "title": "Configuring sampling",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Sampling_configuration_minipro"
     },
     {
@@ -32417,19 +34715,19 @@
     {
       "product": "apmplus",
       "id": "SourceMap_upload_and_reverse_mapping",
-      "title": "SourceMap upload and reverse mapping",
+      "title": "Source map upload and reverse mapping",
       "url": "https://docs.byteplus.com/en/docs/apmplus/SourceMap_upload_and_reverse_mapping"
     },
     {
       "product": "apmplus",
       "id": "Source_map_upload_and_decoding",
-      "title": "Source map upload and decoding",
+      "title": "Source map upload and reverse mapping",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Source_map_upload_and_decoding"
     },
     {
       "product": "apmplus",
       "id": "Sourcemap_upload_error",
-      "title": "Sourcemap upload error",
+      "title": "Why do I get errors when uploading source maps?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Sourcemap_upload_error"
     },
     {
@@ -32465,13 +34763,13 @@
     {
       "product": "apmplus",
       "id": "The_lifecycle",
-      "title": "The lifecycle",
+      "title": "Lifecycle",
       "url": "https://docs.byteplus.com/en/docs/apmplus/The_lifecycle"
     },
     {
       "product": "apmplus",
       "id": "The_reporting_format",
-      "title": "The reporting format",
+      "title": "Reporting format",
       "url": "https://docs.byteplus.com/en/docs/apmplus/The_reporting_format"
     },
     {
@@ -32489,7 +34787,7 @@
     {
       "product": "apmplus",
       "id": "There_is_an_uploaded_release_why_can_not_Sourcemap_find_the_uploaded_content",
-      "title": "There is an uploaded release; why can't Sourcemap find the uploaded content?",
+      "title": "Why can my uploaded source map not be found even though a release value was provided?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/There_is_an_uploaded_release_why_can_not_Sourcemap_find_the_uploaded_content"
     },
     {
@@ -32627,7 +34925,7 @@
     {
       "product": "apmplus",
       "id": "Use_APMPlus_to_analyze_and_optimize_Java_OOM_issues",
-      "title": "Use APMPlus to analyze and optimize Java OOM issues",
+      "title": "Analyzing and optimizing Java OOM issues using RUM",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_APMPlus_to_analyze_and_optimize_Java_OOM_issues"
     },
     {
@@ -32645,25 +34943,25 @@
     {
       "product": "apmplus",
       "id": "Use_crash_analytic",
-      "title": "Use crash analytic",
+      "title": "Using crash analysis",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_crash_analytic"
     },
     {
       "product": "apmplus",
       "id": "Use_custom_logs",
-      "title": "Use custom logs",
+      "title": "Using custom logs",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_custom_logs"
     },
     {
       "product": "apmplus",
       "id": "Use_memory_leak_monitoring_and_memory_leak_fallback_service",
-      "title": "Use memory leak monitoring and memory leak fallback service",
+      "title": "Using memory leak monitoring and leak fallback service",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_memory_leak_monitoring_and_memory_leak_fallback_service"
     },
     {
       "product": "apmplus",
       "id": "Use_new_H5_monitoring",
-      "title": "Use new H5 monitoring",
+      "title": "Using New H5 monitor",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_new_H5_monitoring"
     },
     {
@@ -32675,7 +34973,7 @@
     {
       "product": "apmplus",
       "id": "Use_the_SDK_to_call_an_API",
-      "title": "Use the SDK to call an API",
+      "title": "Call APIs by using the SDK",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Use_the_SDK_to_call_an_API"
     },
     {
@@ -32711,7 +35009,7 @@
     {
       "product": "apmplus",
       "id": "WebPro_client_metric_description",
-      "title": "WebPro client metric description",
+      "title": "WebPro client-side metrics",
       "url": "https://docs.byteplus.com/en/docs/apmplus/WebPro_client_metric_description"
     },
     {
@@ -32723,7 +35021,7 @@
     {
       "product": "apmplus",
       "id": "What_does_loading_type_mean_in_data_exploration",
-      "title": "What does loading type mean in data exploration?",
+      "title": "What does the loading type mean in data explore?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/What_does_loading_type_mean_in_data_exploration"
     },
     {
@@ -32753,7 +35051,7 @@
     {
       "product": "apmplus",
       "id": "What_is_monitoring_on_the_WebPro_platform",
-      "title": "What is monitoring on the WebPro platform",
+      "title": "What is WebPro Monitoring?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/What_is_monitoring_on_the_WebPro_platform"
     },
     {
@@ -32813,7 +35111,7 @@
     {
       "product": "apmplus",
       "id": "Why_does_the_platform_not_display_data_after_it_has_been_reported",
-      "title": "Why does the platform not display data after it has been reported?",
+      "title": "Why is my reported data not displayed on the platform?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/Why_does_the_platform_not_display_data_after_it_has_been_reported"
     },
     {
@@ -32921,25 +35219,25 @@
     {
       "product": "apmplus",
       "id": "custom_monitor",
-      "title": "Custom monitor",
+      "title": "Custom monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/custom_monitor"
     },
     {
       "product": "apmplus",
       "id": "custom_monitor_minipro",
-      "title": "Custom monitor",
+      "title": "Custom monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/custom_monitor_minipro"
     },
     {
       "product": "apmplus",
       "id": "daily_Report",
-      "title": "Daily Report",
+      "title": "Daily reports",
       "url": "https://docs.byteplus.com/en/docs/apmplus/daily_Report"
     },
     {
       "product": "apmplus",
       "id": "daily_Report_minipro",
-      "title": "Daily Report",
+      "title": "Daily reports",
       "url": "https://docs.byteplus.com/en/docs/apmplus/daily_Report_minipro"
     },
     {
@@ -32951,13 +35249,13 @@
     {
       "product": "apmplus",
       "id": "data_explore",
-      "title": "Data explore",
+      "title": "Data exploration",
       "url": "https://docs.byteplus.com/en/docs/apmplus/data_explore"
     },
     {
       "product": "apmplus",
       "id": "data_explore_minipro",
-      "title": "Data explore",
+      "title": "Data exploration",
       "url": "https://docs.byteplus.com/en/docs/apmplus/data_explore_minipro"
     },
     {
@@ -33011,25 +35309,25 @@
     {
       "product": "apmplus",
       "id": "performance_metric",
-      "title": "Performance metric",
+      "title": "Performance metric management",
       "url": "https://docs.byteplus.com/en/docs/apmplus/performance_metric"
     },
     {
       "product": "apmplus",
       "id": "performance_monitor",
-      "title": "Performance monitor",
+      "title": "Performance monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/performance_monitor"
     },
     {
       "product": "apmplus",
       "id": "project_setting",
-      "title": "Project setting",
+      "title": "Project settings",
       "url": "https://docs.byteplus.com/en/docs/apmplus/project_setting"
     },
     {
       "product": "apmplus",
       "id": "project_setting_minipro",
-      "title": "Project setting",
+      "title": "Project settings",
       "url": "https://docs.byteplus.com/en/docs/apmplus/project_setting_minipro"
     },
     {
@@ -33053,13 +35351,13 @@
     {
       "product": "apmplus",
       "id": "request_monitor",
-      "title": "Request monitor",
+      "title": "Request monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/request_monitor"
     },
     {
       "product": "apmplus",
       "id": "resources_monitor",
-      "title": "Resources monitor",
+      "title": "Resource monitoring",
       "url": "https://docs.byteplus.com/en/docs/apmplus/resources_monitor"
     },
     {
@@ -35974,6 +38272,12 @@
     },
     {
       "product": "bytehouse",
+      "id": "iceberg-catalog-b25ed048bdb114cc",
+      "title": "Iceberg Catalog",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/iceberg-catalog-b25ed048bdb114cc"
+    },
+    {
+      "product": "bytehouse",
       "id": "iceberg-external-table",
       "title": "Iceberg external table",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/iceberg-external-table"
@@ -36322,6 +38626,12 @@
     },
     {
       "product": "bytehouse",
+      "id": "mysql-catalog-3dfb2e86977825d7",
+      "title": "MySQL Catalog",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/mysql-catalog-3dfb2e86977825d7"
+    },
+    {
+      "product": "bytehouse",
       "id": "mysql-compatibility",
       "title": "MySQL Compatibility",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/mysql-compatibility"
@@ -36445,6 +38755,12 @@
       "id": "overview",
       "title": "Architecture overview",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/overview"
+    },
+    {
+      "product": "bytehouse",
+      "id": "paimon-catalog-861064ff20ec858f",
+      "title": "Paimon Catalog",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/paimon-catalog-861064ff20ec858f"
     },
     {
       "product": "bytehouse",
@@ -49792,6 +52108,12 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "going-live-on-instagram-via-rtmp",
+      "title": "Going live on Instagram via RTMP",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/going-live-on-instagram-via-rtmp"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "going-live-on-shopee-via-rtmp",
       "title": "Going live on Shopee via RTMP",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/going-live-on-shopee-via-rtmp"
@@ -52816,12 +55138,6 @@
     },
     {
       "product": "byteplus-platform",
-      "id": "docs-post-payment",
-      "title": "What is post payment?",
-      "url": "https://docs.byteplus.com/en/docs/byteplus-platform/docs-post-payment"
-    },
-    {
-      "product": "byteplus-platform",
       "id": "docs-removing-a-payment-method",
       "title": "Removing a payment method",
       "url": "https://docs.byteplus.com/en/docs/byteplus-platform/docs-removing-a-payment-method"
@@ -55750,6 +58066,12 @@
     },
     {
       "product": "byteplus-security-bulletins",
+      "id": "cve-2026-145930",
+      "title": "[Vulnerability Alert] Linux Kernel TLS Local Privilege Escalation (CVE-2026-145930)",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-security-bulletins/cve-2026-145930"
+    },
+    {
+      "product": "byteplus-security-bulletins",
       "id": "eMudhra_intermediate_ca",
       "title": "[Vulnerability Alert] eMudhra Intermediate CA Weak Private Key",
       "url": "https://docs.byteplus.com/en/docs/byteplus-security-bulletins/eMudhra_intermediate_ca"
@@ -56977,6 +59299,18 @@
       "id": "docs-ai-media-understanding",
       "title": "Intelligent video understanding",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-ai-media-understanding"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "docs-ai-video-translation-api",
+      "title": "Accessing AI video translation via API",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-ai-video-translation-api"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "docs-ai-video-translation-overview",
+      "title": "AI video translation overview",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/docs-ai-video-translation-overview"
     },
     {
       "product": "byteplus-vod",
@@ -58756,9 +61090,39 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "reference-continue-ai-translation-workflow",
+      "title": "ContinueAITranslationWorkflow",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-continue-ai-translation-workflow"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "reference-countries-provinces-and-isps",
       "title": "Countries, provinces, and ISPs",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-countries-provinces-and-isps"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-create-ai-translation-speaker",
+      "title": "CreateAITranslationSpeaker",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-create-ai-translation-speaker"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-create-ai-translation-speech",
+      "title": "CreateAITranslationSpeech",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-create-ai-translation-speech"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-create-ai-translation-termbase",
+      "title": "CreateAITermbase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-create-ai-translation-termbase"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-create-ai-translation-utterance",
+      "title": "CreateAITranslationUtterance",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-create-ai-translation-utterance"
     },
     {
       "product": "byteplus-vod",
@@ -58807,6 +61171,24 @@
       "id": "reference-createvideoclassification",
       "title": "CreateVideoClassification",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-createvideoclassification"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-delete-ai-translation-speech",
+      "title": "DeleteAITranslationSpeech",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-delete-ai-translation-speech"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-delete-ai-translation-term-item",
+      "title": "DeleteAITermItem",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-delete-ai-translation-term-item"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-delete-ai-translation-termbase",
+      "title": "DeleteAITermbase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-delete-ai-translation-termbase"
     },
     {
       "product": "byteplus-vod",
@@ -58972,6 +61354,24 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "reference-generate-ai-translation-utterance-audio",
+      "title": "GenerateAITranslationUtteranceAudio",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-generate-ai-translation-utterance-audio"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-get-ai-translation-project",
+      "title": "GetAITranslationProject",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-get-ai-translation-project"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-get-ai-translation-termbase",
+      "title": "GetAITermbase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-get-ai-translation-termbase"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "reference-getdirecteditprogress",
       "title": "GetDirectEditProgress",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-getdirecteditprogress"
@@ -59104,6 +61504,24 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "reference-list-ai-translation-project",
+      "title": "ListAITranslationProject",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-list-ai-translation-project"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-list-ai-translation-speech",
+      "title": "ListAITranslationSpeech",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-list-ai-translation-speech"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-list-ai-translation-termbase",
+      "title": "ListAITermbase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-list-ai-translation-termbase"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "reference-listcdnaccesslog",
       "title": "ListCdnAccessLog",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-listcdnaccesslog"
@@ -59212,6 +61630,18 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "reference-refresh-ai-translation-project",
+      "title": "RefreshAITranslationProject",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-refresh-ai-translation-project"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-remove-ai-translation-utterance",
+      "title": "RemoveAITranslationUtterance",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-remove-ai-translation-utterance"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "reference-removedomainfromscheduler",
       "title": "RemoveDomainFromScheduler",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-removedomainfromscheduler"
@@ -59239,6 +61669,12 @@
       "id": "reference-searchvideo",
       "title": "SearchVideo",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-searchvideo"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-set-ai-translation-term-item",
+      "title": "SetAITermItem",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-set-ai-translation-term-item"
     },
     {
       "product": "byteplus-vod",
@@ -59326,6 +61762,12 @@
     },
     {
       "product": "byteplus-vod",
+      "id": "reference-submit-ai-translation-workflow",
+      "title": "SubmitAITranslationWorkflow",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-submit-ai-translation-workflow"
+    },
+    {
+      "product": "byteplus-vod",
       "id": "reference-submitdirectedittaskasync",
       "title": "SubmitDirectEditTaskAsync",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-submitdirectedittaskasync"
@@ -59347,6 +61789,36 @@
       "id": "reference-time-zones",
       "title": "Time zones",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-time-zones"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-update-ai-translation-project-config",
+      "title": "UpdateAITranslationProjectConfig",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-update-ai-translation-project-config"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-update-ai-translation-speakers",
+      "title": "UpdateAITranslationSpeakers",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-update-ai-translation-speakers"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-update-ai-translation-speeches",
+      "title": "UpdateAITranslationSpeeches",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-update-ai-translation-speeches"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-update-ai-translation-termbase",
+      "title": "UpdateAITermbase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-update-ai-translation-termbase"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "reference-update-ai-translation-utterances",
+      "title": "UpdateAITranslationUtterances",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/reference-update-ai-translation-utterances"
     },
     {
       "product": "byteplus-vod",
@@ -59887,6 +62359,132 @@
       "id": "voicereplicationv2",
       "title": "Voice Replication 2.0",
       "url": "https://docs.byteplus.com/en/docs/byteplusvoice/voicereplicationv2"
+    },
+    {
+      "product": "cbr",
+      "id": "application-scenarios",
+      "title": "Use cases",
+      "url": "https://docs.byteplus.com/en/docs/cbr/application-scenarios"
+    },
+    {
+      "product": "cbr",
+      "id": "arrears",
+      "title": "Arrears",
+      "url": "https://docs.byteplus.com/en/docs/cbr/arrears"
+    },
+    {
+      "product": "cbr",
+      "id": "basic-concepts",
+      "title": "Basic concepts",
+      "url": "https://docs.byteplus.com/en/docs/cbr/basic-concepts"
+    },
+    {
+      "product": "cbr",
+      "id": "billing-notes",
+      "title": "Billing notes",
+      "url": "https://docs.byteplus.com/en/docs/cbr/billing-notes"
+    },
+    {
+      "product": "cbr",
+      "id": "billing-overview",
+      "title": "Billing overview",
+      "url": "https://docs.byteplus.com/en/docs/cbr/billing-overview"
+    },
+    {
+      "product": "cbr",
+      "id": "clone-ecs",
+      "title": "Cloning ECS instances",
+      "url": "https://docs.byteplus.com/en/docs/cbr/clone-ecs"
+    },
+    {
+      "product": "cbr",
+      "id": "create-ec-sfullmachinebackupsource",
+      "title": "Specifying backup sources",
+      "url": "https://docs.byteplus.com/en/docs/cbr/create-ec-sfullmachinebackupsource"
+    },
+    {
+      "product": "cbr",
+      "id": "cross-account-backup",
+      "title": "Cross-account backup",
+      "url": "https://docs.byteplus.com/en/docs/cbr/cross-account-backup"
+    },
+    {
+      "product": "cbr",
+      "id": "dele-ter-eco-very-point",
+      "title": "Deleting a recovery point",
+      "url": "https://docs.byteplus.com/en/docs/cbr/dele-ter-eco-very-point"
+    },
+    {
+      "product": "cbr",
+      "id": "ec-sfullmachinebackupoverview",
+      "title": "Overview",
+      "url": "https://docs.byteplus.com/en/docs/cbr/ec-sfullmachinebackupoverview"
+    },
+    {
+      "product": "cbr",
+      "id": "mana-ger-eco-very-tasks",
+      "title": "Managing recovery tasks",
+      "url": "https://docs.byteplus.com/en/docs/cbr/mana-ger-eco-very-tasks"
+    },
+    {
+      "product": "cbr",
+      "id": "manage-backup-plans",
+      "title": "Managing backup plans",
+      "url": "https://docs.byteplus.com/en/docs/cbr/manage-backup-plans"
+    },
+    {
+      "product": "cbr",
+      "id": "manage-backup-strategies",
+      "title": "Managing backup policies",
+      "url": "https://docs.byteplus.com/en/docs/cbr/manage-backup-strategies"
+    },
+    {
+      "product": "cbr",
+      "id": "manual-backup",
+      "title": "Manual backup",
+      "url": "https://docs.byteplus.com/en/docs/cbr/manual-backup"
+    },
+    {
+      "product": "cbr",
+      "id": "modify-recovery-point-name",
+      "title": "Renaming a recovery point",
+      "url": "https://docs.byteplus.com/en/docs/cbr/modify-recovery-point-name"
+    },
+    {
+      "product": "cbr",
+      "id": "product-advantages",
+      "title": "Benefits",
+      "url": "https://docs.byteplus.com/en/docs/cbr/product-advantages"
+    },
+    {
+      "product": "cbr",
+      "id": "product-features",
+      "title": "Features",
+      "url": "https://docs.byteplus.com/en/docs/cbr/product-features"
+    },
+    {
+      "product": "cbr",
+      "id": "remove-ec-sfullmachinebackupsource",
+      "title": "Removing backup sources",
+      "url": "https://docs.byteplus.com/en/docs/cbr/remove-ec-sfullmachinebackupsource"
+    },
+    {
+      "product": "cbr",
+      "id": "rest-ore-data",
+      "title": "Rolling back ECS instances",
+      "url": "https://docs.byteplus.com/en/docs/cbr/rest-ore-data"
+    },
+    {
+      "product": "cbr",
+      "id": "usage-restrictions",
+      "title": "Constraints and limitations",
+      "url": "https://docs.byteplus.com/en/docs/cbr/usage-restrictions"
+    },
+    {
+      "product": "cbr",
+      "id": "what-is-cloud-backup-and-recovery-cbr",
+      "title": "What is Cloud Backup and Recovery (CBR)",
+      "url": "https://docs.byteplus.com/en/docs/cbr/what-is-cloud-backup-and-recovery-cbr"
     },
     {
       "product": "cdp",
@@ -60953,7 +63551,7 @@
     {
       "product": "clb",
       "id": "ALB-DeleteRules",
-      "title": "DeleteRules - Deleting the specified listener forwarding rule",
+      "title": "DeleteRules - Deleting the specified listener forwarding rules",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-DeleteRules"
     },
     {
@@ -60977,7 +63575,7 @@
     {
       "product": "clb",
       "id": "ALB-DescribeCertificates",
-      "title": "DescribeCertificates - Querying the server certificate list",
+      "title": "DescribeCertificates - Querying the server certificate lists",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-DescribeCertificates"
     },
     {
@@ -61043,7 +63641,7 @@
     {
       "product": "clb",
       "id": "ALB-EnableAccessLog",
-      "title": "EnableAccessLog - Enabling an access log",
+      "title": "EnableAccessLog - Enabling access log",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-EnableAccessLog"
     },
     {
@@ -61115,7 +63713,7 @@
     {
       "product": "clb",
       "id": "ALB-RemoveAclEntries",
-      "title": "RemoveAclEntries - Deleting the IP entries from the specified ACL",
+      "title": "RemoveAclEntries - Removing the IP entries from the specified ACL",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-RemoveAclEntries"
     },
     {
@@ -61123,6 +63721,12 @@
       "id": "ALB-RemoveServerGroupBackendServers",
       "title": "RemoveServerGroupBackendServers - Removing a backend server from the specified server group",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-RemoveServerGroupBackendServers"
+    },
+    {
+      "product": "clb",
+      "id": "ALB-SDK-references",
+      "title": "SDK Reference",
+      "url": "https://docs.byteplus.com/en/docs/clb/ALB-SDK-references"
     },
     {
       "product": "clb",
@@ -61151,7 +63755,7 @@
     {
       "product": "clb",
       "id": "ALB-achieves-load-balancing-of-IPv4-IPv6-traffic",
-      "title": "Implementing IPv4+IPv6 traffic load balancing via ALB",
+      "title": "Implementing IPv4 and IPv6 traffic load balancing via ALB",
       "url": "https://docs.byteplus.com/en/docs/clb/ALB-achieves-load-balancing-of-IPv4-IPv6-traffic"
     },
     {
@@ -61757,7 +64361,7 @@
     {
       "product": "clb",
       "id": "Creating-a-TCP-listener",
-      "title": "Creating a TCP protocol listener",
+      "title": "Creating an TCP listener",
       "url": "https://docs.byteplus.com/en/docs/clb/Creating-a-TCP-listener"
     },
     {
@@ -62009,7 +64613,7 @@
     {
       "product": "clb",
       "id": "DescribeCACertificates",
-      "title": "DescribeCACertificates - Querying a CA certificate list",
+      "title": "DescribeCACertificates - Querying a certificate list",
       "url": "https://docs.byteplus.com/en/docs/clb/DescribeCACertificates"
     },
     {
@@ -62027,7 +64631,7 @@
     {
       "product": "clb",
       "id": "DescribeCustomizedCfgs",
-      "title": "DescribeCustomizedCfgs - Querying the custom configuration list",
+      "title": "DescribeCustomizedCfgs - Querying a custom configuration list",
       "url": "https://docs.byteplus.com/en/docs/clb/DescribeCustomizedCfgs"
     },
     {
@@ -62051,7 +64655,7 @@
     {
       "product": "clb",
       "id": "DescribeListenerAttributes",
-      "title": "DescribeListenerAttributes - Querying the details of a listener",
+      "title": "DescribeListenerAttributes - Viewing the listener details",
       "url": "https://docs.byteplus.com/en/docs/clb/DescribeListenerAttributes"
     },
     {
@@ -62159,7 +64763,7 @@
     {
       "product": "clb",
       "id": "DescribeServerGroupAttributes",
-      "title": "DescribeServerGroupAttributes - Querying the server group details",
+      "title": "DescribeServerGroupAttributes - Viewing the backend server group details",
       "url": "https://docs.byteplus.com/en/docs/clb/DescribeServerGroupAttributes"
     },
     {
@@ -62944,6 +65548,12 @@
     },
     {
       "product": "clb",
+      "id": "NLB-TLS-listener-mutual-authentication",
+      "title": "TLS listener mutual authentication",
+      "url": "https://docs.byteplus.com/en/docs/clb/NLB-TLS-listener-mutual-authentication"
+    },
+    {
+      "product": "clb",
       "id": "NLB-Tag-Management",
       "title": "Tag management",
       "url": "https://docs.byteplus.com/en/docs/clb/NLB-Tag-Management"
@@ -63131,7 +65741,7 @@
     {
       "product": "clb",
       "id": "Request-structure",
-      "title": "Request structure",
+      "title": "Request method",
       "url": "https://docs.byteplus.com/en/docs/clb/Request-structure"
     },
     {
@@ -79738,6 +82348,12 @@
     },
     {
       "product": "ecs",
+      "id": "billing-announcement-ssd-flexpl-upgrade",
+      "title": "[Billing] Notice of Changes to ESSD FlexPL Volume Billing Method",
+      "url": "https://docs.byteplus.com/en/docs/ecs/billing-announcement-ssd-flexpl-upgrade"
+    },
+    {
+      "product": "ecs",
       "id": "blk-none",
       "title": "Solution for the occasional IO hang issue in third-generation DPU specification instances caused by operating system kernel issues",
       "url": "https://docs.byteplus.com/en/docs/ecs/blk-none"
@@ -82030,6 +84646,12 @@
     },
     {
       "product": "faas",
+      "id": "subscribe-sandbox-instance-event-notification",
+      "title": "Subscribing to sandbox instance event notifications",
+      "url": "https://docs.byteplus.com/en/docs/faas/subscribe-sandbox-instance-event-notification"
+    },
+    {
+      "product": "faas",
       "id": "veRL_integration_with_veFaaS_cloud_sandbox",
       "title": "veRL integration with veFaaS cloud sandbox",
       "url": "https://docs.byteplus.com/en/docs/faas/veRL_integration_with_veFaaS_cloud_sandbox"
@@ -83843,7 +86465,7 @@
     {
       "product": "kafka",
       "id": "Overview",
-      "title": "Regions and Availability Zones",
+      "title": "Regions and availability zones",
       "url": "https://docs.byteplus.com/en/docs/kafka/Overview"
     },
     {
@@ -84379,6 +87001,12 @@
       "id": "started-overview",
       "title": "Overview",
       "url": "https://docs.byteplus.com/en/docs/kafka/started-overview"
+    },
+    {
+      "product": "kafka",
+      "id": "subscription",
+      "title": "Subscription",
+      "url": "https://docs.byteplus.com/en/docs/kafka/subscription"
     },
     {
       "product": "kafka",
@@ -85363,12 +87991,6 @@
       "id": "GPU_spec_instance_limit_CPU_load_commit",
       "title": "GPU spec instance limit CPU load commit",
       "url": "https://docs.byteplus.com/en/docs/mlp/GPU_spec_instance_limit_CPU_load_commit"
-    },
-    {
-      "product": "mlp",
-      "id": "GRPO_reinforcement_learning_training_best_practices_with_verl",
-      "title": "GRPO reinforcement learning training best practices with verl",
-      "url": "https://docs.byteplus.com/en/docs/mlp/GRPO_reinforcement_learning_training_best_practices_with_verl"
     },
     {
       "product": "mlp",
@@ -110435,7 +113057,7 @@
     {
       "product": "transitrouter",
       "id": "Cross-account-Sharing-overview",
-      "title": "Cross-account Management overview",
+      "title": "Cross-Account Management overview",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/Cross-account-Sharing-overview"
     },
     {
@@ -111257,7 +113879,7 @@
     {
       "product": "transitrouter",
       "id": "Route-tables-08",
-      "title": "Viewing route table details",
+      "title": "Viewing or exporting route table details",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/Route-tables-08"
     },
     {
@@ -111385,6 +114007,12 @@
       "id": "enabling-cloud-connectivity-between-different-vpcs",
       "title": "Enabling cloud connectivity between different VPCs",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/enabling-cloud-connectivity-between-different-vpcs"
+    },
+    {
+      "product": "transitrouter",
+      "id": "viewing-monitoring-data",
+      "title": "Viewing the monitoring data",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/viewing-monitoring-data"
     },
     {
       "product": "video-editor-sdk",
@@ -120121,6 +122749,12 @@
       "id": "varmor-add-on",
       "title": "varmor",
       "url": "https://docs.byteplus.com/en/docs/vke/varmor-add-on"
+    },
+    {
+      "product": "vke",
+      "id": "vci-agent-sandbox-warm-pool-autoscaling",
+      "title": "Warm pool autoscaling",
+      "url": "https://docs.byteplus.com/en/docs/vke/vci-agent-sandbox-warm-pool-autoscaling"
     },
     {
       "product": "vke",

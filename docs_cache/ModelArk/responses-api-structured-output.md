@@ -4,6 +4,6 @@ title: 'Structured output (Responses API)--ModelArk-Byteplus'
 key: ModelArk/responses-api-structured-output
 ---
 
-Official Dreamina Seedance 2.5 API is now live 🚀 Get your token package and be the pioneer
+The official Dreamina Seedance 2.6 API is now available. Get a token pack to start generating videos
 
-[Purchase](https://ai.byteplus.com/en/activity/seedance2-5)
+[Purchase](https://ai.byteplus.com/en/activity/seedance2-6)
