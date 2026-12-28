@@ -63,7 +63,7 @@ All published limits are **theoretical maxima, not guarantees** — real ceiling
 - Cover broad categories: most LLMs (Dola-Seed-2.0, Skylark-pro) and multimedia models (Dola-Seedream-5.0-lite, ByteDance-Seedance-1.5-pro).
 - Unified management in Billing Center; rolling credits — up to **20% of unused monthly commitment rolls over** to the next billing period.
 - **Seedance 2.0 resource packs** are a separate, prepaid mechanism (90-day validity, per-model): base 2.0 requires a minimum of 7× 1M-token packs; Fast/Mini have their own minimums. Packs deduct online-inference tokens before pay-as-you-go kicks in.
-- **Seedance 2.6** ("Dreamina Seedance 2.6") API is now officially live, with its own dedicated token package for purchase (via the BytePlus AI activity portal) — this supersedes the previously-noted Seedance 2.5 launch banner. <!-- TODO: verify pack size/minimums, validity period, and whether it follows the same 90-day prepaid mechanism as Seedance 2.0 resource packs — not detailed in supplied docs --> (docs.byteplus.com/en/docs/ModelArk/1343907, /1544106, /2191806, /model-pricing, /region-availability)
+- **Seedance 2.6** ("Dreamina Seedance 2.6") API is now officially live, with its own dedicated token package for purchase (via the BytePlus AI activity portal) — this supersedes the previously-noted Seedance 2.5 launch banner. <!-- TODO: verify pack size/minimums, validity period, and whether it follows the same 90-day prepaid mechanism as Seedance 2.0 resource packs — not detailed in supplied docs --> (docs.byteplus.com/en/docs/ModelArk/1343907, /1544106, /2191806, /model-pricing, /region-availability, /managed-agents-billing-and-usage — this last page, which should otherwise cover Managed Agents billing, likewise currently only carries the Seedance 2.6 launch banner, no usage/billing detail)
 
 ## 6. Billing cycle (near real-time vs hourly)
 
@@ -89,7 +89,7 @@ So: cache *hits* bill near-real-time, but cache *storage* and fine-tuning stay h
 
 ## 7. Grounded prices (embedding & Knowledge Base)
 
-These per-item prices ARE grounded (from the Billing docs). Core LLM chat, Seedream image, and Seedance 1.x/1.0 per-token prices were **not** in the supplied docs — leave those as "see Billing" until provided. Seedance 2.0 pricing lives in video-seedance.md; 3D pricing in 3d-generation.md. Seedance 2.6 is now live with its own token package (see §5); its per-token pricing is not yet in the supplied docs — leave as "see Billing"/video-seedance.md until provided. <!-- TODO: verify Seedance 2.6 pricing location and rates; docs.byteplus.com/en/docs/ModelArk/model-pricing currently only carries the launch banner, no rate table -->
+These per-item prices ARE grounded (from the Billing docs). Core LLM chat, Seedream image, and Seedance 1.x/1.0 per-token prices were **not** in the supplied docs — leave those as "see Billing" until provided. Seedance 2.0 pricing lives in video-seedance.md; 3D pricing in 3d-generation.md. Seedance 2.6 is now live with its own token package (see §5); its per-token pricing is not yet in the supplied docs — leave as "see Billing"/video-seedance.md until provided. <!-- TODO: verify Seedance 2.6 pricing location and rates; docs.byteplus.com/en/docs/ModelArk/model-pricing and /managed-agents-billing-and-usage currently only carry the launch banner, no rate table -->
 
 **Skylark Embedding Vision (per input tokens):**
 - text → **$0.000125 / 1K tokens**

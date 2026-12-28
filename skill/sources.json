@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:41:28.135452+00:00",
+  "generated_at": "2026-12-28T15:59:42.927665+00:00",
   "note": "Canonical BytePlus doc URLs. If a detail is missing from the reference files, fetch the matching url live before answering.",
   "entries": [
     {
@@ -4877,7 +4877,7 @@
     {
       "product": "DTS",
       "id": "Migrating_to_Volcano_Engine_RDS_for_MySQL",
-      "title": "Migrating to Volcano Engine RDS for MySQL",
+      "title": "Migrating to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/Migrating_to_Volcano_Engine_RDS_for_MySQL"
     },
     {
@@ -4895,7 +4895,7 @@
     {
       "product": "DTS",
       "id": "Migrating_to_Volcano_Engine_veDB_for_MySQL",
-      "title": "Migrating to Volcano Engine veDB for MySQL",
+      "title": "Migrating to BytePlus NDB for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/Migrating_to_Volcano_Engine_veDB_for_MySQL"
     },
     {
@@ -5195,13 +5195,13 @@
     {
       "product": "DTS",
       "id": "Synchronizing_to_Volcano_Engine_RDS_for_MySQL",
-      "title": "Synchronizing to Volcano Engine RDS for MySQL",
+      "title": "Synchronizing to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/Synchronizing_to_Volcano_Engine_RDS_for_MySQL"
     },
     {
       "product": "DTS",
       "id": "Synchronizing_to_Volcano_Engine_veDB_for_MySQL",
-      "title": "Synchronizing to Volcano Engine veDB for MySQL",
+      "title": "Synchronizing to BytePlus NDB for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/Synchronizing_to_Volcano_Engine_veDB_for_MySQL"
     },
     {
@@ -6155,19 +6155,19 @@
     {
       "product": "DTS",
       "id": "migrating_to_byteplus_rds_for_mysql_expressmysql",
-      "title": "Migrating to Volcano Engine RDS for MySQL",
+      "title": "Migrating to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/migrating_to_byteplus_rds_for_mysql_expressmysql"
     },
     {
       "product": "DTS",
       "id": "migrating_to_byteplus_rds_for_mysql_publicmysql",
-      "title": "Migrating to Volcano Engine RDS for MySQL",
+      "title": "Migrating to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/migrating_to_byteplus_rds_for_mysql_publicmysql"
     },
     {
       "product": "DTS",
       "id": "migrating_to_byteplus_rds_for_mysql_rdsmysql",
-      "title": "Migrating to Volcano Engine RDS for MySQL",
+      "title": "Migrating to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/migrating_to_byteplus_rds_for_mysql_rdsmysql"
     },
     {
@@ -6629,13 +6629,13 @@
     {
       "product": "DTS",
       "id": "synchronizing_to_byteplus_rds_for_mysql_publicmysql",
-      "title": "Synchronizing to Volcano Engine RDS for MySQL",
+      "title": "Synchronizing to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/synchronizing_to_byteplus_rds_for_mysql_publicmysql"
     },
     {
       "product": "DTS",
       "id": "synchronizing_to_byteplus_rds_for_mysql_rdsmysql",
-      "title": "Synchronizing to Volcano Engine RDS for MySQL",
+      "title": "Synchronizing to BytePlus RDS for MySQL",
       "url": "https://docs.byteplus.com/en/docs/DTS/synchronizing_to_byteplus_rds_for_mysql_rdsmysql"
     },
     {
@@ -14152,6 +14152,12 @@
     },
     {
       "product": "Milvus_for_VectorDB",
+      "id": "milvus-product-form-comparison-selection",
+      "title": "Compare and select Milvus for VectorDB product editions",
+      "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/milvus-product-form-comparison-selection"
+    },
+    {
+      "product": "Milvus_for_VectorDB",
       "id": "restart-instance-or-component",
       "title": "Restart an instance or component",
       "url": "https://docs.byteplus.com/en/docs/Milvus_for_VectorDB/restart-instance-or-component"
@@ -14347,6 +14353,12 @@
       "id": "managed-agent-custom-tool-tutorial",
       "title": "How to use custom tools in Managed Agents--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/managed-agent-custom-tool-tutorial"
+    },
+    {
+      "product": "ModelArk",
+      "id": "managed-agents-billing-and-usage",
+      "title": "Billing and usage--ModelArk-Byteplus",
+      "url": "https://docs.byteplus.com/en/docs/ModelArk/managed-agents-billing-and-usage"
     },
     {
       "product": "ModelArk",
@@ -14611,6 +14623,12 @@
       "id": "skills",
       "title": "Skills--ModelArk-Byteplus",
       "url": "https://docs.byteplus.com/en/docs/ModelArk/skills"
+    },
+    {
+      "product": "ModelArk",
+      "id": "specifications-and-limits",
+      "title": "Specifications and limits--ModelArk-Byteplus",
+      "url": "https://docs.byteplus.com/en/docs/ModelArk/specifications-and-limits"
     },
     {
       "product": "ModelArk",
@@ -17371,6 +17389,12 @@
       "id": "skill-analysis",
       "title": "Skill analysis",
       "url": "https://docs.byteplus.com/en/docs/Observability_Platform/skill-analysis"
+    },
+    {
+      "product": "Observability_Platform",
+      "id": "third-party-cloud-product-metrics-access",
+      "title": "Integrating metrics from third-party cloud products",
+      "url": "https://docs.byteplus.com/en/docs/Observability_Platform/third-party-cloud-product-metrics-access"
     },
     {
       "product": "Observability_Platform",
@@ -27281,7 +27305,7 @@
     {
       "product": "agentkit",
       "id": "activate-evaluation",
-      "title": "Open evaluation",
+      "title": "Activating evaluation",
       "url": "https://docs.byteplus.com/en/docs/agentkit/activate-evaluation"
     },
     {
@@ -27293,7 +27317,7 @@
     {
       "product": "agentkit",
       "id": "add-data-to-dataset",
-      "title": "Add data to the dataset",
+      "title": "Adding data to datasets",
       "url": "https://docs.byteplus.com/en/docs/agentkit/add-data-to-dataset"
     },
     {
@@ -27329,7 +27353,7 @@
     {
       "product": "agentkit",
       "id": "add-review-results-to-dataset",
-      "title": "Add review results to a dataset",
+      "title": "Adding review results to a dataset",
       "url": "https://docs.byteplus.com/en/docs/agentkit/add-review-results-to-dataset"
     },
     {
@@ -27395,7 +27419,7 @@
     {
       "product": "agentkit",
       "id": "append-review-data",
-      "title": "Add review data",
+      "title": "Adding review data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/append-review-data"
     },
     {
@@ -27431,7 +27455,7 @@
     {
       "product": "agentkit",
       "id": "assign-reviewer",
-      "title": "Configure reviewers",
+      "title": "Configuring reviewers",
       "url": "https://docs.byteplus.com/en/docs/agentkit/assign-reviewer"
     },
     {
@@ -27442,9 +27466,27 @@
     },
     {
       "product": "agentkit",
+      "id": "attach-gateway-consumer-to-model-gateway",
+      "title": "AttachGatewayConsumerToModelGateway - Attach a consumer to a Model gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/attach-gateway-consumer-to-model-gateway"
+    },
+    {
+      "product": "agentkit",
       "id": "backup-and-restore-instance-with-snapshot",
       "title": "Using snapshots to back up and restore instances",
       "url": "https://docs.byteplus.com/en/docs/agentkit/backup-and-restore-instance-with-snapshot"
+    },
+    {
+      "product": "agentkit",
+      "id": "batch-create-dataset-items",
+      "title": "BatchCreateDatasetItems - batch create Dataset data items",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/batch-create-dataset-items"
+    },
+    {
+      "product": "agentkit",
+      "id": "batch-delete-dataset-items",
+      "title": "BatchDeleteDatasetItems - Batch delete dataset data items",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/batch-delete-dataset-items"
     },
     {
       "product": "agentkit",
@@ -27551,7 +27593,7 @@
     {
       "product": "agentkit",
       "id": "configure-volcengine-private-network-outlet",
-      "title": "Configuring Volcano Engine private network egress",
+      "title": "Configuring BytePlus private network egress",
       "url": "https://docs.byteplus.com/en/docs/agentkit/configure-volcengine-private-network-outlet"
     },
     {
@@ -27569,13 +27611,13 @@
     {
       "product": "agentkit",
       "id": "copy-evaluator-1",
-      "title": "Copy an evaluator",
+      "title": "Copying evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/copy-evaluator-1"
     },
     {
       "product": "agentkit",
       "id": "copy-to-new-review-queue",
-      "title": "Copy as a new review queue",
+      "title": "Copying as a new review queue",
       "url": "https://docs.byteplus.com/en/docs/agentkit/copy-to-new-review-queue"
     },
     {
@@ -27611,7 +27653,7 @@
     {
       "product": "agentkit",
       "id": "create-an-evaluation-experiment",
-      "title": "Create an evaluation experiment",
+      "title": "Creating evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-an-evaluation-experiment"
     },
     {
@@ -27641,7 +27683,7 @@
     {
       "product": "agentkit",
       "id": "create-audit-queue",
-      "title": "Create a review queue",
+      "title": "Creating review queues",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-audit-queue"
     },
     {
@@ -27665,8 +27707,26 @@
     {
       "product": "agentkit",
       "id": "create-dataset-1",
-      "title": "Create a dataset",
+      "title": "Creating datasets",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-dataset-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dataset-2",
+      "title": "CreateDataset - Create dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dataset-2"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dataset-from-csv",
+      "title": "CreateDatasetFromFile - Create a dataset by passing a CSV file",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dataset-from-csv"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-dataset-from-data-backflow",
+      "title": "CreateDatasetFromDataBackFlow - Create dataset passed observability reflow",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-dataset-from-data-backflow"
     },
     {
       "product": "agentkit",
@@ -27737,14 +27797,32 @@
     {
       "product": "agentkit",
       "id": "create-evaluator",
-      "title": "Create an evaluator",
+      "title": "Creating evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-evaluator"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-evaluator-1",
+      "title": "CreateEvaluator - Create an evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-evaluator-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-evaluator-version-save-draft",
+      "title": "CreateEvaluatorVersion - Save the evaluator draft",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-evaluator-version-save-draft"
     },
     {
       "product": "agentkit",
       "id": "create-execution-environment",
       "title": "Creating execution environments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-execution-environment"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-experiment",
+      "title": "CreateExperiment - Create an experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-experiment"
     },
     {
       "product": "agentkit",
@@ -27757,6 +27835,18 @@
       "id": "create-gateway",
       "title": "CreateGateway - Create enterprise gateway",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway-consumer",
+      "title": "CreateGatewayConsumer - Create gateway consumer",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway-consumer"
+    },
+    {
+      "product": "agentkit",
+      "id": "create-gateway-consumer-api-key",
+      "title": "CreateGatewayConsumerApiKey - Create an API Key for a gateway consumer",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/create-gateway-consumer-api-key"
     },
     {
       "product": "agentkit",
@@ -27845,7 +27935,7 @@
     {
       "product": "agentkit",
       "id": "create-runtime",
-      "title": "Create a Runtime",
+      "title": "Creating runtimes",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-runtime"
     },
     {
@@ -27917,7 +28007,7 @@
     {
       "product": "agentkit",
       "id": "create-workspace",
-      "title": "Enable Workspace governance",
+      "title": "Enabling workspace governance",
       "url": "https://docs.byteplus.com/en/docs/agentkit/create-workspace"
     },
     {
@@ -27958,6 +28048,12 @@
     },
     {
       "product": "agentkit",
+      "id": "custom-list-display-fields",
+      "title": "Customizing fields displayed in lists",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/custom-list-display-fields"
+    },
+    {
+      "product": "agentkit",
       "id": "custom-skills-usage-example",
       "title": "Custom skill usage example",
       "url": "https://docs.byteplus.com/en/docs/agentkit/custom-skills-usage-example"
@@ -27971,7 +28067,7 @@
     {
       "product": "agentkit",
       "id": "data-processing-management",
-      "title": "Manage data processing",
+      "title": "Managing data processing",
       "url": "https://docs.byteplus.com/en/docs/agentkit/data-processing-management"
     },
     {
@@ -27983,7 +28079,7 @@
     {
       "product": "agentkit",
       "id": "debug-evaluator-1",
-      "title": "Debug an evaluator",
+      "title": "Testing evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/debug-evaluator-1"
     },
     {
@@ -28042,8 +28138,14 @@
     },
     {
       "product": "agentkit",
+      "id": "delete-dataset",
+      "title": "DeleteDataset - Delete dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-dataset"
+    },
+    {
+      "product": "agentkit",
       "id": "delete-dataset-and-data",
-      "title": "Delete a dataset and its data",
+      "title": "Deleting datasets and their data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-dataset-and-data"
     },
     {
@@ -28079,20 +28181,44 @@
     {
       "product": "agentkit",
       "id": "delete-evaluation-experiment",
-      "title": "Delete an evaluation experiment",
+      "title": "Deleting evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-evaluation-experiment"
     },
     {
       "product": "agentkit",
       "id": "delete-evaluator-1",
-      "title": "Delete evaluator",
+      "title": "Deleting evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-evaluator-1"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-evaluator-2",
+      "title": "DeleteEvaluator - Delete evaluator",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-evaluator-2"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-experiment",
+      "title": "DeleteExperiment - Delete experiment",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-experiment"
     },
     {
       "product": "agentkit",
       "id": "delete-gateway",
       "title": "Delete an Enterprise gateway - delete an Enterprise gateway",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway-consumer",
+      "title": "DeleteGatewayConsumer - delete gateway consumer",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway-consumer"
+    },
+    {
+      "product": "agentkit",
+      "id": "delete-gateway-consumer-api-key",
+      "title": "DeleteGatewayConsumerApiKey - Delete gateway consumer API Key",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-gateway-consumer-api-key"
     },
     {
       "product": "agentkit",
@@ -28133,7 +28259,7 @@
     {
       "product": "agentkit",
       "id": "delete-memory-library",
-      "title": "Delete a memory",
+      "title": "Deleting memories",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-memory-library"
     },
     {
@@ -28144,14 +28270,20 @@
     },
     {
       "product": "agentkit",
+      "id": "delete-model-gateway-model",
+      "title": "DeleteModelGatewayModel - delete a Model group",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/delete-model-gateway-model"
+    },
+    {
+      "product": "agentkit",
       "id": "delete-runtime",
-      "title": "Delete runtime",
+      "title": "Deleting runtimes",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-runtime"
     },
     {
       "product": "agentkit",
       "id": "delete-scene-evaluation-task",
-      "title": "Delete Benchmark",
+      "title": "Deleting Benchmark",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-scene-evaluation-task"
     },
     {
@@ -28193,7 +28325,7 @@
     {
       "product": "agentkit",
       "id": "delete-workspace",
-      "title": "Disable workspace governance",
+      "title": "Disabling workspace governance",
       "url": "https://docs.byteplus.com/en/docs/agentkit/delete-workspace"
     },
     {
@@ -28223,13 +28355,13 @@
     {
       "product": "agentkit",
       "id": "edit-dataset-and-data",
-      "title": "Edit the dataset and its data",
+      "title": "Editing datasets and their data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/edit-dataset-and-data"
     },
     {
       "product": "agentkit",
       "id": "edit-evaluator-1",
-      "title": "Edit an evaluator",
+      "title": "Editing evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/edit-evaluator-1"
     },
     {
@@ -28241,7 +28373,7 @@
     {
       "product": "agentkit",
       "id": "enable-disable-observation-service",
-      "title": "Enable or disable the Observability service",
+      "title": "Enabling/Disabling observability service",
       "url": "https://docs.byteplus.com/en/docs/agentkit/enable-disable-observation-service"
     },
     {
@@ -28265,7 +28397,7 @@
     {
       "product": "agentkit",
       "id": "enable-workspace-organization-initialization",
-      "title": "Enable Workspace space governance for the first time and complete initialization configuration",
+      "title": "Enabling workspace governance for the first time and completing initial configuration",
       "url": "https://docs.byteplus.com/en/docs/agentkit/enable-workspace-organization-initialization"
     },
     {
@@ -28312,8 +28444,14 @@
     },
     {
       "product": "agentkit",
+      "id": "export-experiment-run-report",
+      "title": "ExportExperimentRunReport - Convert Experiment Run report",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/export-experiment-run-report"
+    },
+    {
+      "product": "agentkit",
       "id": "export-review-results",
-      "title": "Export review results",
+      "title": "Exporting review results",
       "url": "https://docs.byteplus.com/en/docs/agentkit/export-review-results"
     },
     {
@@ -28343,7 +28481,7 @@
     {
       "product": "agentkit",
       "id": "generate-agent-for-legacy-console-agent-runtime",
-      "title": "Generate a corresponding agent for the original agent runtime",
+      "title": "Generating corresponding agents for formerly agent runtimes",
       "url": "https://docs.byteplus.com/en/docs/agentkit/generate-agent-for-legacy-console-agent-runtime"
     },
     {
@@ -28384,6 +28522,18 @@
     },
     {
       "product": "agentkit",
+      "id": "get-dataset-item-query",
+      "title": "GetDatasetItem - query Dataset data item",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-dataset-item-query"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-dataset-query-dataset",
+      "title": "GetDataset - Query a Dataset",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-dataset-query-dataset"
+    },
+    {
+      "product": "agentkit",
       "id": "get-deployment",
       "title": "GetDeployment - query Deployment",
       "url": "https://docs.byteplus.com/en/docs/agentkit/get-deployment"
@@ -28411,6 +28561,30 @@
       "id": "get-environment-resource",
       "title": "GetEnvironmentResource - Query environment resource group",
       "url": "https://docs.byteplus.com/en/docs/agentkit/get-environment-resource"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-experiment-run-report",
+      "title": "GetExperimentRunReport - Query an experiment run report",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-experiment-run-report"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-experiment-runcase-query",
+      "title": "GetExperimentRunCase - query Run Case",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-experiment-runcase-query"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-gateway-consumer",
+      "title": "GetGatewayConsumer - Query a gateway consumer",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-gateway-consumer"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-gateway-consumer-api-key",
+      "title": "GetGatewayConsumerApiKey - Query gateway consumer API Keys",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-gateway-consumer-api-key"
     },
     {
       "product": "agentkit",
@@ -28453,6 +28627,18 @@
       "id": "get-memory-store",
       "title": "GetMemoryStore - Query memory storage",
       "url": "https://docs.byteplus.com/en/docs/agentkit/get-memory-store"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-model-gateway-consumer-budget",
+      "title": "GetModelGatewayConsumerBudget - query Model gateway consumer Credit budget",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-model-gateway-consumer-budget"
+    },
+    {
+      "product": "agentkit",
+      "id": "get-model-gateway-consumer-config",
+      "title": "GetModelGatewayConsumerConfig - query Model gateway consumer configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/get-model-gateway-consumer-config"
     },
     {
       "product": "agentkit",
@@ -28522,6 +28708,12 @@
     },
     {
       "product": "agentkit",
+      "id": "getexperiment-query-experiment-details",
+      "title": "GetExperiment - Query Experiment details",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/getexperiment-query-experiment-details"
+    },
+    {
+      "product": "agentkit",
       "id": "getgateway",
       "title": "GetGateway - query Enterprise gateway",
       "url": "https://docs.byteplus.com/en/docs/agentkit/getgateway"
@@ -28547,7 +28739,7 @@
     {
       "product": "agentkit",
       "id": "how-memory-works-1",
-      "title": "Memory working principle",
+      "title": "How memory works",
       "url": "https://docs.byteplus.com/en/docs/agentkit/how-memory-works-1"
     },
     {
@@ -28559,7 +28751,7 @@
     {
       "product": "agentkit",
       "id": "import-memory-library",
-      "title": "Import memory",
+      "title": "Importing memories",
       "url": "https://docs.byteplus.com/en/docs/agentkit/import-memory-library"
     },
     {
@@ -28595,7 +28787,7 @@
     {
       "product": "agentkit",
       "id": "integrate-memory-in-agent",
-      "title": "Integrate memory into an agent",
+      "title": "Integrating memories in agents",
       "url": "https://docs.byteplus.com/en/docs/agentkit/integrate-memory-in-agent"
     },
     {
@@ -28678,6 +28870,24 @@
     },
     {
       "product": "agentkit",
+      "id": "list-dataset-items",
+      "title": "ListDatasetItems - Query dataset data item list",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-dataset-items"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-dataset-versions",
+      "title": "ListDatasetVersions - List dataset versions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-dataset-versions"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-datasets-query-dataset-list",
+      "title": "ListDatasets - List datasets",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-datasets-query-dataset-list"
+    },
+    {
+      "product": "agentkit",
       "id": "list-deployment-runs",
       "title": "ListDeploymentRuns - List Deployment Run records",
       "url": "https://docs.byteplus.com/en/docs/agentkit/list-deployment-runs"
@@ -28717,6 +28927,42 @@
       "id": "list-environments",
       "title": "ListEnvironments - List environments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/list-environments"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-eval-workspace-query-workspace-list",
+      "title": "ListEvalWorkspace - Query evaluation workspace lists",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-eval-workspace-query-workspace-list"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-evaluator-versions",
+      "title": "ListEvaluatorVersions - List Evaluator Versions",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-evaluator-versions"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-evaluators",
+      "title": "ListEvaluators - List evaluators",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-evaluators"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-experiment-run-cases",
+      "title": "ListExperimentRunCases - List Run Cases",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-experiment-run-cases"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-experiment-runs",
+      "title": "List Experiment runs",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-experiment-runs"
+    },
+    {
+      "product": "agentkit",
+      "id": "list-experiments",
+      "title": "ListExperiments - List experiments",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/list-experiments"
     },
     {
       "product": "agentkit",
@@ -28853,7 +29099,7 @@
     {
       "product": "agentkit",
       "id": "manage-member-and-role",
-      "title": "Manage Space members and roles",
+      "title": "Managing space members and roles",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-member-and-role"
     },
     {
@@ -28871,7 +29117,7 @@
     {
       "product": "agentkit",
       "id": "manage-prebuilt-evaluator",
-      "title": "Manage preset evaluators",
+      "title": "Managing preset evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-prebuilt-evaluator"
     },
     {
@@ -28883,19 +29129,19 @@
     {
       "product": "agentkit",
       "id": "manage-runtime-api-key-1",
-      "title": "Manage runtime API keys",
+      "title": "Managing API Keys for a runtime",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-runtime-api-key-1"
     },
     {
       "product": "agentkit",
       "id": "manage-space-members-and-roles",
-      "title": "Replace or disassociate workspace default resources",
+      "title": "Changing or disassociating space default resources",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-space-members-and-roles"
     },
     {
       "product": "agentkit",
       "id": "manage-workspace-gateway-instance-config",
-      "title": "Manage space gateway instance configuration",
+      "title": "Managing space gateway instance configuration",
       "url": "https://docs.byteplus.com/en/docs/agentkit/manage-workspace-gateway-instance-config"
     },
     {
@@ -28931,7 +29177,7 @@
     {
       "product": "agentkit",
       "id": "memory-library-overview",
-      "title": "Memory overview",
+      "title": "AgentKit memory overview",
       "url": "https://docs.byteplus.com/en/docs/agentkit/memory-library-overview"
     },
     {
@@ -28961,7 +29207,7 @@
     {
       "product": "agentkit",
       "id": "multimodal-call-example-prompt-files",
-      "title": "Multimodal sample call (prompt and files)",
+      "title": "Multimodal sample calls (prompts and files)",
       "url": "https://docs.byteplus.com/en/docs/agentkit/multimodal-call-example-prompt-files"
     },
     {
@@ -29062,14 +29308,26 @@
     },
     {
       "product": "agentkit",
+      "id": "publish-dataset-version",
+      "title": "PublishDatasetVersion - Publish Dataset version",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/publish-dataset-version"
+    },
+    {
+      "product": "agentkit",
+      "id": "publish-evaluator-version",
+      "title": "PublishEvaluatorVersion - Publish an evaluator version",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/publish-evaluator-version"
+    },
+    {
+      "product": "agentkit",
       "id": "publish-new-version",
-      "title": "Publish new version",
+      "title": "Publishing new versions",
       "url": "https://docs.byteplus.com/en/docs/agentkit/publish-new-version"
     },
     {
       "product": "agentkit",
       "id": "publish-runtime",
-      "title": "Publish a runtime",
+      "title": "Releasing runtimes",
       "url": "https://docs.byteplus.com/en/docs/agentkit/publish-runtime"
     },
     {
@@ -29093,13 +29351,13 @@
     {
       "product": "agentkit",
       "id": "query-custom-memory-strategy-detail",
-      "title": "Query custom memory strategy details",
+      "title": "Querying custom memory strategy details",
       "url": "https://docs.byteplus.com/en/docs/agentkit/query-custom-memory-strategy-detail"
     },
     {
       "product": "agentkit",
       "id": "quick-evaluate-experiment",
-      "title": "Quick experiment",
+      "title": "Quick experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/quick-evaluate-experiment"
     },
     {
@@ -29111,7 +29369,7 @@
     {
       "product": "agentkit",
       "id": "quick-studio-agent-deployment",
-      "title": "Quickly integrate Studio to build and deploy an agent",
+      "title": "Quickly getting started with Studio to build and deploy agents",
       "url": "https://docs.byteplus.com/en/docs/agentkit/quick-studio-agent-deployment"
     },
     {
@@ -29128,6 +29386,12 @@
     },
     {
       "product": "agentkit",
+      "id": "remove-consumer-from-model-gateway",
+      "title": "RemoveConsumerFromModelGateway - Detach consumer from Model gateway",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/remove-consumer-from-model-gateway"
+    },
+    {
+      "product": "agentkit",
       "id": "renew-package",
       "title": "Renewing packages",
       "url": "https://docs.byteplus.com/en/docs/agentkit/renew-package"
@@ -29141,7 +29405,7 @@
     {
       "product": "agentkit",
       "id": "review-review-queue",
-      "title": "View review queue",
+      "title": "Viewing review queues",
       "url": "https://docs.byteplus.com/en/docs/agentkit/review-review-queue"
     },
     {
@@ -29183,7 +29447,7 @@
     {
       "product": "agentkit",
       "id": "schema-management",
-      "title": "Manage schemas",
+      "title": "Managing Schema",
       "url": "https://docs.byteplus.com/en/docs/agentkit/schema-management"
     },
     {
@@ -29213,19 +29477,25 @@
     {
       "product": "agentkit",
       "id": "start-experiment",
-      "title": "Initiate a scenario evaluation experiment",
+      "title": "Initiating scenario evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/start-experiment"
     },
     {
       "product": "agentkit",
+      "id": "start-experiment-run",
+      "title": "StartExperimentRun - start an Experiment Run",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/start-experiment-run"
+    },
+    {
+      "product": "agentkit",
       "id": "start-or-stop-assessment-experiment",
-      "title": "Start/stop an evaluation experiment",
+      "title": "Starting and stopping evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/start-or-stop-assessment-experiment"
     },
     {
       "product": "agentkit",
       "id": "start-review",
-      "title": "Start review",
+      "title": "Starting reviews",
       "url": "https://docs.byteplus.com/en/docs/agentkit/start-review"
     },
     {
@@ -29237,13 +29507,19 @@
     {
       "product": "agentkit",
       "id": "stop-experiment",
-      "title": "Start/stop a scenario evaluation experiment",
+      "title": "Starting and stopping scenario evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/stop-experiment"
     },
     {
       "product": "agentkit",
+      "id": "stop-experiment-run",
+      "title": "StopExperimentRun - Stop an Experiment Run",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/stop-experiment-run"
+    },
+    {
+      "product": "agentkit",
       "id": "text-prompt-call-example",
-      "title": "Sample call for text instructions (prompt)",
+      "title": "Sample calls for text prompts",
       "url": "https://docs.byteplus.com/en/docs/agentkit/text-prompt-call-example"
     },
     {
@@ -29267,7 +29543,7 @@
     {
       "product": "agentkit",
       "id": "update-a2a-space",
-      "title": "Update an A2A space",
+      "title": "Updating A2A spaces",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-a2a-space"
     },
     {
@@ -29297,7 +29573,7 @@
     {
       "product": "agentkit",
       "id": "update-custom-image",
-      "title": "Update a custom image",
+      "title": "Updating custom images",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-custom-image"
     },
     {
@@ -29321,7 +29597,7 @@
     {
       "product": "agentkit",
       "id": "update-environment-variables-1",
-      "title": "Update environment variables",
+      "title": "Updating environment variables",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-environment-variables-1"
     },
     {
@@ -29333,7 +29609,7 @@
     {
       "product": "agentkit",
       "id": "update-execution-timeout-1",
-      "title": "Update the execution timeout",
+      "title": "Updating execution timeout",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-execution-timeout-1"
     },
     {
@@ -29393,7 +29669,7 @@
     {
       "product": "agentkit",
       "id": "update-memory-extraction-strategy",
-      "title": "Update the Memory retrieval strategy",
+      "title": "Updating memory retrieval strategies",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-memory-extraction-strategy"
     },
     {
@@ -29405,19 +29681,31 @@
     {
       "product": "agentkit",
       "id": "update-model-config",
-      "title": "Update model configuration",
+      "title": "Updating model configuration",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-model-config"
     },
     {
       "product": "agentkit",
+      "id": "update-model-gateway-consumer-budget",
+      "title": "UpdateModelGatewayConsumerBudget - Adjust Model gateway consumer Credit budget",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-model-gateway-consumer-budget"
+    },
+    {
+      "product": "agentkit",
+      "id": "update-model-gateway-consumer-config",
+      "title": "UpdateModelGatewayConsumerConfig - Update a Model gateway consumer configuration",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/update-model-gateway-consumer-config"
+    },
+    {
+      "product": "agentkit",
       "id": "update-related-component",
-      "title": "Update associated components",
+      "title": "Updating associated components",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-related-component"
     },
     {
       "product": "agentkit",
       "id": "update-single-instance-concurrent-request-count",
-      "title": "Update concurrent requests per instance",
+      "title": "Updating concurrent requests per instance",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-single-instance-concurrent-request-count"
     },
     {
@@ -29429,7 +29717,7 @@
     {
       "product": "agentkit",
       "id": "update-the-number-of-runtime-instances",
-      "title": "Update the number of Runtime instances",
+      "title": "Updating runtime instance counts",
       "url": "https://docs.byteplus.com/en/docs/agentkit/update-the-number-of-runtime-instances"
     },
     {
@@ -29464,8 +29752,14 @@
     },
     {
       "product": "agentkit",
+      "id": "upload-dataset-file",
+      "title": "UploadDatasetFile - Upload dataset file",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/upload-dataset-file"
+    },
+    {
+      "product": "agentkit",
       "id": "use-shell-commands-in-runtime-instance",
-      "title": "Use Shell commands in a Runtime instance",
+      "title": "Running Shell commands in runtime instances",
       "url": "https://docs.byteplus.com/en/docs/agentkit/use-shell-commands-in-runtime-instance"
     },
     {
@@ -29596,6 +29890,12 @@
     },
     {
       "product": "agentkit",
+      "id": "validate-evaluation-target-check-connectivity",
+      "title": "ValidateEvaluationTarget - verification of Evaluate object connectivity",
+      "url": "https://docs.byteplus.com/en/docs/agentkit/validate-evaluation-target-check-connectivity"
+    },
+    {
+      "product": "agentkit",
       "id": "view-agent-assets",
       "title": "Viewing agent assets",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-agent-assets"
@@ -29609,7 +29909,7 @@
     {
       "product": "agentkit",
       "id": "view-agent-track",
-      "title": "View Agent trajectory",
+      "title": "Viewing agent traces",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-agent-track"
     },
     {
@@ -29651,31 +29951,31 @@
     {
       "product": "agentkit",
       "id": "view-dataset-and-data",
-      "title": "View the dataset and its data",
+      "title": "Viewing datasets and their data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-dataset-and-data"
     },
     {
       "product": "agentkit",
       "id": "view-evaluation-experiment",
-      "title": "View an evaluation experiment",
+      "title": "Viewing evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment"
     },
     {
       "product": "agentkit",
       "id": "view-evaluation-experiment-1",
-      "title": "View evaluation experiments",
+      "title": "Viewing evaluation experiments",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment-1"
     },
     {
       "product": "agentkit",
       "id": "view-evaluation-experiment-history",
-      "title": "View evaluation historical records",
+      "title": "Viewing evaluation history",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluation-experiment-history"
     },
     {
       "product": "agentkit",
       "id": "view-evaluator",
-      "title": "View an evaluator",
+      "title": "Viewing evaluators",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-evaluator"
     },
     {
@@ -29687,7 +29987,7 @@
     {
       "product": "agentkit",
       "id": "view-gateway-instance-monitor-data",
-      "title": "View gateway instance monitoring data",
+      "title": "Viewing gateway instance monitoring data",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-gateway-instance-monitor-data"
     },
     {
@@ -29771,13 +30071,13 @@
     {
       "product": "agentkit",
       "id": "view-publish-process",
-      "title": "View the publish process",
+      "title": "Viewing release processes",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-publish-process"
     },
     {
       "product": "agentkit",
       "id": "view-publish-records",
-      "title": "View release records",
+      "title": "Viewing release records",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-publish-records"
     },
     {
@@ -29795,7 +30095,7 @@
     {
       "product": "agentkit",
       "id": "view-runtime-instance-logs",
-      "title": "View runtime instance logs",
+      "title": "Viewing runtime instance logs",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-instance-logs"
     },
     {
@@ -29807,13 +30107,13 @@
     {
       "product": "agentkit",
       "id": "view-runtime-network-info-1",
-      "title": "View runtime network information",
+      "title": "Viewing runtime network information",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-network-info-1"
     },
     {
       "product": "agentkit",
       "id": "view-runtime-startup-failure-logs",
-      "title": "View runtime startup failure logs",
+      "title": "Viewing runtime startup failure logs",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-runtime-startup-failure-logs"
     },
     {
@@ -29861,13 +30161,13 @@
     {
       "product": "agentkit",
       "id": "view-test-questions",
-      "title": "View evaluation questions",
+      "title": "Viewing evaluation questions",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-test-questions"
     },
     {
       "product": "agentkit",
       "id": "view-version-info",
-      "title": "View version information",
+      "title": "Viewing version information",
       "url": "https://docs.byteplus.com/en/docs/agentkit/view-version-info"
     },
     {
@@ -31151,7 +31451,7 @@
     {
       "product": "aidap",
       "id": "Supabase-Creating_a_branch",
-      "title": "Create a branch",
+      "title": "Creating a branch",
       "url": "https://docs.byteplus.com/en/docs/aidap/Supabase-Creating_a_branch"
     },
     {
@@ -32821,12 +33121,6 @@
       "id": "DataTrend",
       "title": "DataTrend",
       "url": "https://docs.byteplus.com/en/docs/apmplus/DataTrend"
-    },
-    {
-      "product": "apmplus",
-      "id": "Data_queries",
-      "title": "Data query",
-      "url": "https://docs.byteplus.com/en/docs/apmplus/Data_queries"
     },
     {
       "product": "apmplus",
@@ -35284,6 +35578,12 @@
     },
     {
       "product": "apmplus",
+      "id": "loongsuite-instrumentation-integration-go",
+      "title": "Integrating Go applications via LoongSuite compile-time instrumentation",
+      "url": "https://docs.byteplus.com/en/docs/apmplus/loongsuite-instrumentation-integration-go"
+    },
+    {
+      "product": "apmplus",
       "id": "new_error_alert",
       "title": "New error alert",
       "url": "https://docs.byteplus.com/en/docs/apmplus/new_error_alert"
@@ -35293,6 +35593,12 @@
       "id": "okHttp3Switch_is_already_enabled_Why_is_there_no_network_monitoring_data",
       "title": "okHttp3Switch = true is already enabled. Why is there no network monitoring data?",
       "url": "https://docs.byteplus.com/en/docs/apmplus/okHttp3Switch_is_already_enabled_Why_is_there_no_network_monitoring_data"
+    },
+    {
+      "product": "apmplus",
+      "id": "otelc-compile-instrumentation-go",
+      "title": "Integrating Go applications via OpenTelemetry compile-time instrumentation",
+      "url": "https://docs.byteplus.com/en/docs/apmplus/otelc-compile-instrumentation-go"
     },
     {
       "product": "apmplus",
@@ -36767,13 +37073,13 @@
     {
       "product": "bytehouse",
       "id": "best-practice-for-access-control",
-      "title": "Best practices for access control",
+      "title": "Access control best practices",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/best-practice-for-access-control"
     },
     {
       "product": "bytehouse",
       "id": "best-practice-for-high-concurrency-point-search",
-      "title": "Best Practice for High-Concurrency Point Search",
+      "title": "Best practices for high-concurrency point queries",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/best-practice-for-high-concurrency-point-search"
     },
     {
@@ -36869,13 +37175,25 @@
     {
       "product": "bytehouse",
       "id": "bucket-table-dynamic-expansion",
-      "title": "Bucket table dynamic expansion",
+      "title": "Change a table’s bucketing configuration",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/bucket-table-dynamic-expansion"
     },
     {
       "product": "bytehouse",
+      "id": "build-a-data-analysis-agent-with-bytehouse-mcp-and-an-llm-c8629a115b285c88",
+      "title": "Build a data analysis agent with ByteHouse, MCP, and an LLM",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/build-a-data-analysis-agent-with-bytehouse-mcp-and-an-llm-c8629a115b285c88"
+    },
+    {
+      "product": "bytehouse",
+      "id": "bytehouse-ai-sql-function-user-guide-d3c282874b4ff2d9",
+      "title": "ByteHouse AI SQL function user guide",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/bytehouse-ai-sql-function-user-guide-d3c282874b4ff2d9"
+    },
+    {
+      "product": "bytehouse",
       "id": "bytehouse-best-practice-for-unique-key-tables",
-      "title": "Best practice for ByteHouse Unique Key tables",
+      "title": "ByteHouse Unique Key Table Best Practices",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/bytehouse-best-practice-for-unique-key-tables"
     },
     {
@@ -36892,8 +37210,20 @@
     },
     {
       "product": "bytehouse",
+      "id": "bytehouse-partitioning-and-bucketing-best-practices-5f2369b659a6d5b4",
+      "title": "ByteHouse Partitioning and Bucketing Best Practices",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/bytehouse-partitioning-and-bucketing-best-practices-5f2369b659a6d5b4"
+    },
+    {
+      "product": "bytehouse",
+      "id": "bytehouse-skills-user-guide-a113d13b40fcc7cd",
+      "title": "ByteHouse Skills user guide",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/bytehouse-skills-user-guide-a113d13b40fcc7cd"
+    },
+    {
+      "product": "bytehouse",
       "id": "bytehouse-table-creation-best-practice",
-      "title": "Best practice for creating tables in ByteHouse",
+      "title": "Best practices for creating tables in ByteHouse",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/bytehouse-table-creation-best-practice"
     },
     {
@@ -37139,7 +37469,7 @@
     {
       "product": "bytehouse",
       "id": "computing-resources-capacity-planning",
-      "title": "ByteHouse CDW computing resources capacity planning",
+      "title": "Capacity planning for ByteHouse CDW compute resources",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/computing-resources-capacity-planning"
     },
     {
@@ -37153,6 +37483,12 @@
       "id": "conditional-function",
       "title": "Conditional Function",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/conditional-function"
+    },
+    {
+      "product": "bytehouse",
+      "id": "configure-bytehouse-skills-in-arkclaw-a8eb7aaefb102897",
+      "title": "Configure ByteHouse Skills in ArkClaw",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/configure-bytehouse-skills-in-arkclaw-a8eb7aaefb102897"
     },
     {
       "product": "bytehouse",
@@ -37237,6 +37573,12 @@
       "id": "createdatabase",
       "title": "CreateDatabase",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/createdatabase"
+    },
+    {
+      "product": "bytehouse",
+      "id": "data-analysis-best-practices-with-bytehouse-and-arkclaw-2e653cc336eaac44",
+      "title": "Data analysis best practices with ByteHouse and ArkClaw",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/data-analysis-best-practices-with-bytehouse-and-arkclaw-2e653cc336eaac44"
     },
     {
       "product": "bytehouse",
@@ -37498,6 +37840,12 @@
     },
     {
       "product": "bytehouse",
+      "id": "docs-bucket-table",
+      "title": "Bucketing best practices for tables without a unique key",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/docs-bucket-table"
+    },
+    {
+      "product": "bytehouse",
       "id": "docs-bytehouse-jdbc-driver",
       "title": "ByteHouse JDBC Driver",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/docs-bytehouse-jdbc-driver"
@@ -37631,7 +37979,7 @@
     {
       "product": "bytehouse",
       "id": "docs-delete-partition",
-      "title": "Delete partition",
+      "title": "Delete partitions",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/docs-delete-partition"
     },
     {
@@ -37817,7 +38165,7 @@
     {
       "product": "bytehouse",
       "id": "docs-statistics-information-and-execution-plan",
-      "title": "Statistics information and execution plan",
+      "title": "Statistics and execution plans",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/docs-statistics-information-and-execution-plan"
     },
     {
@@ -38417,7 +38765,7 @@
     {
       "product": "bytehouse",
       "id": "kafka-streaming-data-import-nested-json-parsing",
-      "title": "Kafka streaming data import practice: Nested JSON parsing",
+      "title": "Import nested JSON from a Kafka stream",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/kafka-streaming-data-import-nested-json-parsing"
     },
     {
@@ -38872,6 +39220,12 @@
     },
     {
       "product": "bytehouse",
+      "id": "prepare-bytehouse-for-datafinder-cloud-hosting-fdb98d890df3cebd",
+      "title": "Prepare ByteHouse for DataFinder cloud hosting",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/prepare-bytehouse-for-datafinder-cloud-hosting-fdb98d890df3cebd"
+    },
+    {
+      "product": "bytehouse",
       "id": "preprocessing-query-prepared-statement",
       "title": "Preprocessing query PREPARED STATEMENT",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/preprocessing-query-prepared-statement"
@@ -38957,7 +39311,7 @@
     {
       "product": "bytehouse",
       "id": "query-optimization-best-practice",
-      "title": "ByteHouse CDW query optimization",
+      "title": "ByteHouse CDW query optimization best practices",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/query-optimization-best-practice"
     },
     {
@@ -39037,6 +39391,12 @@
       "id": "resource-management",
       "title": "Resource management",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/resource-management"
+    },
+    {
+      "product": "bytehouse",
+      "id": "resource-overview-83f8e0f2e951d16d",
+      "title": "Resource Overview",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/resource-overview-83f8e0f2e951d16d"
     },
     {
       "product": "bytehouse",
@@ -39127,6 +39487,12 @@
       "id": "set-ansi-mode",
       "title": "Set ANSI mode",
       "url": "https://docs.byteplus.com/en/docs/bytehouse/set-ansi-mode"
+    },
+    {
+      "product": "bytehouse",
+      "id": "set-up-datawind-cloud-hosting-edition-with-bytehouse-72bbbeadc29e5fea",
+      "title": "Set up DataWind Cloud Hosting Edition with ByteHouse",
+      "url": "https://docs.byteplus.com/en/docs/bytehouse/set-up-datawind-cloud-hosting-edition-with-bytehouse-72bbbeadc29e5fea"
     },
     {
       "product": "bytehouse",
@@ -48976,6 +49342,12 @@
     },
     {
       "product": "byteplus-certificate-center",
+      "id": "notice-change-to-the-free-certificate-hosting-rotation-schedule",
+      "title": "Notice: Change to the free certificate hosting rotation schedule",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-certificate-center/notice-change-to-the-free-certificate-hosting-rotation-schedule"
+    },
+    {
+      "product": "byteplus-certificate-center",
       "id": "notice-compatibility-issues-with-digicert-g1-g5-certificate-chains",
       "title": "Notice: Compatibility Issues with DigiCert G1/G5 Certificate Chains",
       "url": "https://docs.byteplus.com/en/docs/byteplus-certificate-center/notice-compatibility-issues-with-digicert-g1-g5-certificate-chains"
@@ -50752,6 +51124,12 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "addailivesubaccount",
+      "title": "AddAILiveSubAccount",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/addailivesubaccount"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "ai-analysis-billing",
       "title": "AI Analysis Billing",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-analysis-billing"
@@ -50761,6 +51139,12 @@
       "id": "ai-analysis-overview",
       "title": "AI Analysis Overview",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-analysis-overview"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "ai-live-api-list",
+      "title": "AI Live API list",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/ai-live-api-list"
     },
     {
       "product": "byteplus-livesaas",
@@ -50782,15 +51166,33 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "assignailiveresourcepackage",
+      "title": "AssignAILiveResourcePackage",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/assignailiveresourcepackage"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "automatically-ending-a-live-stream",
       "title": "Automatically ending a live stream",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/automatically-ending-a-live-stream"
     },
     {
       "product": "byteplus-livesaas",
+      "id": "batchdeleteailiveproducts",
+      "title": "BatchDeleteAILiveProducts",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/batchdeleteailiveproducts"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "calendarutils",
       "title": "CalendarUtils",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/calendarutils"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "checkailivestarteligibility",
+      "title": "CheckAILiveStartEligibility",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/checkailivestarteligibility"
     },
     {
       "product": "byteplus-livesaas",
@@ -51046,6 +51448,54 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "createailiveavatar",
+      "title": "CreateAILiveAvatar",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailiveavatar"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailiveknowledgebase",
+      "title": "CreateAILiveKnowledgeBase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailiveknowledgebase"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailiveknowledgedocument",
+      "title": "CreateAILiveKnowledgeDocument",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailiveknowledgedocument"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailivemediaasset",
+      "title": "CreateAILiveMediaAsset",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailivemediaasset"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailiveproduct",
+      "title": "CreateAILiveProduct",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailiveproduct"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailiveroom",
+      "title": "CreateAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailiveroom"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailivestreamdestination",
+      "title": "CreateAILiveStreamDestination",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailivestreamdestination"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "createailivevoice",
+      "title": "CreateAILiveVoice",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/createailivevoice"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "creating-live-rooms",
       "title": "Creating live rooms",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/creating-live-rooms"
@@ -51073,6 +51523,54 @@
       "id": "deleteactivityproductlibrary",
       "title": "DeleteActivityProductLibrary",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteactivityproductlibrary"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailiveavatar",
+      "title": "DeleteAILiveAvatar",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailiveavatar"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailiveknowledgebase",
+      "title": "DeleteAILiveKnowledgeBase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailiveknowledgebase"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailiveknowledgedocument",
+      "title": "DeleteAILiveKnowledgeDocument",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailiveknowledgedocument"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailivemediaasset",
+      "title": "DeleteAILiveMediaAsset",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailivemediaasset"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailiveproduct",
+      "title": "DeleteAILiveProduct",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailiveproduct"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailiveroom",
+      "title": "DeleteAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailiveroom"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailivestreamdestination",
+      "title": "DeleteAILiveStreamDestination",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailivestreamdestination"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "deleteailivevoice",
+      "title": "DeleteAILiveVoice",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/deleteailivevoice"
     },
     {
       "product": "byteplus-livesaas",
@@ -52072,6 +52570,90 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "getailiveaccountoverview",
+      "title": "GetAILiveAccountOverview",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveaccountoverview"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveavatar",
+      "title": "GetAILiveAvatar",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveavatar"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveknowledgebase",
+      "title": "GetAILiveKnowledgeBase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveknowledgebase"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveknowledgedocument",
+      "title": "GetAILiveKnowledgeDocument",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveknowledgedocument"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivemediaasset",
+      "title": "GetAILiveMediaAsset",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivemediaasset"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveproduct",
+      "title": "GetAILiveProduct",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveproduct"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveroom",
+      "title": "GetAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveroom"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailiveroomusage",
+      "title": "GetAILiveRoomUsage",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailiveroomusage"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivesession",
+      "title": "GetAILiveSession",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivesession"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivestreamdestination",
+      "title": "GetAILiveStreamDestination",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivestreamdestination"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivestreamingusage",
+      "title": "GetAILiveStreamingUsage",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivestreamingusage"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivetosuploadcredentials",
+      "title": "GetAILiveTosUploadCredentials",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivetosuploadcredentials"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivevoduploadcredentials",
+      "title": "GetAILiveVodUploadCredentials",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivevoduploadcredentials"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "getailivevoice",
+      "title": "GetAILiveVoice",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getailivevoice"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "getawarditemlist",
       "title": "GetAwardItemList",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/getawarditemlist"
@@ -52222,6 +52804,108 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "listailiveactiveservices",
+      "title": "ListAILiveActiveServices",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveactiveservices"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveassetauthorizations",
+      "title": "ListAILiveAssetAuthorizations",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveassetauthorizations"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveassignableassets",
+      "title": "ListAILiveAssignableAssets",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveassignableassets"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveassignableclonequotas",
+      "title": "ListAILiveAssignableCloneQuotas",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveassignableclonequotas"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveavatars",
+      "title": "ListAILiveAvatars",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveavatars"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveknowledgebases",
+      "title": "ListAILiveKnowledgeBases",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveknowledgebases"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveknowledgedocuments",
+      "title": "ListAILiveKnowledgeDocuments",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveknowledgedocuments"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailivemediaassets",
+      "title": "ListAILiveMediaAssets",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailivemediaassets"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveproductlibraries",
+      "title": "ListAILiveProductLibraries",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveproductlibraries"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveproducts",
+      "title": "ListAILiveProducts",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveproducts"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveresourcepackages",
+      "title": "ListAILiveResourcePackages",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveresourcepackages"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiveroomcomments",
+      "title": "ListAILiveRoomComments",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiveroomcomments"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailiverooms",
+      "title": "ListAILiveRooms",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailiverooms"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailivesessions",
+      "title": "ListAILiveSessions",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailivesessions"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailivestreamdestinations",
+      "title": "ListAILiveStreamDestinations",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailivestreamdestinations"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailivesubaccounts",
+      "title": "ListAILiveSubAccounts",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailivesubaccounts"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "listailivevoices",
+      "title": "ListAILiveVoices",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listailivevoices"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "listanswerchatapi",
       "title": "ListAnswerChatAPI",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/listanswerchatapi"
@@ -52324,6 +53008,12 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "reportailiveroomevents",
+      "title": "ReportAILiveRoomEvents",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/reportailiveroomevents"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "sending-a-check-in",
       "title": "Sending a check-in",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/sending-a-check-in"
@@ -52354,9 +53044,21 @@
     },
     {
       "product": "byteplus-livesaas",
+      "id": "startailiveroom",
+      "title": "StartAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/startailiveroom"
+    },
+    {
+      "product": "byteplus-livesaas",
       "id": "starting-a-live-stream-only-after-a-specific-time",
       "title": "Starting a live stream only after a specific time",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/starting-a-live-stream-only-after-a-specific-time"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "stopailiveroom",
+      "title": "StopAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/stopailiveroom"
     },
     {
       "product": "byteplus-livesaas",
@@ -52417,6 +53119,54 @@
       "id": "updateactivityproductlibrary",
       "title": "UpdateActivityProductLibrary",
       "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateactivityproductlibrary"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailiveassetauthorizations",
+      "title": "UpdateAILiveAssetAuthorizations",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailiveassetauthorizations"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailiveavatar",
+      "title": "UpdateAILiveAvatar",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailiveavatar"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailiveknowledgebase",
+      "title": "UpdateAILiveKnowledgeBase",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailiveknowledgebase"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailiveproduct",
+      "title": "UpdateAILiveProduct",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailiveproduct"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailiveroom",
+      "title": "UpdateAILiveRoom",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailiveroom"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailivestreamdestination",
+      "title": "UpdateAILiveStreamDestination",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailivestreamdestination"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailivesubaccountconcurrency",
+      "title": "UpdateAILiveSubAccountConcurrency",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailivesubaccountconcurrency"
+    },
+    {
+      "product": "byteplus-livesaas",
+      "id": "updateailivevoice",
+      "title": "UpdateAILiveVoice",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-livesaas/updateailivevoice"
     },
     {
       "product": "byteplus-livesaas",
@@ -59215,6 +59965,102 @@
       "id": "abr_streaming_web",
       "title": "Web Player SDK: ABR streaming",
       "url": "https://docs.byteplus.com/en/docs/byteplus-vod/abr_streaming_web"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-architecture",
+      "title": "Architecture",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-architecture"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-agent-mode",
+      "title": "Agent mode",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-agent-mode"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-image-generation",
+      "title": "AI image",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-image-generation"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-knowledge-bases",
+      "title": "Knowledge Base",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-knowledge-bases"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-media-and-material-management",
+      "title": "Private media assets and platform materials",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-media-and-material-management"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-overview",
+      "title": "Console overview",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-overview"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-semantic-search",
+      "title": "Search",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-semantic-search"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-understanding-tasks-and-results",
+      "title": "Understanding tasks and results",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-understanding-tasks-and-results"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-upload-and-trigger-understanding",
+      "title": "AI understanding",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-upload-and-trigger-understanding"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-video-generation",
+      "title": "AI video",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-video-generation"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-workflow",
+      "title": "Workflow",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-workflow"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-console-workflows",
+      "title": "Orchestration",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-console-workflows"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-key-features",
+      "title": "Key features",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-key-features"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-openapi-api-reference-index",
+      "title": "API reference index",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-openapi-api-reference-index"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-use-cases",
+      "title": "Use cases",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-use-cases"
+    },
+    {
+      "product": "byteplus-vod",
+      "id": "ai-media-what-is-ai-media",
+      "title": "What is Media Mind",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-vod/ai-media-what-is-ai-media"
     },
     {
       "product": "byteplus-vod",
@@ -68956,6 +69802,12 @@
     },
     {
       "product": "cloudsearch",
+      "id": "sql-analysis-node-usage-guide",
+      "title": "SQL analytics node usage guide",
+      "url": "https://docs.byteplus.com/en/docs/cloudsearch/sql-analysis-node-usage-guide"
+    },
+    {
+      "product": "cloudsearch",
       "id": "stopping_snapshot_production",
       "title": "Stopping snapshot production",
       "url": "https://docs.byteplus.com/en/docs/cloudsearch/stopping_snapshot_production"
@@ -73913,7 +74765,7 @@
     {
       "product": "dataagent",
       "id": "Quick_Overview_of_Creation_and_Configuration_for_Agents",
-      "title": "Quick Overview of Creation and Configuration for Agents",
+      "title": "Quick Overview of Creation and Configuration Agents",
       "url": "https://docs.byteplus.com/en/docs/dataagent/Quick_Overview_of_Creation_and_Configuration_for_Agents"
     },
     {
@@ -75184,6 +76036,12 @@
     },
     {
       "product": "dataagent",
+      "id": "model-security-policy",
+      "title": "Model Security Policy",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/model-security-policy"
+    },
+    {
+      "product": "dataagent",
       "id": "modify-chunk",
       "title": "Modify Chunk",
       "url": "https://docs.byteplus.com/en/docs/dataagent/modify-chunk"
@@ -75370,6 +76228,12 @@
     },
     {
       "product": "dataagent",
+      "id": "quota-rule",
+      "title": "Quota Rule",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/quota-rule"
+    },
+    {
+      "product": "dataagent",
       "id": "read-table-header",
       "title": "Read Table Header",
       "url": "https://docs.byteplus.com/en/docs/dataagent/read-table-header"
@@ -75415,6 +76279,12 @@
       "id": "retrieval-application-call",
       "title": "Retrieval Application Call",
       "url": "https://docs.byteplus.com/en/docs/dataagent/retrieval-application-call"
+    },
+    {
+      "product": "dataagent",
+      "id": "scenario-expert-agent",
+      "title": "Scenario Expert Agent",
+      "url": "https://docs.byteplus.com/en/docs/dataagent/scenario-expert-agent"
     },
     {
       "product": "dataagent",
@@ -75493,12 +76363,6 @@
       "id": "upload-structured-file",
       "title": "Upload Structured File",
       "url": "https://docs.byteplus.com/en/docs/dataagent/upload-structured-file"
-    },
-    {
-      "product": "dataagent",
-      "id": "usage-management",
-      "title": "Usage Management",
-      "url": "https://docs.byteplus.com/en/docs/dataagent/usage-management"
     },
     {
       "product": "dataagent",
@@ -76471,6 +77335,150 @@
       "id": "write_local_data_to_hive_table",
       "title": "Write local data to a Hive table",
       "url": "https://docs.byteplus.com/en/docs/dataleap/write_local_data_to_hive_table"
+    },
+    {
+      "product": "des",
+      "id": "arrears",
+      "title": "Arrears",
+      "url": "https://docs.byteplus.com/en/docs/des/arrears"
+    },
+    {
+      "product": "des",
+      "id": "billing-overview",
+      "title": "Billing overview",
+      "url": "https://docs.byteplus.com/en/docs/des/billing-overview"
+    },
+    {
+      "product": "des",
+      "id": "configuring-callbacks",
+      "title": "Configuring callbacks",
+      "url": "https://docs.byteplus.com/en/docs/des/configuring-callbacks"
+    },
+    {
+      "product": "des",
+      "id": "copying-an-order",
+      "title": "Copying an order",
+      "url": "https://docs.byteplus.com/en/docs/des/copying-an-order"
+    },
+    {
+      "product": "des",
+      "id": "creating-an-order-dataark",
+      "title": "Creating an order – DataArk",
+      "url": "https://docs.byteplus.com/en/docs/des/creating-an-order-dataark"
+    },
+    {
+      "product": "des",
+      "id": "creating-an-order-volcano-engine-drive",
+      "title": "Creating an order – BytePlus drive",
+      "url": "https://docs.byteplus.com/en/docs/des/creating-an-order-volcano-engine-drive"
+    },
+    {
+      "product": "des",
+      "id": "creating-an-order-your-own-drive",
+      "title": "Creating an order – Your own drive",
+      "url": "https://docs.byteplus.com/en/docs/des/creating-an-order-your-own-drive"
+    },
+    {
+      "product": "des",
+      "id": "des-faq",
+      "title": "DES FAQ",
+      "url": "https://docs.byteplus.com/en/docs/des/des-faq"
+    },
+    {
+      "product": "des",
+      "id": "downloading-and-importing-signature-files",
+      "title": "Downloading and importing signature files",
+      "url": "https://docs.byteplus.com/en/docs/des/downloading-and-importing-signature-files"
+    },
+    {
+      "product": "des",
+      "id": "editing-an-order",
+      "title": "Editing an order",
+      "url": "https://docs.byteplus.com/en/docs/des/editing-an-order"
+    },
+    {
+      "product": "des",
+      "id": "estimated-data-copy-time",
+      "title": "Estimated data copy time",
+      "url": "https://docs.byteplus.com/en/docs/des/estimated-data-copy-time"
+    },
+    {
+      "product": "des",
+      "id": "estimated-time-from-creating-a-des-order-to-completing-data-import",
+      "title": "Estimated time from creating a DES order to completing data import",
+      "url": "https://docs.byteplus.com/en/docs/des/estimated-time-from-creating-a-des-order-to-completing-data-import"
+    },
+    {
+      "product": "des",
+      "id": "features",
+      "title": "Features",
+      "url": "https://docs.byteplus.com/en/docs/des/features"
+    },
+    {
+      "product": "des",
+      "id": "getting-started-with-des",
+      "title": "Getting started with DES",
+      "url": "https://docs.byteplus.com/en/docs/des/getting-started-with-des"
+    },
+    {
+      "product": "des",
+      "id": "migrating-data",
+      "title": "Migrating data",
+      "url": "https://docs.byteplus.com/en/docs/des/migrating-data"
+    },
+    {
+      "product": "des",
+      "id": "requesting-device-collection",
+      "title": "Requesting device collection",
+      "url": "https://docs.byteplus.com/en/docs/des/requesting-device-collection"
+    },
+    {
+      "product": "des",
+      "id": "service-specific-terms-data-express-service",
+      "title": "Service Specific Terms-Data Express Service",
+      "url": "https://docs.byteplus.com/en/docs/des/service-specific-terms-data-express-service"
+    },
+    {
+      "product": "des",
+      "id": "supported-devices",
+      "title": "Supported devices",
+      "url": "https://docs.byteplus.com/en/docs/des/supported-devices"
+    },
+    {
+      "product": "des",
+      "id": "taxes-and-invoices",
+      "title": "Taxes and invoices",
+      "url": "https://docs.byteplus.com/en/docs/des/taxes-and-invoices"
+    },
+    {
+      "product": "des",
+      "id": "terminating-an-order",
+      "title": "Terminating an order",
+      "url": "https://docs.byteplus.com/en/docs/des/terminating-an-order"
+    },
+    {
+      "product": "des",
+      "id": "understanding-your-order-statuses",
+      "title": "Understanding your order statuses",
+      "url": "https://docs.byteplus.com/en/docs/des/understanding-your-order-statuses"
+    },
+    {
+      "product": "des",
+      "id": "verifying-the-integrity-of-the-migrated-data",
+      "title": "Verifying the integrity of the migrated data",
+      "url": "https://docs.byteplus.com/en/docs/des/verifying-the-integrity-of-the-migrated-data"
+    },
+    {
+      "product": "des",
+      "id": "viewing-migration-results",
+      "title": "Viewing migration results",
+      "url": "https://docs.byteplus.com/en/docs/des/viewing-migration-results"
+    },
+    {
+      "product": "des",
+      "id": "what-is-data-express-service",
+      "title": "What is Data Express Service",
+      "url": "https://docs.byteplus.com/en/docs/des/what-is-data-express-service"
     },
     {
       "product": "directconnect",
@@ -77897,13 +78905,13 @@
     {
       "product": "dola",
       "id": "credits-and-usage",
-      "title": "Dola Team credits and usage",
+      "title": "Overview of credit usage for Dola Team and Enterprise plans",
       "url": "https://docs.byteplus.com/en/docs/dola/credits-and-usage"
     },
     {
       "product": "dola",
       "id": "dola-team-subscription",
-      "title": "Overview of Dola Team plans",
+      "title": "Overview of Dola Team and Enterprise plans",
       "url": "https://docs.byteplus.com/en/docs/dola/dola-team-subscription"
     },
     {
@@ -77927,7 +78935,7 @@
     {
       "product": "dola",
       "id": "plan-benefits",
-      "title": "Overview of Dola Team plan benefits",
+      "title": "Overview of Dola Team and Enterprise plan benefits",
       "url": "https://docs.byteplus.com/en/docs/dola/plan-benefits"
     },
     {
@@ -77947,6 +78955,12 @@
       "id": "subscribe-team",
       "title": "Admin | Subscribe to Dola Team",
       "url": "https://docs.byteplus.com/en/docs/dola/subscribe-team"
+    },
+    {
+      "product": "domain-names",
+      "id": "configure-dnssec",
+      "title": "Configure DNSSEC",
+      "url": "https://docs.byteplus.com/en/docs/domain-names/configure-dnssec"
     },
     {
       "product": "domain-names",
@@ -91863,6 +92877,48 @@
       "url": "https://docs.byteplus.com/en/docs/natgateway/What-s-New"
     },
     {
+      "product": "natgateway",
+      "id": "batchdeletenatproxyrules-deleting-web-proxy-rules",
+      "title": "BatchDeleteNatProxyRules - Deleting Web proxy rules",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/batchdeletenatproxyrules-deleting-web-proxy-rules"
+    },
+    {
+      "product": "natgateway",
+      "id": "createnatproxyrule-creating-a-web-proxy-rule",
+      "title": "CreateNatProxyRule - Creating a Web proxy rule",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/createnatproxyrule-creating-a-web-proxy-rule"
+    },
+    {
+      "product": "natgateway",
+      "id": "describenatproxyrules-querying-web-proxy-rules",
+      "title": "DescribeNatProxyRules - Querying Web proxy rules",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/describenatproxyrules-querying-web-proxy-rules"
+    },
+    {
+      "product": "natgateway",
+      "id": "disablenatproxy-disabling-nat-web-proxy",
+      "title": "DisableNatProxy - Disabling NAT Web proxy",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/disablenatproxy-disabling-nat-web-proxy"
+    },
+    {
+      "product": "natgateway",
+      "id": "enablenatproxy-nat-web-proxy",
+      "title": "EnableNatProxy - Enabling NAT Web proxy",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/enablenatproxy-nat-web-proxy"
+    },
+    {
+      "product": "natgateway",
+      "id": "modifynatproxyattributes-modifying-the-default-egress-for-web-proxy",
+      "title": "ModifyNatProxyAttributes - Modifying the default egress for Web proxy",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/modifynatproxyattributes-modifying-the-default-egress-for-web-proxy"
+    },
+    {
+      "product": "natgateway",
+      "id": "modifynatproxyruleattributes-modifying-a-web-proxy-rule",
+      "title": "ModifyNatProxyRuleAttributes - Modifying a Web proxy rule",
+      "url": "https://docs.byteplus.com/en/docs/natgateway/modifynatproxyruleattributes-modifying-a-web-proxy-rule"
+    },
+    {
       "product": "nta",
       "id": "Adding-items-to-the-allowlist",
       "title": "Adding items to allowlist",
@@ -96256,12 +97312,6 @@
     },
     {
       "product": "sealsuite",
-      "id": "Configuring_data_collection_policy",
-      "title": "Configuring data collection policy",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/Configuring_data_collection_policy"
-    },
-    {
-      "product": "sealsuite",
       "id": "Configuring_endpoint_firewall_policies",
       "title": "Configuring endpoint firewall policies",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/Configuring_endpoint_firewall_policies"
@@ -96277,6 +97327,12 @@
       "id": "Viewing_channel_block_alerts",
       "title": "Viewing channel blocking alerts",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/Viewing_channel_block_alerts"
+    },
+    {
+      "product": "sealsuite",
+      "id": "access-feishu-approval",
+      "title": "Integrate Lark Approval",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/access-feishu-approval"
     },
     {
       "product": "sealsuite",
@@ -96340,6 +97396,36 @@
     },
     {
       "product": "sealsuite",
+      "id": "application-gateway-overview",
+      "title": "Application Gateway overview",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/application-gateway-overview"
+    },
+    {
+      "product": "sealsuite",
+      "id": "approval-instance-status-change",
+      "title": "Approval instance status change",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/approval-instance-status-change"
+    },
+    {
+      "product": "sealsuite",
+      "id": "approval-node-operation-change",
+      "title": "Approval node operation changes",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/approval-node-operation-change"
+    },
+    {
+      "product": "sealsuite",
+      "id": "aruba-ac-network-access-configuration-guide",
+      "title": "Aruba AC Network Access Control (NAC) configuration",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/aruba-ac-network-access-configuration-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "aws-sso",
+      "title": "AWS SSO",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/aws-sso"
+    },
+    {
+      "product": "sealsuite",
       "id": "best-practices-for-global-network-management-through-sd-wan",
       "title": "Best practices for global network management through SD-WAN",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/best-practices-for-global-network-management-through-sd-wan"
@@ -96376,6 +97462,24 @@
     },
     {
       "product": "sealsuite",
+      "id": "cloud-vpn-upload-and-download-speed-slow-troubleshooting-case",
+      "title": "Troubleshooting slow cloud VPN upload and download speeds",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/cloud-vpn-upload-and-download-speed-slow-troubleshooting-case"
+    },
+    {
+      "product": "sealsuite",
+      "id": "common-problems-of-privatization-architecture",
+      "title": "Self-hosted architecture FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/common-problems-of-privatization-architecture"
+    },
+    {
+      "product": "sealsuite",
+      "id": "common-questions-about-identity-authentication",
+      "title": "Identity authentication FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/common-questions-about-identity-authentication"
+    },
+    {
+      "product": "sealsuite",
       "id": "config-print-watermark",
       "title": "Configure print watermarks",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/config-print-watermark"
@@ -96406,6 +97510,12 @@
     },
     {
       "product": "sealsuite",
+      "id": "configure-dpop-device-security-binding",
+      "title": "Configuring DPoP device binding",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-dpop-device-security-binding"
+    },
+    {
+      "product": "sealsuite",
       "id": "configure-feedback",
       "title": "Configure feedback",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-feedback"
@@ -96424,9 +97534,21 @@
     },
     {
       "product": "sealsuite",
+      "id": "configure-oidc-application",
+      "title": "Configure an OIDC application",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-oidc-application"
+    },
+    {
+      "product": "sealsuite",
       "id": "configure-oidc-login-for-jumpserver",
       "title": "Configure OIDC login for JumpServer",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-oidc-login-for-jumpserver"
+    },
+    {
+      "product": "sealsuite",
+      "id": "configure-out-of-the-box-solution",
+      "title": "Configure an out-of-box plan",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-out-of-the-box-solution"
     },
     {
       "product": "sealsuite",
@@ -96454,9 +97576,21 @@
     },
     {
       "product": "sealsuite",
+      "id": "configure-public-network-access-whitelist",
+      "title": "Configuring an allowlist for public internet access",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-public-network-access-whitelist"
+    },
+    {
+      "product": "sealsuite",
       "id": "configure-ssl-decryption-policies",
       "title": "Configure SSL decryption policies",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-ssl-decryption-policies"
+    },
+    {
+      "product": "sealsuite",
+      "id": "configure-tenant-restriction-policies",
+      "title": "Configure a tenant restriction policy",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/configure-tenant-restriction-policies"
     },
     {
       "product": "sealsuite",
@@ -96634,6 +97768,12 @@
     },
     {
       "product": "sealsuite",
+      "id": "connect-to-authing",
+      "title": "Integrating with Authing",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/connect-to-authing"
+    },
+    {
+      "product": "sealsuite",
       "id": "connecting-applications-via-ldap-general-configuration",
       "title": "Connecting Applications via LDAP: General Configuration",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/connecting-applications-via-ldap-general-configuration"
@@ -96682,9 +97822,27 @@
     },
     {
       "product": "sealsuite",
-      "id": "deployment_guide",
-      "title": "SealSuite Deployment Guide",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/deployment_guide"
+      "id": "data-source-synchronization-common-issues",
+      "title": "Data source synchronization FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/data-source-synchronization-common-issues"
+    },
+    {
+      "product": "sealsuite",
+      "id": "department-deleted",
+      "title": "Department deleted",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/department-deleted"
+    },
+    {
+      "product": "sealsuite",
+      "id": "department-information-change",
+      "title": "Department information changes",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/department-information-change"
+    },
+    {
+      "product": "sealsuite",
+      "id": "department-newly-created",
+      "title": "Department created",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/department-newly-created"
     },
     {
       "product": "sealsuite",
@@ -96736,12 +97894,6 @@
     },
     {
       "product": "sealsuite",
-      "id": "docs-adding-a-radius-server",
-      "title": "Adding a RADIUS server",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-adding-a-radius-server"
-    },
-    {
-      "product": "sealsuite",
       "id": "docs-adding-a-switch",
       "title": "Adding a switch",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-adding-a-switch"
@@ -96769,12 +97921,6 @@
       "id": "docs-adding-categories-and-subcategories",
       "title": "Adding categories and subcategories for frequently asked questions",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-adding-categories-and-subcategories"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-adding-custom-attributes-to-devices",
-      "title": "Adding custom attributes to devices",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-adding-custom-attributes-to-devices"
     },
     {
       "product": "sealsuite",
@@ -96827,7 +97973,7 @@
     {
       "product": "sealsuite",
       "id": "docs-application-management_1",
-      "title": "Managing SSO application",
+      "title": "Manage single sign-on apps",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-application-management_1"
     },
     {
@@ -96877,12 +98023,6 @@
       "id": "docs-client-configuration",
       "title": "Managing client settings",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-client-configuration"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-client-related-faq",
-      "title": "Client related FAQ",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-client-related-faq"
     },
     {
       "product": "sealsuite",
@@ -96949,12 +98089,6 @@
       "id": "docs-configuring-global-allowlist",
       "title": "Configuring global allowlist",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-configuring-global-allowlist"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-configuring-login-by-ldap-account",
-      "title": "Configuring login by LDAP account",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-configuring-login-by-ldap-account"
     },
     {
       "product": "sealsuite",
@@ -97168,21 +98302,9 @@
     },
     {
       "product": "sealsuite",
-      "id": "docs-editing-or-deleting-a-radius-server",
-      "title": "Editing or deleting a RADIUS server",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-editing-or-deleting-a-radius-server"
-    },
-    {
-      "product": "sealsuite",
       "id": "docs-editing-or-deleting-administrator",
       "title": "Editing Administrator Access",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-editing-or-deleting-administrator"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-editing-or-deleting-routers-and-switches",
-      "title": "Editing or deleting routers and switches",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-editing-or-deleting-routers-and-switches"
     },
     {
       "product": "sealsuite",
@@ -97195,18 +98317,6 @@
       "id": "docs-event-list",
       "title": "Viewing risk alerts",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-event-list"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-general-settings-faq",
-      "title": "General settings FAQ",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-general-settings-faq"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-identity-management_1",
-      "title": "Identity management FAQ",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-identity-management_1"
     },
     {
       "product": "sealsuite",
@@ -97231,6 +98341,12 @@
       "id": "docs-invisible-watermark",
       "title": "Extracting invisible watermark",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-invisible-watermark"
+    },
+    {
+      "product": "sealsuite",
+      "id": "docs-iszwa5ech0",
+      "title": "Adding a DingTalk bot",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-iszwa5ech0"
     },
     {
       "product": "sealsuite",
@@ -97291,12 +98407,6 @@
       "id": "docs-managing-device-groups",
       "title": "Managing device groups",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-managing-device-groups"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-managing-device-registration-rules",
-      "title": "Managing device registration policies",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-managing-device-registration-rules"
     },
     {
       "product": "sealsuite",
@@ -97390,12 +98500,6 @@
     },
     {
       "product": "sealsuite",
-      "id": "docs-open-platform-faq",
-      "title": "Integration FAQ",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-open-platform-faq"
-    },
-    {
-      "product": "sealsuite",
       "id": "docs-operating-instructions-",
       "title": "Instruction for use",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-operating-instructions-"
@@ -97441,12 +98545,6 @@
       "id": "docs-product-advantages",
       "title": "Product advantages",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-product-advantages"
-    },
-    {
-      "product": "sealsuite",
-      "id": "docs-reviewing-device-registration-applications",
-      "title": "Reviewing device registration applications",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-reviewing-device-registration-applications"
     },
     {
       "product": "sealsuite",
@@ -97564,12 +98662,6 @@
     },
     {
       "product": "sealsuite",
-      "id": "docs-viewing-users-vpn-permissions_2",
-      "title": "Viewing users' VPN permissions",
-      "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-viewing-users-vpn-permissions_2"
-    },
-    {
-      "product": "sealsuite",
       "id": "docs-vpn-management-faq",
       "title": "VPN management FAQ",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/docs-vpn-management-faq"
@@ -97636,9 +98728,51 @@
     },
     {
       "product": "sealsuite",
+      "id": "employee-8021x-wireless-authentication-networking-failure-troubleshooting-guide",
+      "title": "Troubleshooting employee 802.1x wireless authentication failures",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-8021x-wireless-authentication-networking-failure-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-account-activation",
+      "title": "Employee account activation",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-account-activation"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-account-status-change",
+      "title": "Employee account status change",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-account-status-change"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-information-change",
+      "title": "Employee information changes",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-information-change"
+    },
+    {
+      "product": "sealsuite",
       "id": "employee-insight-usage-guide",
       "title": "Employee insights",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-insight-usage-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-resignation",
+      "title": "Employee offboarding",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-resignation"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-wifi-802-1x-authentication-configuration",
+      "title": "Configuring 802.1x authentication for employee Wi-Fi",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-wifi-802-1x-authentication-configuration"
+    },
+    {
+      "product": "sealsuite",
+      "id": "employee-wifi-portal-authentication-configuration",
+      "title": "Configuring Portal authentication for employee Wi-Fi",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/employee-wifi-portal-authentication-configuration"
     },
     {
       "product": "sealsuite",
@@ -97654,9 +98788,63 @@
     },
     {
       "product": "sealsuite",
+      "id": "enterprise-settings-common-questions",
+      "title": "Enterprise Settings FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/enterprise-settings-common-questions"
+    },
+    {
+      "product": "sealsuite",
+      "id": "enterprise-wechat-downstream-sync",
+      "title": "Syncing data downstream to WeCom",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/enterprise-wechat-downstream-sync"
+    },
+    {
+      "product": "sealsuite",
+      "id": "event-subscription-overview",
+      "title": "Event subscription overview",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/event-subscription-overview"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feilian-macos-client-installation-failure-troubleshooting-guide",
+      "title": "Troubleshooting SealSuite macOS client installation failures",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feilian-macos-client-installation-failure-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
       "id": "feilian-network-toolbox",
       "title": "SealSuite Network Toolbox",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/feilian-network-toolbox"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feilian-windows-client-compatibility-issue-troubleshooting-guide",
+      "title": "Troubleshooting SealSuite Windows client compatibility issues",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feilian-windows-client-compatibility-issue-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feilian-windows-client-installation-failure-troubleshooting-guide",
+      "title": "Troubleshooting SealSuite Windows client installation failures",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feilian-windows-client-installation-failure-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feishu-certification-troubleshooting-guide",
+      "title": "Troubleshooting Lark authentication",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feishu-certification-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feishu-data-source-synchronization-troubleshooting-guide",
+      "title": "Troubleshooting Lark data source synchronization",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feishu-data-source-synchronization-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "feishu-downstream-sync",
+      "title": "Lark downstream sync",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/feishu-downstream-sync"
     },
     {
       "product": "sealsuite",
@@ -97672,9 +98860,39 @@
     },
     {
       "product": "sealsuite",
+      "id": "generate-private-key-and-signature",
+      "title": "Generate a private key and signatures",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/generate-private-key-and-signature"
+    },
+    {
+      "product": "sealsuite",
+      "id": "gitlab-sso-saml-protocol",
+      "title": "GitLab SSO (SAML protocol)",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/gitlab-sso-saml-protocol"
+    },
+    {
+      "product": "sealsuite",
+      "id": "huawei-ac-network-access-configuration-guide",
+      "title": "Huawei AC Network Access Control (NAC) configuration",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/huawei-ac-network-access-configuration-guide"
+    },
+    {
+      "product": "sealsuite",
       "id": "ide-extension-asset-inventory",
       "title": "IDE extension Asset Inventory",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/ide-extension-asset-inventory"
+    },
+    {
+      "product": "sealsuite",
+      "id": "identity-docking-overview",
+      "title": "Identity integration overview",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/identity-docking-overview"
+    },
+    {
+      "product": "sealsuite",
+      "id": "installation-deployment-related",
+      "title": "Installation and deployment",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/installation-deployment-related"
     },
     {
       "product": "sealsuite",
@@ -97708,6 +98926,12 @@
     },
     {
       "product": "sealsuite",
+      "id": "ldap-authentication-troubleshooting-guide",
+      "title": "Troubleshooting LDAP authentication",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/ldap-authentication-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
       "id": "log-forwarding-fields",
       "title": "Log forwarding field reference",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/log-forwarding-fields"
@@ -97717,6 +98941,12 @@
       "id": "log-in-to-the-client",
       "title": "Log in to the Client",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/log-in-to-the-client"
+    },
+    {
+      "product": "sealsuite",
+      "id": "login-usage-related",
+      "title": "Signing in and using SealSuite",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/login-usage-related"
     },
     {
       "product": "sealsuite",
@@ -97747,6 +98977,12 @@
       "id": "manage-proxy-access-devices",
       "title": "Managing proxy access devices",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/manage-proxy-access-devices"
+    },
+    {
+      "product": "sealsuite",
+      "id": "manage-radius-server",
+      "title": "Manage RADIUS servers",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/manage-radius-server"
     },
     {
       "product": "sealsuite",
@@ -97942,6 +99178,12 @@
     },
     {
       "product": "sealsuite",
+      "id": "new-employee-onboarding",
+      "title": "New employee onboarding",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/new-employee-onboarding"
+    },
+    {
+      "product": "sealsuite",
       "id": "oidc-single-sign-on-troubleshooting-guide",
       "title": "Troubleshooting OIDC single sign-on",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/oidc-single-sign-on-troubleshooting-guide"
@@ -97954,9 +99196,27 @@
     },
     {
       "product": "sealsuite",
+      "id": "other-common-questions",
+      "title": "Other FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/other-common-questions"
+    },
+    {
+      "product": "sealsuite",
+      "id": "other-common-questions-1781177062597",
+      "title": "Other FAQ topics",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/other-common-questions-1781177062597"
+    },
+    {
+      "product": "sealsuite",
       "id": "other-features",
       "title": "Other features",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/other-features"
+    },
+    {
+      "product": "sealsuite",
+      "id": "outlook-web-sso-saml-protocol",
+      "title": "Outlook on the web SSO (SAML protocol)",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/outlook-web-sso-saml-protocol"
     },
     {
       "product": "sealsuite",
@@ -97996,6 +99256,30 @@
     },
     {
       "product": "sealsuite",
+      "id": "private-deployment-and-common-issues-in-operations-and-maintenance",
+      "title": "On-premises deployment and operations FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/private-deployment-and-common-issues-in-operations-and-maintenance"
+    },
+    {
+      "product": "sealsuite",
+      "id": "private-deployment-server-power-off-scenario-handling-solution",
+      "title": "Handling server power outages in private deployments",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/private-deployment-server-power-off-scenario-handling-solution"
+    },
+    {
+      "product": "sealsuite",
+      "id": "privatization-scheme-identity-authentication-troubleshooting-guide",
+      "title": "Troubleshooting authentication in private deployments",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/privatization-scheme-identity-authentication-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "privatization-solution-data-source-synchronization-troubleshooting-guide",
+      "title": "Troubleshooting data source synchronization in private deployments",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/privatization-solution-data-source-synchronization-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
       "id": "privatized-version-log-audit-and-outgoing-configuration-guide",
       "title": "Adjust the log retention period (private deployment)",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/privatized-version-log-audit-and-outgoing-configuration-guide"
@@ -98011,6 +99295,42 @@
       "id": "quickstart",
       "title": "Quick Start Guide",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/quickstart"
+    },
+    {
+      "product": "sealsuite",
+      "id": "receive-events",
+      "title": "Receive events",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/receive-events"
+    },
+    {
+      "product": "sealsuite",
+      "id": "register-apple-devices",
+      "title": "Enroll Apple devices",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/register-apple-devices"
+    },
+    {
+      "product": "sealsuite",
+      "id": "role-creation",
+      "title": "Role creation",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/role-creation"
+    },
+    {
+      "product": "sealsuite",
+      "id": "role-deleted",
+      "title": "Role deleted",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/role-deleted"
+    },
+    {
+      "product": "sealsuite",
+      "id": "role-information-change",
+      "title": "Role information change",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/role-information-change"
+    },
+    {
+      "product": "sealsuite",
+      "id": "saml-single-sign-on-troubleshooting-guide",
+      "title": "Troubleshooting SAML single sign-on",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/saml-single-sign-on-troubleshooting-guide"
     },
     {
       "product": "sealsuite",
@@ -98038,6 +99358,24 @@
     },
     {
       "product": "sealsuite",
+      "id": "sms-notification",
+      "title": "SMS notifications",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/sms-notification"
+    },
+    {
+      "product": "sealsuite",
+      "id": "software-library",
+      "title": "Software Repository",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/software-library"
+    },
+    {
+      "product": "sealsuite",
+      "id": "software-management-common-questions",
+      "title": "Software management FAQ",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/software-management-common-questions"
+    },
+    {
+      "product": "sealsuite",
       "id": "subscribe-to-events",
       "title": "Subscribe to events",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/subscribe-to-events"
@@ -98047,6 +99385,12 @@
       "id": "swg-web-resource-library-management",
       "title": "Managing the SWG Web resource library",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/swg-web-resource-library-management"
+    },
+    {
+      "product": "sealsuite",
+      "id": "tencent-cloud-sso",
+      "title": "Tencent Cloud SSO",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/tencent-cloud-sso"
     },
     {
       "product": "sealsuite",
@@ -98065,6 +99409,30 @@
       "id": "troubleshoot-network-access-with-packet-capture",
       "title": "Use packet capture tools to troubleshoot Network Access Control (NAC) issues",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/troubleshoot-network-access-with-packet-capture"
+    },
+    {
+      "product": "sealsuite",
+      "id": "troubleshooting-sd-wan-overseas-lag",
+      "title": "Troubleshooting SD-WAN application routing: Slow access to overseas websites",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/troubleshooting-sd-wan-overseas-lag"
+    },
+    {
+      "product": "sealsuite",
+      "id": "troubleshooting-sealsuite-client-service-blocked",
+      "title": "Troubleshooting SealSuite client service failures (service blocked)",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/troubleshooting-sealsuite-client-service-blocked"
+    },
+    {
+      "product": "sealsuite",
+      "id": "tutorial-overview-and-access-preparation-required",
+      "title": "Tutorial overview and integration prerequisites (required reading)",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/tutorial-overview-and-access-preparation-required"
+    },
+    {
+      "product": "sealsuite",
+      "id": "user-login-authentication",
+      "title": "User login authentication",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/user-login-authentication"
     },
     {
       "product": "sealsuite",
@@ -98101,6 +99469,48 @@
       "id": "viewing-the-dashboard",
       "title": "Viewing the Dashboard",
       "url": "https://docs.byteplus.com/en/docs/sealsuite/viewing-the-dashboard"
+    },
+    {
+      "product": "sealsuite",
+      "id": "visitor-wi-fi-portal-authentication-configuration",
+      "title": "Configuring guest Wi-Fi Portal authentication",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/visitor-wi-fi-portal-authentication-configuration"
+    },
+    {
+      "product": "sealsuite",
+      "id": "vpn-connection-troubleshooting-guide",
+      "title": "Troubleshooting VPN connections",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/vpn-connection-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "vpn-management-overview",
+      "title": "VPN management overview",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/vpn-management-overview"
+    },
+    {
+      "product": "sealsuite",
+      "id": "windows-ad-downstream-sync",
+      "title": "WindowsAD downstream sync",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/windows-ad-downstream-sync"
+    },
+    {
+      "product": "sealsuite",
+      "id": "windowsad-account-authentication-networking-failure-troubleshooting-guide",
+      "title": "Troubleshooting Windows AD account authentication failures for network access",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/windowsad-account-authentication-networking-failure-troubleshooting-guide"
+    },
+    {
+      "product": "sealsuite",
+      "id": "wireless-dumb-terminal-network-configuration",
+      "title": "Configuring wireless network access for headless Endpoints",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/wireless-dumb-terminal-network-configuration"
+    },
+    {
+      "product": "sealsuite",
+      "id": "zero-trust-access-overview",
+      "title": "Zero Trust Access overview",
+      "url": "https://docs.byteplus.com/en/docs/sealsuite/zero-trust-access-overview"
     },
     {
       "product": "searchinfinity",
@@ -98161,6 +99571,12 @@
       "id": "Specific_Terms_for_the_Searchinfinity_Service",
       "title": "Specific Terms for the Searchinfinity Service",
       "url": "https://docs.byteplus.com/en/docs/searchinfinity/Specific_Terms_for_the_Searchinfinity_Service"
+    },
+    {
+      "product": "searchinfinity",
+      "id": "searchinfinity-api-usage-and-split-bills",
+      "title": "Searchinfinity API Usage and Split Bills",
+      "url": "https://docs.byteplus.com/en/docs/searchinfinity/searchinfinity-api-usage-and-split-bills"
     },
     {
       "product": "searchinfinity",
@@ -112739,13 +114155,13 @@
     {
       "product": "transitrouter",
       "id": "AssociateTransitRouterForwardPolicyTableToAttachment",
-      "title": "AssociateTransitRouterForwardPolicyTableToAttachment - Associating a forwarding policy with an attachment",
+      "title": "AssociateTransitRouterForwardPolicyTableToAttachment - Associating a forwarding policy with a network instance attachment or an inter-region attachment",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/AssociateTransitRouterForwardPolicyTableToAttachment"
     },
     {
       "product": "transitrouter",
       "id": "AssociateTransitRouterMulticastDomain",
-      "title": "AssociateTransitRouterMulticastDomain - Attaching multicast domain to subnet",
+      "title": "AssociateTransitRouterMulticastDomain - Associating multicast domian with a subnet",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/AssociateTransitRouterMulticastDomain"
     },
     {
@@ -113243,13 +114659,13 @@
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterForwardPolicyEntries",
-      "title": "DescribeTransitRouterForwardPolicyEntries - Querying forwarding policy entries list",
+      "title": "DescribeTransitRouterForwardPolicyEntries - Querying the list of forwarding policy entries",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterForwardPolicyEntries"
     },
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterForwardPolicyTables",
-      "title": "DescribeTransitRouterForwardPolicyTables - Querying forwarding policies list",
+      "title": "DescribeTransitRouterForwardPolicyTables - Querying the list of forwarding policies",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterForwardPolicyTables"
     },
     {
@@ -113285,13 +114701,13 @@
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterRouteEntries",
-      "title": "DescribeTransitRouterRouteEntries - Querying the list of route entries",
+      "title": "DescribeTransitRouterRouteEntries - Listing route entries",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterRouteEntries"
     },
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterRoutePolicyEntries",
-      "title": "DescribeTransitRouterRoutePolicyEntries - Querying the list of route policy entries",
+      "title": "DescribeTransitRouterRoutePolicyEntries - Listing route policy entries",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterRoutePolicyEntries"
     },
     {
@@ -113303,7 +114719,7 @@
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterRouteTableAssociations",
-      "title": "DescribeTransitRouterRouteTableAssociations - Querying association forwarding list",
+      "title": "DescribeTransitRouterRouteTableAssociations - Querying the association forwarding list",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterRouteTableAssociations"
     },
     {
@@ -113339,13 +114755,13 @@
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterTrafficQosQueuePolicies",
-      "title": "DescribeTransitRouterTrafficQosQueuePolicies - Querying traffic queue policies list",
+      "title": "DescribeTransitRouterTrafficQosQueuePolicies - Listing traffic queue policies",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterTrafficQosQueuePolicies"
     },
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouterVpcAttachments",
-      "title": "DescribeTransitRouterVpcAttachments - Querying the list of VPC attachments",
+      "title": "DescribeTransitRouterVpcAttachments - Listing VPC attachments",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouterVpcAttachments"
     },
     {
@@ -113357,7 +114773,7 @@
     {
       "product": "transitrouter",
       "id": "DescribeTransitRouters",
-      "title": "DescribeTransitRouters - Querying the list of TR instances",
+      "title": "DescribeTransitRouters - Listing TR instances",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DescribeTransitRouters"
     },
     {
@@ -113375,7 +114791,7 @@
     {
       "product": "transitrouter",
       "id": "DissociateTransitRouterForwardPolicyTableFromAttachment",
-      "title": "DissociateTransitRouterForwardPolicyTableFromAttachment - Disassociating a forwarding policy from an attachment",
+      "title": "DissociateTransitRouterForwardPolicyTableFromAttachment - Disassociating a forwarding policy from a network instance attachment or an inter-region attachment",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/DissociateTransitRouterForwardPolicyTableFromAttachment"
     },
     {
@@ -113573,7 +114989,7 @@
     {
       "product": "transitrouter",
       "id": "ModifyTransitRouterForwardPolicyTableAssociation",
-      "title": "ModifyTransitRouterForwardPolicyTableAssociation - Modifying a forwarding policy associated with an attachment",
+      "title": "ModifyTransitRouterForwardPolicyTableAssociation - Modifying a forwarding policy associated with a network instance attachment or an inter-region attachment",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/ModifyTransitRouterForwardPolicyTableAssociation"
     },
     {
@@ -113957,7 +115373,7 @@
     {
       "product": "transitrouter",
       "id": "TagResources",
-      "title": "TagResources - Adding a custom tag to a resource",
+      "title": "TagResources - Adding custom tags to resources",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/TagResources"
     },
     {
@@ -113993,7 +115409,7 @@
     {
       "product": "transitrouter",
       "id": "UntagResources",
-      "title": "UntagResources - Deleting a custom tag from a resource",
+      "title": "UntagResources - Deleting custom tags from resources",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/UntagResources"
     },
     {
@@ -114004,15 +115420,729 @@
     },
     {
       "product": "transitrouter",
+      "id": "addcorenetworkattachmentpolicylabels-adding-attachment-policy-tags",
+      "title": "AddCoreNetworkAttachmentPolicyLabels - Adding attachment policy tags",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/addcorenetworkattachmentpolicylabels-adding-attachment-policy-tags"
+    },
+    {
+      "product": "transitrouter",
+      "id": "analyzing-configurations-with-copilot",
+      "title": "Analyzing configurations with Copilot",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/analyzing-configurations-with-copilot"
+    },
+    {
+      "product": "transitrouter",
+      "id": "api-overview-cloudwan",
+      "title": "API overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/api-overview-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "areas-and-regions",
+      "title": "Areas and regions",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/areas-and-regions"
+    },
+    {
+      "product": "transitrouter",
+      "id": "arrears-cloudwan",
+      "title": "Arrears",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/arrears-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "benefits",
+      "title": "Benefits",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/benefits"
+    },
+    {
+      "product": "transitrouter",
+      "id": "billing-cloudwan",
+      "title": "Billing",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/billing-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "billing-overview-cloudwan",
+      "title": "Billing overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/billing-overview-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "building-connectivity-and-isolation-between-multiple-vpcs-in-a-core-network",
+      "title": "Building connectivity and isolation between multiple VPCs in a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/building-connectivity-and-isolation-between-multiple-vpcs-in-a-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "cloud-wan-custom-policy-syntax-examples",
+      "title": "Cloud WAN custom policy syntax examples",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/cloud-wan-custom-policy-syntax-examples"
+    },
+    {
+      "product": "transitrouter",
+      "id": "cloud-wan-faqs",
+      "title": "Cloud WAN FAQs",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/cloud-wan-faqs"
+    },
+    {
+      "product": "transitrouter",
+      "id": "cloud-wan-iam-policy-types",
+      "title": "Cloud WAN IAM policy types",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/cloud-wan-iam-policy-types"
+    },
+    {
+      "product": "transitrouter",
+      "id": "cloudwan-copilot-overview",
+      "title": "CloudWAN Copilot overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/cloudwan-copilot-overview"
+    },
+    {
+      "product": "transitrouter",
+      "id": "common-error-codes-cloudwan",
+      "title": "Common error codes",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/common-error-codes-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "common-parameters-cloudwan",
+      "title": "Common parameters",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/common-parameters-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "comparing-configuration-versions",
+      "title": "Comparing configuration versions",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/comparing-configuration-versions"
+    },
+    {
+      "product": "transitrouter",
+      "id": "configuration-version-overview",
+      "title": "Configuration version overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/configuration-version-overview"
+    },
+    {
+      "product": "transitrouter",
+      "id": "configuring-an-alarm-strategy",
+      "title": "Configuring an alarm strategy",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/configuring-an-alarm-strategy"
+    },
+    {
+      "product": "transitrouter",
+      "id": "create-a-static-route",
+      "title": "Create a static route",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/create-a-static-route"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetwork-creating-a-core-network",
+      "title": "CreateCoreNetwork - Creating a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetwork-creating-a-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworkconfigurationversion-creating-configuration-version-for-a-core",
+      "title": "CreateCoreNetworkConfigurationVersion - Creating configuration version for a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworkconfigurationversion-creating-configuration-version-for-a-core"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworkdirectconnectgatewayattachment-creating-a-dcgw-attachment",
+      "title": "CreateCoreNetworkDirectConnectGatewayAttachment - Creating a DCGW attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworkdirectconnectgatewayattachment-creating-a-dcgw-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworktransitrouterpeering-creating-a-tr-peering",
+      "title": "CreateCoreNetworkTransitRouterPeering - Creating a TR peering",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworktransitrouterpeering-creating-a-tr-peering"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworktransitrouterroutetableattachment-creating-a-tr-route-table-att",
+      "title": "CreateCoreNetworkTransitRouterRouteTableAttachment - Creating a TR route table attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworktransitrouterroutetableattachment-creating-a-tr-route-table-att"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworkvpcattachment-creating-a-vpc-attachment",
+      "title": "CreateCoreNetworkVpcAttachment - Creating a VPC attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworkvpcattachment-creating-a-vpc-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createcorenetworkvpnattachment-creating-a-vpn-attachment",
+      "title": "CreateCoreNetworkVpnAttachment - Creating a VPN attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createcorenetworkvpnattachment-creating-a-vpn-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "createglobalnetwork-creating-a-global-network",
+      "title": "CreateGlobalNetwork - Creating a Global Network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/createglobalnetwork-creating-a-global-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-configuration-version-json-configuration",
+      "title": "Creating a configuration version (JSON configuration)",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-configuration-version-json-configuration"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-configuration-version-visual-configuration",
+      "title": "Creating a configuration version (visual configuration)",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-configuration-version-visual-configuration"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-core-network",
+      "title": "Creating a Core Network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-global-network",
+      "title": "Creating a Global Network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-global-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-network-function-group",
+      "title": "Creating a network function group",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-network-function-group"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-network-instance-attachment",
+      "title": "Creating a network instance attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-network-instance-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-network-plane",
+      "title": "Creating a network plane",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-network-plane"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-route-sharing",
+      "title": "Creating a route sharing",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-route-sharing"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-service-insertion",
+      "title": "Creating a service insertion",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-service-insertion"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-a-tr-peering",
+      "title": "Creating a TR Peering",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-a-tr-peering"
+    },
+    {
+      "product": "transitrouter",
+      "id": "creating-an-attachment-policy",
+      "title": "Creating an attachment policy",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/creating-an-attachment-policy"
+    },
+    {
+      "product": "transitrouter",
+      "id": "cross-account-management-overview",
+      "title": "Cross-Account Management overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/cross-account-management-overview"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetwork-deleting-a-core-network-instance",
+      "title": "DeleteCoreNetwork - Deleting a core network instance",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetwork-deleting-a-core-network-instance"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworkconfigurationversion",
+      "title": "DeleteCoreNetworkConfigurationVersion - Deleting a specified configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworkconfigurationversion"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworkdirectconnectgatewayattachment-deleting-a-dcgw-attachment",
+      "title": "DeleteCoreNetworkDirectConnectGatewayAttachment - Deleting a DCGW attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworkdirectconnectgatewayattachment-deleting-a-dcgw-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworktransitrouterpeering-deleting-a-tr-peering",
+      "title": "DeleteCoreNetworkTransitRouterPeering - Deleting a TR peering",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworktransitrouterpeering-deleting-a-tr-peering"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworktransitrouterroutetableattachment-deleting-a-tr-route-table-att",
+      "title": "DeleteCoreNetworkTransitRouterRouteTableAttachment - Deleting a TR route table attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworktransitrouterroutetableattachment-deleting-a-tr-route-table-att"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworkvpcattachment-deleting-a-vpc-attachment",
+      "title": "DeleteCoreNetworkVpcAttachment - Deleting a VPC attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworkvpcattachment-deleting-a-vpc-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deletecorenetworkvpnattachment-deleting-a-vpn-attachment",
+      "title": "DeleteCoreNetworkVpnAttachment - Deleting a VPN attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deletecorenetworkvpnattachment-deleting-a-vpn-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deleteglobalnetwork-deleting-a-global-network-instance",
+      "title": "DeleteGlobalNetwork - Deleting a Global Network instance",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deleteglobalnetwork-deleting-a-global-network-instance"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deleting-a-configuration-version",
+      "title": "Deleting a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deleting-a-configuration-version"
+    },
+    {
+      "product": "transitrouter",
+      "id": "deleting-a-core-network",
+      "title": "Deleting a Core Network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/deleting-a-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describe95traffic-querying-usage-details-for-pay-by-95th-peak",
+      "title": "Describe95Traffic - Querying usage details for Pay-by-95th-peak",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describe95traffic-querying-usage-details-for-pay-by-95th-peak"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkattachments-listing-network-instance-attachments-for-a-core-n",
+      "title": "DescribeCoreNetworkAttachments - Listing network instance attachments for a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkattachments-listing-network-instance-attachments-for-a-core-n"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkattributes-querying-details-of-a-specified-core-network",
+      "title": "DescribeCoreNetworkAttributes - Querying details of a specified core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkattributes-querying-details-of-a-specified-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkchangeevents-listing-core-network-change-events",
+      "title": "DescribeCoreNetworkChangeEvents - Listing core network change events",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkchangeevents-listing-core-network-change-events"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkchangeset-querying-change-set-of-a-specified-configuration-ve",
+      "title": "DescribeCoreNetworkChangeSet - Querying change set of a specified configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkchangeset-querying-change-set-of-a-specified-configuration-ve"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkconfigurationversionattributes-querying-a-specified-configura",
+      "title": "DescribeCoreNetworkConfigurationVersionAttributes - Querying a specified configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkconfigurationversionattributes-querying-a-specified-configura"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkconfigurationversions",
+      "title": "DescribeCoreNetworkConfigurationVersions - Listing configuration versions for a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkconfigurationversions"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkdirectconnectgatewayattachments-listing-dcgw-attachments",
+      "title": "DescribeCoreNetworkDirectConnectGatewayAttachments - Listing DCGW attachments",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkdirectconnectgatewayattachments-listing-dcgw-attachments"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkrouteentries-listing-core-network-route-entries",
+      "title": "DescribeCoreNetworkRouteEntries - Listing core network route entries",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkrouteentries-listing-core-network-route-entries"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkroutinginformation-querying-route-information-table-of-a-core",
+      "title": "DescribeCoreNetworkRoutingInformation - Querying route information table of a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkroutinginformation-querying-route-information-table-of-a-core"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworks-listing-core-network-instances",
+      "title": "DescribeCoreNetworks - Listing core network instances",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworks-listing-core-network-instances"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworktransitrouterpeerings-listing-tr-peerings-of-a-core-network",
+      "title": "DescribeCoreNetworkTransitRouterPeerings - Listing TR Peerings of a core network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworktransitrouterpeerings-listing-tr-peerings-of-a-core-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworktransitrouterroutetableattachments-listing-tr-route-table-att",
+      "title": "DescribeCoreNetworkTransitRouterRouteTableAttachments - Listing TR route table attachments",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworktransitrouterroutetableattachments-listing-tr-route-table-att"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkvpcattachments-listing-vpc-attachments",
+      "title": "DescribeCoreNetworkVpcAttachments - Listing VPC attachments",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkvpcattachments-listing-vpc-attachments"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describecorenetworkvpnattachments-listing-vpn-attachments",
+      "title": "DescribeCoreNetworkVpnAttachments - Listing VPN attachments",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describecorenetworkvpnattachments-listing-vpn-attachments"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describeglobalnetworks-listing-global-network-instances",
+      "title": "DescribeGlobalNetworks - Listing Global Network instances",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describeglobalnetworks-listing-global-network-instances"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describepolicylabelsforcorenetworkattachments-listing-attachment-policy-tags",
+      "title": "DescribePolicyLabelsForCoreNetworkAttachments - Listing attachment policy tags",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describepolicylabelsforcorenetworkattachments-listing-attachment-policy-tags"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describetransitrouterattachmentconfiguration-querying-configuration-of-a-network",
+      "title": "DescribeTransitRouterAttachmentConfiguration - Querying configuration of a network instance attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describetransitrouterattachmentconfiguration-querying-configuration-of-a-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "describetransitrouterdirectexchangegatewayattachments-listing-dxgw-attachments",
+      "title": "DescribeTransitRouterDirectExchangeGatewayAttachments - Listing DXGW attachments",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/describetransitrouterdirectexchangegatewayattachments-listing-dxgw-attachments"
+    },
+    {
+      "product": "transitrouter",
+      "id": "downloading-a-configuration-version",
+      "title": "Downloading a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/downloading-a-configuration-version"
+    },
+    {
+      "product": "transitrouter",
+      "id": "editing-a-configuration-version",
+      "title": "Editing a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/editing-a-configuration-version"
+    },
+    {
+      "product": "transitrouter",
       "id": "enabling-cloud-connectivity-between-different-vpcs",
       "title": "Enabling cloud connectivity between different VPCs",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/enabling-cloud-connectivity-between-different-vpcs"
     },
     {
       "product": "transitrouter",
+      "id": "executecorenetworkchangeset-executing-a-core-network-configuration-version",
+      "title": "ExecuteCoreNetworkChangeSet - Executing a core network configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/executecorenetworkchangeset-executing-a-core-network-configuration-version"
+    },
+    {
+      "product": "transitrouter",
+      "id": "executing-a-configuration-version",
+      "title": "Executing a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/executing-a-configuration-version"
+    },
+    {
+      "product": "transitrouter",
+      "id": "generating-a-new-configuration-version-with-copilot",
+      "title": "Generating a new configuration version with Copilot",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/generating-a-new-configuration-version-with-copilot"
+    },
+    {
+      "product": "transitrouter",
+      "id": "iam-overview-cloudwan",
+      "title": "IAM overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/iam-overview-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "interconnection-and-isolation-across-network-planes",
+      "title": "Interconnection and isolation across network planes​",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/interconnection-and-isolation-across-network-planes"
+    },
+    {
+      "product": "transitrouter",
+      "id": "limits",
+      "title": "Limits",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/limits"
+    },
+    {
+      "product": "transitrouter",
+      "id": "listtagsforresources-listing-tags",
+      "title": "ListTagsForResources - Listing tags",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/listtagsforresources-listing-tags"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-a-global-network",
+      "title": "Managing a Global Network",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-a-global-network"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-a-network-function-group",
+      "title": "Managing a network function group",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-a-network-function-group"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-a-network-instance-attachment",
+      "title": "Managing a network instance attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-a-network-instance-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-a-network-plane",
+      "title": "Managing a network plane",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-a-network-plane"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-a-static-route",
+      "title": "Managing a static route",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-a-static-route"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-an-attachment-policy",
+      "title": "Managing an attachment policy",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-an-attachment-policy"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-route-sharing",
+      "title": "Managing route sharing",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-route-sharing"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-service-insertion",
+      "title": "Managing service insertion",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-service-insertion"
+    },
+    {
+      "product": "transitrouter",
+      "id": "managing-tr-peering",
+      "title": "Managing TR Peering",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/managing-tr-peering"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworkattributes-modifying-core-network-basic-information",
+      "title": "ModifyCoreNetworkAttributes - Modifying core network basic information",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworkattributes-modifying-core-network-basic-information"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworkconfigurationversionattributes-modifying-a-configuration-versio",
+      "title": "ModifyCoreNetworkConfigurationVersionAttributes - Modifying a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworkconfigurationversionattributes-modifying-a-configuration-versio"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworkdirectconnectgatewayattachmentattributes-modifying-a-dcgw-attac",
+      "title": "ModifyCoreNetworkDirectConnectGatewayAttachmentAttributes - Modifying a DCGW attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworkdirectconnectgatewayattachmentattributes-modifying-a-dcgw-attac"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworktransitrouterpeeringattributes-modifying-basic-information-of-a",
+      "title": "ModifyCoreNetworkTransitRouterPeeringAttributes - Modifying basic information of a TR Peering",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworktransitrouterpeeringattributes-modifying-basic-information-of-a"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworktransitrouterroutetableattachmentattributes-modifying-a-tr-rout",
+      "title": "ModifyCoreNetworkTransitRouterRouteTableAttachmentAttributes - Modifying a TR route table attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworktransitrouterroutetableattachmentattributes-modifying-a-tr-rout"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworkvpcattachmentattributes-modifying-a-vpc-attachment",
+      "title": "ModifyCoreNetworkVpcAttachmentAttributes - Modifying a VPC attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworkvpcattachmentattributes-modifying-a-vpc-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifycorenetworkvpnattachmentattributes-modifying-a-vpn-attachment",
+      "title": "ModifyCoreNetworkVpnAttachmentAttributes - Modifying a VPN attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifycorenetworkvpnattachmentattributes-modifying-a-vpn-attachment"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifyglobalnetworkattributes-modifying-global-network-basic-information",
+      "title": "ModifyGlobalNetworkAttributes - Modifying Global Network basic information",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifyglobalnetworkattributes-modifying-global-network-basic-information"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifying-a-configuration-version-with-copilot",
+      "title": "Modifying a configuration version with Copilot",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifying-a-configuration-version-with-copilot"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifytransitrouterdirectexchangegatewayattachmentattributes-modifying-an-dxgw-a",
+      "title": "ModifyTransitRouterDirectExchangeGatewayAttachmentAttributes - Modifying an DXGW attachment",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifytransitrouterdirectexchangegatewayattachmentattributes-modifying-an-dxgw-a"
+    },
+    {
+      "product": "transitrouter",
+      "id": "modifytransitroutertrafficqosmarkingentryattributes-modifying-a-traffic-marking",
+      "title": "ModifyTransitRouterTrafficQosMarkingEntryAttributes - Modifying a traffic marking entry",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/modifytransitroutertrafficqosmarkingentryattributes-modifying-a-traffic-marking"
+    },
+    {
+      "product": "transitrouter",
+      "id": "network-isolation-across-network-planes",
+      "title": "Network isolation across network planes​",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/network-isolation-across-network-planes"
+    },
+    {
+      "product": "transitrouter",
+      "id": "network-plane-behavior-overview",
+      "title": "Network Plane Behavior overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/network-plane-behavior-overview"
+    },
+    {
+      "product": "transitrouter",
+      "id": "new-feature-release-notes",
+      "title": "New feature release notes",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/new-feature-release-notes"
+    },
+    {
+      "product": "transitrouter",
+      "id": "overviewcloudwan",
+      "title": "Overview",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/overviewcloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "project-management-cloudwan",
+      "title": "Project management",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/project-management-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "related-cloud-services-cloudwan",
+      "title": "Related cloud services",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/related-cloud-services-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "removepolicylabelsfromcorenetworkattachment-removing-policy-tags",
+      "title": "RemovePolicyLabelsFromCoreNetworkAttachment - Removing policy tags",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/removepolicylabelsfromcorenetworkattachment-removing-policy-tags"
+    },
+    {
+      "product": "transitrouter",
+      "id": "request-structure-cloudwan",
+      "title": "Request structure",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/request-structure-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "response-structure-cloudwan",
+      "title": "Response structure",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/response-structure-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "restorecorenetworkconfigurationversion-rolling-back-to-a-specified-configuration",
+      "title": "RestoreCoreNetworkConfigurationVersion - Rolling back to a specified configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/restorecorenetworkconfigurationversion-rolling-back-to-a-specified-configuration"
+    },
+    {
+      "product": "transitrouter",
+      "id": "restoring-a-configuration-version",
+      "title": "Restoring a configuration version",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/restoring-a-configuration-version"
+    },
+    {
+      "product": "transitrouter",
+      "id": "scenarios",
+      "title": "Scenarios",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/scenarios"
+    },
+    {
+      "product": "transitrouter",
+      "id": "service-insertion-between-interconnected-network-planes-same-region",
+      "title": "Service insertion between interconnected network planes (same region)",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/service-insertion-between-interconnected-network-planes-same-region"
+    },
+    {
+      "product": "transitrouter",
+      "id": "service-insertion-within-an-isolated-network-plane-same-region",
+      "title": "Service insertion within an isolated network plane (same region)​",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/service-insertion-within-an-isolated-network-plane-same-region"
+    },
+    {
+      "product": "transitrouter",
+      "id": "sharing-a-core-network-across-accounts",
+      "title": "Sharing a core network across accounts",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/sharing-a-core-network-across-accounts"
+    },
+    {
+      "product": "transitrouter",
+      "id": "signature-method-cloudwan",
+      "title": "Signature method",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/signature-method-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "starting-a-knowledge-q-a-with-copilot",
+      "title": "Starting a knowledge Q&A with Copilot",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/starting-a-knowledge-q-a-with-copilot"
+    },
+    {
+      "product": "transitrouter",
+      "id": "tag-management-cloudwan",
+      "title": "Tag management",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/tag-management-cloudwan"
+    },
+    {
+      "product": "transitrouter",
+      "id": "tagresources-adding-custom-tags-to-resources",
+      "title": "TagResources - Adding custom tags to resources",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/tagresources-adding-custom-tags-to-resources"
+    },
+    {
+      "product": "transitrouter",
+      "id": "untagresources-deleting-custom-tags-from-resources",
+      "title": "UntagResources - Deleting custom tags from resources",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/untagresources-deleting-custom-tags-from-resources"
+    },
+    {
+      "product": "transitrouter",
+      "id": "viewing-core-network-basic-information",
+      "title": "Viewing Core Network basic information",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/viewing-core-network-basic-information"
+    },
+    {
+      "product": "transitrouter",
       "id": "viewing-monitoring-data",
-      "title": "Viewing the monitoring data",
+      "title": "Viewing monitoring data",
       "url": "https://docs.byteplus.com/en/docs/transitrouter/viewing-monitoring-data"
+    },
+    {
+      "product": "transitrouter",
+      "id": "what-is-cloud-wan",
+      "title": "What is Cloud WAN",
+      "url": "https://docs.byteplus.com/en/docs/transitrouter/what-is-cloud-wan"
     },
     {
       "product": "video-editor-sdk",
